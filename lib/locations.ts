@@ -39,7 +39,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Curbside and dedicated building frontage parking available directly at No. 12 Attur Main Road.",
       "Open Monday through Saturday 10:00 AM to 9:00 PM for convenient post-work appointments.",
-      "Sunday clinic hours 10:00 AM to 6:00 PM for family dental visits without school disruption."
+      "Sunday clinic hours 10:00 AM to 9:00 PM for family dental visits without school disruption."
     ],
     intro: [
       "Kumar's Microscopic Dental Care is located at No.12, 1st Floor, Attur Main Road, Yelahanka New Town—providing specialist pediatric dentistry and microscope-assisted root canal treatments to Yelahanka families without requiring travel into central Bengaluru.",
@@ -50,7 +50,7 @@ export const locations: LocationPage[] = [
       "Clinic address: No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bengaluru 560064",
       "Direct accessibility from Major Sandeep Unnikrishnan Road and Yelahanka New Town Bus Stand",
       "Parking space available right in front of the clinic building",
-      "Hours: Mon–Sat 10:00 AM – 9:00 PM and Sun 10:00 AM – 6:00 PM"
+      "Hours: Mon–Sat 10:00 AM – 9:00 PM and Sun 10:00 AM – 9:00 PM"
     ],
     localHooks: [
       "Specialist pediatric dentistry and microscope-assisted endodontics in Yelahanka New Town",
@@ -71,7 +71,7 @@ export const locations: LocationPage[] = [
       {
         question: "Is there a pediatric dentist in Yelahanka open on Sundays?",
         answer:
-          "Yes, Dr. Prem Kumar R consults on Sundays from 10:00 AM to 6:00 PM at our Attur Main Road clinic for scheduled appointments and emergency dental consultations."
+          "Yes, Dr. Prem Kumar R consults on Sundays from 10:00 AM to 9:00 PM at our Attur Main Road clinic for scheduled appointments and emergency dental consultations."
       },
       {
         question: "Can I get an iTero 3D scan for clear aligners in Yelahanka?",
@@ -102,7 +102,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Reserved customer parking spaces situated directly outside the clinic building on Attur Main Road.",
       "Weekday clinic hours extending until 9:00 PM allow Jakkur residents to book evening appointments after office commutes.",
-      "Weekend consultations available Saturday 10:00 AM – 9:00 PM and Sunday 10:00 AM – 6:00 PM."
+      "Weekend consultations available Saturday 10:00 AM – 9:00 PM and Sunday 10:00 AM – 9:00 PM."
     ],
     intro: [
       "Families across Jakkur Layout, Jakkur Plantation, and Bellary Road seek specialized pediatric dentistry and precision endodontics within a quick, manageable drive.",
@@ -111,7 +111,7 @@ export const locations: LocationPage[] = [
     ],
     travelNotes: [
       "Quick route: Jakkur / Aerodrome Road → Bellary Road (NH 44) → Attur Main Road (approx. 10–14 mins)",
-      "Dedicated morning & evening slots open until 9:00 PM Mon–Sat, and 10:00 AM–6:00 PM on Sundays",
+      "Dedicated morning & evening slots open until 9:00 PM Mon–Sat, and 10:00 AM–9:00 PM on Sundays",
       "Emergency toothache & knocked-out tooth trauma: call +91 81972 80019 for instant priority triage"
     ],
     localHooks: [
@@ -128,7 +128,7 @@ export const locations: LocationPage[] = [
       {
         question: "Is there a pediatric dentist near Jakkur open on Sunday?",
         answer:
-          "Yes, Kumar's Microscopic Dental Care is open Sunday 10:00 AM–6:00 PM, located about 5 km (10–14 minutes) from Jakkur via Bellary Road / NH 44."
+          "Yes, Kumar's Microscopic Dental Care is open Sunday 10:00 AM–9:00 PM, located about 5 km (10–14 minutes) from Jakkur via Bellary Road / NH 44."
       },
       {
         question: "How far is Kumar's Dental from Jakkur Layout?",
@@ -164,7 +164,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "On-site building parking available for cars and two-wheelers at No. 12 Attur Main Road.",
       "Open Monday through Saturday up to 9:00 PM, giving Manyata Tech Park IT professionals ample time to visit after work.",
-      "Sunday appointments available 10:00 AM to 6:00 PM for relaxed family consultations."
+      "Sunday appointments available 10:00 AM to 9:00 PM for relaxed family consultations."
     ],
     intro: [
       "Thanisandra has grown into one of North Bengaluru's major IT and residential hubs, with thousands of families seeking high-precision dental care nearby.",
@@ -200,7 +200,7 @@ export const locations: LocationPage[] = [
       {
         question: "What are the clinic timings on weekends for Thanisandra families?",
         answer:
-          "We are open Saturdays from 10:00 AM to 9:00 PM and Sundays from 10:00 AM to 6:00 PM to accommodate busy family schedules."
+          "We are open Saturdays from 10:00 AM to 9:00 PM and Sundays from 10:00 AM to 9:00 PM to accommodate busy family schedules."
       }
     ],
     nearbySlugs: ["jakkur", "sahakar-nagar", "hebbal", "kogilu"],
@@ -226,7 +226,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Dedicated commercial frontage parking space at No. 12 Attur Main Road.",
       "Open until 9:00 PM Mon–Sat, making it convenient for tech executives heading home northbound.",
-      "Sunday appointments from 10:00 AM to 6:00 PM for stress-free child dental visits."
+      "Sunday appointments from 10:00 AM to 9:00 PM for stress-free child dental visits."
     ],
     intro: [
       "Hebbal is North Bengaluru's central transit gateway, home to tech parks, premium high-rises, and active families.",
@@ -236,7 +236,7 @@ export const locations: LocationPage[] = [
     travelNotes: [
       "Fast Direct Route: Hebbal Flyover → Bellary Road (NH 44) expressway → Yelahanka New Town bypass to Attur Main Road (approx. 12–15 mins).",
       "Nearby Landmarks: Quick northbound commute for residents of Kempapura, Godrej Woodsman, and Manyata Tech Park corridor.",
-      "Late Evening & Sunday Slots: Open Mon–Sat 10:00 AM – 9:00 PM and Sun 10:00 AM – 6:00 PM.",
+      "Late Evening & Sunday Slots: Open Mon–Sat 10:00 AM – 9:00 PM and Sun 10:00 AM – 9:00 PM.",
       "Emergency Triage: Priority care for trauma and severe toothaches via +91 81972 80019."
     ],
     localHooks: [
@@ -290,7 +290,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Dedicated parking slots directly outside the clinic building at No. 12 Attur Main Road.",
       "Evening slots open until 9:00 PM Monday through Saturday for appointments after school and office hours.",
-      "Sunday hours 10:00 AM to 6:00 PM accommodate busy weekend routines."
+      "Sunday hours 10:00 AM to 9:00 PM accommodate busy weekend routines."
     ],
     intro: [
       "Sahakar Nagar and CQAL Layout represent one of North Bengaluru's most established residential enclaves, filled with families seeking quality healthcare.",
@@ -352,7 +352,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Convenient street and building frontage parking readily available at No. 12 Attur Main Road.",
       "Open Monday through Saturday 10:00 AM – 9:00 PM for walk-ins and scheduled appointments.",
-      "Sunday morning and afternoon slots (10:00 AM – 6:00 PM) ideal for family visits."
+      "Sunday slots (10:00 AM – 9:00 PM) ideal for family visits."
     ],
     intro: [
       "Kumar's Microscopic Dental Care sits at No.12, 1st Floor, Attur Main Road, Yelahanka New Town—serving as the neighborhood clinic for Attur Layout and Attur Main Road families.",
@@ -363,7 +363,7 @@ export const locations: LocationPage[] = [
       "Clinic address: No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bengaluru 560064",
       "Walkable or short ride for Attur Layout and Mother Dairy side approaches",
       "Evening appointments available Mon–Sat until 9:00 PM",
-      "Sunday appointments available 10:00 AM – 6:00 PM"
+      "Sunday appointments available 10:00 AM – 9:00 PM"
     ],
     localHooks: [
       "Neighborhood clinic for families living in Attur Layout and Attur Main Road",
@@ -389,7 +389,7 @@ export const locations: LocationPage[] = [
       {
         question: "Are Sunday dental appointments available for Attur residents?",
         answer:
-          "Yes, our clinic is open on Sundays from 10:00 AM to 6:00 PM for scheduled consultations, follow-ups, and emergency dental visits."
+          "Yes, our clinic is open on Sundays from 10:00 AM to 9:00 PM for scheduled consultations, follow-ups, and emergency dental visits."
       }
     ],
     nearbySlugs: ["yelahanka", "thanisandra", "jakkur", "kogilu"],
@@ -415,7 +415,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Hassle-free parking right outside the clinic on Attur Main Road.",
       "Open Monday through Saturday until 9:00 PM for visits after office hours.",
-      "Sunday clinic timings 10:00 AM to 6:00 PM allow unhurried weekend family appointments."
+      "Sunday clinic timings 10:00 AM to 9:00 PM allow unhurried weekend family appointments."
     ],
     intro: [
       "Families across Vidyaranyapura often look for specialized dental expertise—especially for children's dental care and magnification-assisted root canals.",
@@ -424,7 +424,7 @@ export const locations: LocationPage[] = [
     ],
     travelNotes: [
       "Common route: Vidyaranyapura → Sambhram College / MS Palya corridor toward Attur Main Road (approx. 12–16 mins)",
-      "Open until 9:00 PM weekdays and Saturdays; Sunday appointments from 10:00 AM to 6:00 PM",
+      "Open until 9:00 PM weekdays and Saturdays; Sunday appointments from 10:00 AM to 9:00 PM",
       "Coordinated appointments available for parents and children"
     ],
     localHooks: [
@@ -476,7 +476,7 @@ export const locations: LocationPage[] = [
     ],
     parkingAndTimingTips: [
       "Convenient building frontage parking available at No. 12 Attur Main Road.",
-      "Clinic hours: Monday to Saturday 10:00 AM – 9:00 PM, Sunday 10:00 AM – 6:00 PM.",
+      "Clinic hours: Monday to Saturday 10:00 AM – 9:00 PM, Sunday 10:00 AM – 9:00 PM.",
       "Pre-booked appointments recommended to ensure zero waiting time following your commute."
     ],
     intro: [
@@ -513,7 +513,7 @@ export const locations: LocationPage[] = [
       {
         question: "Are Sunday appointments available for RT Nagar families?",
         answer:
-          "Yes, the clinic operates from 10:00 AM to 6:00 PM on Sundays for scheduled treatments and dental emergency visits."
+          "Yes, the clinic operates from 10:00 AM to 9:00 PM on Sundays for scheduled treatments and dental emergency visits."
       }
     ],
     nearbySlugs: ["hebbal", "vidyaranyapura", "sahakar-nagar", "yelahanka"],
@@ -539,7 +539,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Dedicated parking slots available in front of the clinic building at No. 12 Attur Main Road.",
       "Open Monday through Saturday from 10:00 AM to 9:00 PM to accommodate working parents returning from tech parks.",
-      "Sunday appointments available 10:00 AM to 6:00 PM for convenient weekend family visits."
+      "Sunday appointments available 10:00 AM to 9:00 PM for convenient weekend family visits."
     ],
     intro: [
       "Kogilu and Kogilu Cross represent one of North Bengaluru's fastest-growing residential areas, populated by young families and tech professionals.",
@@ -565,7 +565,7 @@ export const locations: LocationPage[] = [
       {
         question: "Is there a pediatric dentist near Kogilu open on Sunday?",
         answer:
-          "Yes, Kumar's Microscopic Dental Care is open Sunday 10:00 AM–6:00 PM, located about 4 km (7–10 minutes) from Kogilu Cross."
+          "Yes, Kumar's Microscopic Dental Care is open Sunday 10:00 AM–9:00 PM, located about 4 km (7–10 minutes) from Kogilu Cross."
       },
       {
         question: "How do I reach Kumar's Dental from Kogilu Cross?",
@@ -601,7 +601,7 @@ export const locations: LocationPage[] = [
     parkingAndTimingTips: [
       "Convenient parking available outside the clinic at No. 12 Attur Main Road.",
       "Open until 9:00 PM Mon–Sat, making late afternoon and evening visits easy to schedule.",
-      "Sunday appointments from 10:00 AM to 6:00 PM."
+      "Sunday appointments from 10:00 AM to 9:00 PM."
     ],
     intro: [
       "New BEL Road's student and professional community frequently seeks evening dental availability along with specialist expertise for root canals and aesthetic crowns.",
@@ -662,7 +662,7 @@ export const locations: LocationPage[] = [
     ],
     parkingAndTimingTips: [
       "Dedicated parking spaces available directly in front of the clinic at No. 12 Attur Main Road.",
-      "Open Monday through Saturday until 9:00 PM, and Sunday 10:00 AM – 6:00 PM.",
+      "Open Monday through Saturday until 9:00 PM, and Sunday 10:00 AM – 9:00 PM.",
       "Emergency triage available for children's playground dental injuries."
     ],
     intro: [
@@ -673,7 +673,7 @@ export const locations: LocationPage[] = [
     travelNotes: [
       "Quick Route: Doddaballapur Main Road → Yelahanka New Town bypass via Attur Main Road (approx. 7–10 minutes direct drive).",
       "Nearby Landmarks: Just 4 km from Godrej Avenues and Singanayakanahalli Lake junction.",
-      "Hours: Mon–Sat 10:00 AM – 9:00 PM and Sun 10:00 AM – 6:00 PM."
+      "Hours: Mon–Sat 10:00 AM – 9:00 PM and Sun 10:00 AM – 9:00 PM."
     ],
     localHooks: [
       "Specialist dental alternative for Singanayakanahalli families seeking pediatric dentistry and root canal care",

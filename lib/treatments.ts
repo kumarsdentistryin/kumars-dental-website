@@ -1450,7 +1450,7 @@ export const treatments: Treatment[] = [
       {
         question: "Is your dental clinic open on weekends for emergencies?",
         answer:
-          "Yes! We are open Monday through Saturday from 10:00 AM to 9:00 PM, and on Sundays from 10:00 AM to 6:00 PM. Call +91 81972 80019 for urgent slot allocation.",
+          "Yes! We are open Monday through Saturday from 10:00 AM to 9:00 PM, and on Sundays from 10:00 AM to 9:00 PM. Call +91 81972 80019 for urgent slot allocation.",
       },
       {
         question: "Can emergency tooth extractions be done on the same day?",

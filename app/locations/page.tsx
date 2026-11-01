@@ -124,7 +124,7 @@ export default function LocationsIndexPage() {
         <div className="mt-14 bg-slate-50 border border-slate-200 rounded-2xl p-8 text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">Book Your Appointment</h2>
           <p className="text-gray-600 mb-6 max-w-xl mx-auto text-sm sm:text-base">
-            Call, WhatsApp, or schedule online — our clinic is open Monday through Saturday 10:00 AM – 9:00 PM and Sunday 10:00 AM – 6:00 PM.
+            Call, WhatsApp, or schedule online — our clinic is open Monday through Saturday 10:00 AM – 9:00 PM and Sunday 10:00 AM – 9:00 PM.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <Link

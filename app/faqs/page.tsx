@@ -100,7 +100,7 @@ const faqGroups = [
       {
         question: "What are your clinic operating hours?",
         answer:
-          "Kumar's Microscopic Dental Care is open Monday through Saturday from 10:00 AM to 9:00 PM, and on Sunday from 10:00 AM to 6:00 PM. Prior appointment booking is advised.",
+          "Kumar's Microscopic Dental Care is open Monday through Saturday from 10:00 AM to 9:00 PM, and on Sunday from 10:00 AM to 9:00 PM. Prior appointment booking is advised.",
       },
       {
         question: "Where is the clinic located in Bengaluru?",

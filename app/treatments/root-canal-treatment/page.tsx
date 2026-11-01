@@ -9,6 +9,7 @@ import { getDoctor } from "@/lib/doctors";
 import { getTreatment, getRelatedTreatments } from "@/lib/treatments";
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
+import QuickCallbackForm from "@/components/QuickCallbackForm";
 import {
   breadcrumbSchema,
   faqSchema,
@@ -146,6 +147,11 @@ export default function RootCanalTreatmentPage() {
               </svg>
               WhatsApp for RCT
             </a>
+          </div>
+
+          {/* Quick Call-Back Mini Form */}
+          <div className="my-8">
+            <QuickCallbackForm defaultChoice="For me" />
           </div>
 
           {/* Doctor credit */}
@@ -483,7 +489,7 @@ export default function RootCanalTreatmentPage() {
             <p>
               Mon–Sat: 10:00 AM – 9:00 PM
               <br />
-              Sunday: 10:00 AM – 6:00 PM
+              Sunday: 10:00 AM – 9:00 PM
             </p>
           </div>
         </aside>

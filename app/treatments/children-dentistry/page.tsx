@@ -9,6 +9,7 @@ import { getDoctor } from "@/lib/doctors";
 import { getTreatment, getRelatedTreatments } from "@/lib/treatments";
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
+import QuickCallbackForm from "@/components/QuickCallbackForm";
 import {
   breadcrumbSchema,
   faqSchema,
@@ -103,7 +104,7 @@ export default function ChildrenDentistryPage() {
 
           <p className="text-base sm:text-lg opacity-90 max-w-3xl mb-5">
             MDS Pediatric &amp; Preventive Dentist Dr. Prem Kumar R · Attur
-            Main Road, Yelahanka New Town · Open till 9 pm, Sundays 10–6
+            Main Road, Yelahanka New Town · Open till 9 pm, Sundays 10–9
           </p>
 
           {/* CTA buttons */}
@@ -139,6 +140,11 @@ export default function ChildrenDentistryPage() {
               </svg>
               WhatsApp to book
             </a>
+          </div>
+
+          {/* Quick Call-Back Mini Form */}
+          <div className="mb-8">
+            <QuickCallbackForm defaultChoice="For my child" />
           </div>
 
           {/* Trust row */}
@@ -387,7 +393,7 @@ export default function ChildrenDentistryPage() {
             <p>
               Mon–Sat: 10:00 AM – 9:00 PM
               <br />
-              Sunday: 10:00 AM – 6:00 PM
+              Sunday: 10:00 AM – 9:00 PM
             </p>
           </div>
         </aside>

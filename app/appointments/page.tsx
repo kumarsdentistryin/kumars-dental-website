@@ -278,7 +278,7 @@ export default function AppointmentsPage() {
                     <strong>Mon–Sat:</strong> 10:00 AM – 9:00 PM
                   </p>
                   <p className="text-sm text-gray-700 mb-3">
-                    <strong>Sunday:</strong> 10:00 AM – 6:00 PM
+                    <strong>Sunday:</strong> 10:00 AM – 9:00 PM
                   </p>
                   <a
                     href={`tel:${SITE.phones.primaryTel}`}

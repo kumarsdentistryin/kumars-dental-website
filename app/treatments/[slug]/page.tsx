@@ -14,6 +14,7 @@ import {
 } from "@/lib/treatments";
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
+import QuickCallbackForm from "@/components/QuickCallbackForm";
 import {
   breadcrumbSchema,
   faqSchema,
@@ -98,6 +99,9 @@ export default async function TreatmentPage({ params }: Props) {
           </p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">{treatment.name}</h1>
           <p className="text-lg opacity-95 max-w-3xl">{treatment.heroSubtitle}</p>
+          <div className="my-8">
+            <QuickCallbackForm defaultChoice="For me" />
+          </div>
           <p className="mt-4 text-sm opacity-80">
             Led by{" "}
             <Link href={doctor.path} className="underline font-semibold">
@@ -326,7 +330,7 @@ export default async function TreatmentPage({ params }: Props) {
             <p className="font-semibold text-gray-900 mb-1">Clinic hours</p>
             <p>
               Mon–Sat: 10:00 AM – 9:00 PM<br />
-              Sunday: 10:00 AM – 6:00 PM
+              Sunday: 10:00 AM – 9:00 PM
             </p>
           </div>
         </aside>

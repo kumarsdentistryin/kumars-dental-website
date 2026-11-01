@@ -140,7 +140,7 @@ export default function Footer() {
 
       <div className="border-t border-gray-700 pt-6 text-center text-gray-400 text-sm max-w-7xl mx-auto">
         <address className="not-italic text-sm text-gray-300 mb-4 leading-relaxed font-normal">
-          Kumar&apos;s Microscopic Dental Care, No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bengaluru, Karnataka 560064 &middot; +91 81972 80019 &middot; Front desk +91 80882 66714 &middot; Mon–Sat 10:00 AM–9:00 PM, Sun 10:00 AM–6:00 PM
+          Kumar&apos;s Microscopic Dental Care, No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bengaluru, Karnataka 560064 &middot; +91 81972 80019 &middot; Front desk +91 80882 66714 &middot; Mon–Sat 10:00 AM–9:00 PM, Sun 10:00 AM–9:00 PM
         </address>
         <p className="mb-2 text-xs text-gray-400">
           MDS Specialists:{" "}

@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import SiteShell from "@/components/SiteShell";
 import JsonLd from "@/components/JsonLd";
 import LiveReviewMarquee from "@/components/LiveReviewMarquee";
+import QuickCallbackForm from "@/components/QuickCallbackForm";
 import { SITE, SITE_URL, whatsappBookingUrl } from "@/lib/site";
 import { treatments } from "@/lib/treatments";
 import { doctors } from "@/lib/doctors";
@@ -92,6 +93,13 @@ export default function Home() {
               sizes="(max-width: 768px) 100vw, 500px"
             />
           </div>
+        </div>
+      </section>
+
+      {/* Quick Call-Back Form directly below hero */}
+      <section className="bg-slate-900/5 py-8 px-4 border-y border-slate-200/60">
+        <div className="max-w-7xl mx-auto">
+          <QuickCallbackForm defaultChoice="For me" />
         </div>
       </section>
 

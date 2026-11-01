@@ -36,11 +36,11 @@ export const SITE = {
   },
   hours: {
     weekdays: "Mon–Sat: 10:00 AM – 9:00 PM",
-    sunday: "Sun: 10:00 AM – 6:00 PM",
-    schema: ["Mo-Sa 10:00-21:00", "Su 10:00-18:00"] as string[],
+    sunday: "Sun: 10:00 AM – 9:00 PM",
+    schema: ["Mo-Sa 10:00-21:00", "Su 10:00-21:00"] as string[],
     display: [
       { days: "Monday – Saturday", hours: "10:00 AM – 9:00 PM" },
-      { days: "Sunday", hours: "10:00 AM – 6:00 PM" },
+      { days: "Sunday", hours: "10:00 AM – 9:00 PM" },
     ],
   },
   mapsUrl: "https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8",

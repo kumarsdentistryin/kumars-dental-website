@@ -223,7 +223,7 @@ export default async function LocationPage({ params }: Props) {
             <a className="text-red-700 hover:underline font-semibold" href={`tel:${SITE.phones.secondaryTel}`}>
               {SITE.phones.secondary}
             </a><br />
-            Hours: Mon–Sat 10:00 AM – 9:00 PM &middot; Sun 10:00 AM – 6:00 PM
+            Hours: Mon–Sat 10:00 AM – 9:00 PM &middot; Sun 10:00 AM – 9:00 PM
           </address>
 
           {/* Embedded Google Map */}

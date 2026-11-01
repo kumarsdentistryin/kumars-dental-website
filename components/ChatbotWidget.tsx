@@ -42,7 +42,7 @@ const knowledgeBase = [
   },
   {
     triggers: ['hour', 'time', 'timing', 'open', 'sunday', 'weekend'],
-    answer: `We are open 7 days a week! Monday–Saturday: 10:00 AM – 9:00 PM; Sunday: 10:00 AM – 6:00 PM. Evening slots available after work/school.`,
+    answer: `We are open 7 days a week! Monday–Saturday: 10:00 AM – 9:00 PM; Sunday: 10:00 AM – 9:00 PM. Evening slots available after work/school.`,
     action: { text: "Schedule Appointment Slot", href: "/appointments" },
   },
   {

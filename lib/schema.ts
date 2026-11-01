@@ -54,15 +54,10 @@ export function clinicGraphSchema() {
               "Thursday",
               "Friday",
               "Saturday",
+              "Sunday",
             ],
             opens: "10:00",
             closes: "21:00",
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: "Sunday",
-            opens: "10:00",
-            closes: "18:00",
           },
         ],
         areaServed: [

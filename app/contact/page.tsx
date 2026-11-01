@@ -9,7 +9,7 @@ import { locations } from "@/lib/locations";
 export const metadata: Metadata = {
   title: "Contact | Kumar's Microscopic Dental Care Yelahanka",
   description:
-    "Contact Kumar's Dental in Yelahanka: phones, hours Mon–Sat 10 AM–9 PM / Sun 10 AM–6 PM, address, WhatsApp booking.",
+    "Contact Kumar's Dental in Yelahanka: phones, hours Mon–Sat 10 AM–9 PM / Sun 10 AM–9 PM, address, WhatsApp booking.",
   alternates: { canonical: `${SITE_URL}/contact` },
 };
 

@@ -4,7 +4,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://kumarsdenti
 
 export const SITE = {
   name: "Kumar's Microscopic Dental Care",
-  shortName: "Kumar's Dental",
+  shortName: "Kumar's Microscopic Dental Care",
   tagline: "Precision • Compassion • Trust",
   url: SITE_URL,
   email: "kumarsdentistry.in@gmail.com",
@@ -18,17 +18,17 @@ export const SITE = {
     number: "918197280019",
     url: "https://wa.me/918197280019",
     bookingMessage: encodeURIComponent(
-      "Hi Kumar's Dental, I'd like to book an appointment."
+      "Hi Kumar's Microscopic Dental Care, I'd like to book an appointment."
     ),
   },
   address: {
-    street: "No.12, 1st Floor, Attur Main Road",
+    street: "No.12, 1st Floor, Attur Main Road, Attur Layout",
     locality: "Yelahanka New Town",
-    city: "Bangalore",
+    city: "Bengaluru",
     region: "Karnataka",
     postalCode: "560064",
     country: "IN",
-    full: "No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bangalore 560064",
+    full: "No.12, 1st Floor, Attur Main Road, Attur Layout, Yelahanka New Town, Bengaluru, Karnataka 560064, India",
   },
   geo: {
     latitude: 13.1016255,
@@ -44,11 +44,7 @@ export const SITE = {
     ],
   },
   mapsUrl: "https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8",
-  rating: {
-    value: 4.9,
-    count: 250,
-    display: "4.9/5",
-  },
+  /* Ratings pulled from live Google profile only */
   paymentAccepted: ["Cash", "UPI", "Credit Card", "Debit Card", "PhonePe", "Google Pay"],
   priceRange: "₹₹",
   logo: "/website-images/kd-logo.jpg",

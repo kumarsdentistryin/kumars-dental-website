@@ -66,9 +66,15 @@ export default async function BlogPostPage({ params }: Props) {
           <p className="text-sm opacity-80 mb-2">{post.category}</p>
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">{post.title}</h1>
           <p className="opacity-90 mb-2">{post.excerpt}</p>
-          <p className="text-sm opacity-75">
-            Published {post.datePublished} · {post.readMinutes} min read · Reviewed by{" "}
-            {post.reviewerName}
+          <p className="text-xs sm:text-sm opacity-90 mt-4 bg-white/10 backdrop-blur-xs p-3 rounded-lg border border-white/15">
+            Written by{" "}
+            <Link
+              href={post.authorId === "roshini" ? "/doctors/dr-rv-roshini" : "/doctors/dr-prem-kumar"}
+              className="underline font-semibold hover:text-amber-300"
+            >
+              {post.authorName}
+            </Link>{" "}
+            · Medically reviewed by {post.reviewerName} · Updated {post.lastReviewed || post.dateModified || post.datePublished}
           </p>
         </div>
       </section>

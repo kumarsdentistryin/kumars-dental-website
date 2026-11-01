@@ -109,8 +109,7 @@ export default function AboutPage() {
           for prosthodontic crowns, bridges, dental implants, and smile design.
         </p>
         <p className="text-gray-700">
-          Rated {SITE.rating.display} from {SITE.rating.count}+ reviews. Payments via UPI, cards,
-          and cash.
+          Payments accepted via UPI, cards, and cash.
         </p>
       </div>
     </SiteShell>

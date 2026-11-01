@@ -1,11 +1,14 @@
 import { SITE, SITE_URL } from "./site";
 import { doctors, type Doctor, doctorAbsoluteUrl } from "./doctors";
 import type { Treatment } from "./treatments";
-import { locations, type LocationPage } from "./locations";
+import type { LocationPage } from "./locations";
 import type { BlogPost } from "./blog/posts";
 
 export type BreadcrumbItem = { name: string; path: string };
 
+/**
+ * Site-wide Clinic + WebSite Schema Graph (Standardized on every page)
+ */
 export function clinicGraphSchema() {
   return {
     "@context": "https://schema.org",
@@ -15,25 +18,15 @@ export function clinicGraphSchema() {
         "@id": "https://kumarsdentistry.in/#clinic",
         name: "Kumar's Microscopic Dental Care",
         url: "https://kumarsdentistry.in/",
-        logo: "https://kumarsdentistry.in/TO_FILL_logo.png",
-        image: "https://kumarsdentistry.in/TO_FILL_clinic-exterior.jpg",
+        logo: "https://kumarsdentistry.in/website-images/kd-logo.jpg",
+        image: "[[FILL: absolute URL of a real clinic exterior/reception photo]]",
         telephone: "+918197280019",
-        contactPoint: [
-          {
-            "@type": "ContactPoint",
-            telephone: "+918197280019",
-            contactType: "appointments",
-          },
-          {
-            "@type": "ContactPoint",
-            telephone: "+918088266714",
-            contactType: "customer service",
-          },
-        ],
+        email: "kumarsdentistry.in@gmail.com",
+        priceRange: "[[FILL: e.g. ₹₹ — owner to confirm]]",
         address: {
           "@type": "PostalAddress",
-          streetAddress: "No.12, 1st Floor, Attur Main Road",
-          addressLocality: "Yelahanka New Town",
+          streetAddress: "No.12, 1st Floor, Attur Main Road, Attur Layout",
+          addressLocality: "Yelahanka New Town, Bengaluru",
           addressRegion: "Karnataka",
           postalCode: "560064",
           addressCountry: "IN",
@@ -60,70 +53,44 @@ export function clinicGraphSchema() {
             closes: "21:00",
           },
         ],
+        paymentAccepted: "Cash, Credit Card, Debit Card, UPI",
+        medicalSpecialty: ["Pediatric", "Dentistry"],
         areaServed: [
-          { "@type": "Place", name: "Yelahanka" },
-          { "@type": "Place", name: "Yelahanka New Town" },
-          { "@type": "Place", name: "Attur" },
-          { "@type": "Place", name: "Jakkur" },
-          { "@type": "Place", name: "Thanisandra" },
-          { "@type": "Place", name: "Hebbal" },
-          { "@type": "Place", name: "Sahakara Nagar" },
-          { "@type": "Place", name: "Kogilu" },
-          { "@type": "Place", name: "Vidyaranyapura" },
-          { "@type": "Place", name: "RT Nagar" },
+          "Yelahanka",
+          "Yelahanka New Town",
+          "Attur Layout",
+          "Puttenahalli",
+          "Kogilu",
+          "Jakkur",
+          "Allalasandra",
+          "Vidyaranyapura",
+          "Bagalur",
+          "Thanisandra",
+          "Hebbal",
+          "Sahakar Nagar",
+          "Singanayakanahalli",
+          "RT Nagar",
+          "New BEL Road",
         ],
-        medicalSpecialty: ["Dentistry", "Pediatric", "Endodontics"],
-        availableService: [
-          {
-            "@type": "MedicalProcedure",
-            name: "Microscope-assisted root canal treatment",
-            url: "https://kumarsdentistry.in/treatments/microscopic-dentistry",
-          },
-          {
-            "@type": "MedicalProcedure",
-            name: "Pediatric dentistry",
-            url: "https://kumarsdentistry.in/treatments/children-dentistry",
-          },
-          {
-            "@type": "MedicalProcedure",
-            name: "Clear aligners / Invisalign",
-            url: "https://kumarsdentistry.in/treatments/invisible-aligners",
-          },
-          {
-            "@type": "MedicalProcedure",
-            name: "iTero 3D intraoral scan",
-            url: "https://kumarsdentistry.in/treatments/itero-3d-scanner",
-          },
-        ],
-        paymentAccepted: "UPI, Credit Card, Debit Card, Cash",
-        currenciesAccepted: "INR",
         employee: [
-          { "@id": "https://drpremkumar.in/#doctor" },
-          { "@id": "https://kumarsdentistry.in/doctors/dr-rv-roshini#doctor" },
+          { "@id": "https://kumarsdentistry.in/doctors/dr-prem-kumar#physician" },
+          { "@id": "https://kumarsdentistry.in/doctors/dr-rv-roshini#physician" },
         ],
         sameAs: [
           "https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8",
-          "https://drpremkumar.in/",
-          "TO_FILL_practo_clinic_url",
-          "TO_FILL_justdial_url",
-          "TO_FILL_lybrate_url",
-          "TO_FILL_instagram",
-          "TO_FILL_facebook",
+          "https://www.practo.com/bangalore/clinic/kumar-s-microscopic-dental-care-yelahanka-new-town",
+          "[[FILL: Instagram URL or delete]]",
+          "[[FILL: Facebook URL or delete]]",
+          "[[FILL: Justdial URL or delete]]",
         ],
-      },
-      {
-        "@type": "Physician",
-        "@id": "https://drpremkumar.in/#doctor",
-        name: "Dr. Prem Kumar R",
-        url: "https://kumarsdentistry.in/doctors/dr-prem-kumar",
-        sameAs: ["https://drpremkumar.in/"],
-        worksFor: { "@id": "https://kumarsdentistry.in/#clinic" },
       },
       {
         "@type": "WebSite",
         "@id": "https://kumarsdentistry.in/#website",
         url: "https://kumarsdentistry.in/",
+        name: "Kumar's Microscopic Dental Care",
         publisher: { "@id": "https://kumarsdentistry.in/#clinic" },
+        inLanguage: "en-IN",
       },
     ],
   };
@@ -131,146 +98,148 @@ export function clinicGraphSchema() {
 
 export function breadcrumbSchema(items: BreadcrumbItem[]) {
   return {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: items.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: `${SITE_URL}${item.path}`,
+      item: item.path.startsWith("http") ? item.path : `${SITE_URL}${item.path}`,
     })),
   };
 }
 
 export function faqSchema(faqs: { question: string; answer: string }[]) {
   return {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((faq) => ({
+    mainEntity: faqs.map((f) => ({
       "@type": "Question",
-      name: faq.question,
+      name: f.question,
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.answer,
+        text: f.answer,
       },
     })),
   };
 }
 
-export function organizationSchema() {
-  return clinicGraphSchema();
-}
+/**
+ * Doctor/Physician Schema strictly conforming to Part B guidelines:
+ * Dr. Prem Kumar: single canonical @id https://kumarsdentistry.in/doctors/dr-prem-kumar#physician with sameAs drpremkumar.in
+ */
+export function doctorPhysicianSchema(doctor: Doctor) {
+  if (doctor.id === "prem") {
+    return {
+      "@type": "Physician",
+      "@id": "https://kumarsdentistry.in/doctors/dr-prem-kumar#physician",
+      name: "Dr. Prem Kumar R",
+      url: "https://kumarsdentistry.in/doctors/dr-prem-kumar",
+      image: "https://kumarsdentistry.in/website-images/dr-prem-kumar.webp",
+      medicalSpecialty: "Pediatric",
+      jobTitle: "MDS Pediatric & Preventive Dentist",
+      worksFor: { "@id": "https://kumarsdentistry.in/#clinic" },
+      alumniOf: [
+        { "@type": "CollegeOrUniversity", name: "Rajiv Gandhi University of Health Sciences" },
+        { "@type": "CollegeOrUniversity", name: "Ramaiah University of Applied Sciences" },
+      ],
+      hasCredential: [
+        { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "BDS" },
+        { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MDS Paedodontics and Preventive Dentistry" },
+      ],
+      identifier: { "@type": "PropertyValue", propertyID: "KSDC Registration", value: "47094 A" },
+      knowsAbout: ["Pediatric dentistry", "Microscopic root canal treatment", "Pulpectomy"],
+      sameAs: [
+        "https://drpremkumar.in/",
+        "https://www.practo.com/bangalore/doctor/prem-kumar-r-dentist",
+      ],
+    };
+  }
 
-export function websiteSchema() {
+  // Dr. RV Roshini
   return {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": `${SITE_URL}/#website`,
-    url: SITE_URL,
-    name: SITE.name,
-    publisher: { "@id": `${SITE_URL}/#clinic` },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${SITE_URL}/search?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
+    "@type": "Physician",
+    "@id": "https://kumarsdentistry.in/doctors/dr-rv-roshini#physician",
+    name: "Dr. RV Roshini",
+    url: "https://kumarsdentistry.in/doctors/dr-rv-roshini",
+    image: "https://kumarsdentistry.in/website-images/dr-roshini.webp",
+    jobTitle: "MDS Prosthodontist",
+    worksFor: { "@id": "https://kumarsdentistry.in/#clinic" },
+    alumniOf: [
+      { "@type": "CollegeOrUniversity", name: "[[FILL: BDS university]]" },
+      { "@type": "CollegeOrUniversity", name: "[[FILL: MDS university]]" },
+    ],
+    hasCredential: [
+      { "@type": "EducationalOccupationalCredential", credentialCategory: "degree", name: "MDS Prosthodontics" },
+    ],
+    identifier: { "@type": "PropertyValue", propertyID: "KSDC Registration", value: "33149 A" },
+    knowsAbout: ["Dental implants", "Zirconia crowns", "Bridges", "Dentures", "Smile design", "Clear aligners"],
+    sameAs: ["[[FILL: Practo profile URL or delete]]"],
   };
 }
+
+export const physicianSchema = doctorPhysicianSchema;
 
 export function personSchema(doctor: Doctor) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": `${doctorAbsoluteUrl(doctor)}#person`,
-    name: doctor.name,
-    url: doctorAbsoluteUrl(doctor),
-    image: `${SITE_URL}${doctor.image}`,
-    jobTitle: doctor.credentials,
-    worksFor: { "@id": `${SITE_URL}/#clinic` },
-    alumniOf: doctor.alumniOf.map((name) => ({
-      "@type": "CollegeOrUniversity",
-      name,
-    })),
-    ...(doctor.kdcRegistration
-      ? {
-          identifier: {
-            "@type": "PropertyValue",
-            name: "Dental Council Registration Number",
-            value: doctor.kdcRegistration,
-            description: doctor.council || "Karnataka State Dental Council",
-          },
-        }
-      : {}),
-    knowsAbout: doctor.knowsAbout,
-    description: doctor.authorityStatement,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: SITE.address.street,
-      addressLocality: SITE.address.locality,
-      addressRegion: SITE.address.region,
-      postalCode: SITE.address.postalCode,
-      addressCountry: SITE.address.country,
-    },
-  };
+  return doctorPhysicianSchema(doctor);
 }
 
-export function physicianSchema(doctor: Doctor) {
+/**
+ * Treatment Page Full Schema Graph (MedicalWebPage + MedicalProcedure + Service + BreadcrumbList + FAQPage)
+ */
+export function treatmentPageSchema(treatment: Treatment, doctor: Doctor, crumbs: BreadcrumbItem[]) {
+  const pageUrl = `${SITE_URL}/treatments/${treatment.slug}`;
+  const doctorPhysicianId = doctor.id === "prem"
+    ? "https://kumarsdentistry.in/doctors/dr-prem-kumar#physician"
+    : "https://kumarsdentistry.in/doctors/dr-rv-roshini#physician";
+
   return {
     "@context": "https://schema.org",
-    "@type": "Physician",
-    "@id": `${doctorAbsoluteUrl(doctor)}#physician`,
-    name: doctor.name,
-    url: doctorAbsoluteUrl(doctor),
-    image: `${SITE_URL}${doctor.image}`,
-    medicalSpecialty: doctor.specializations,
-    knowsAbout: doctor.knowsAbout,
-    description: doctor.authorityStatement,
-    worksFor: { "@id": `${SITE_URL}/#clinic` },
-    ...(doctor.kdcRegistration
-      ? {
-          identifier: {
-            "@type": "PropertyValue",
-            name: "State Dental Council Registration (Part A)",
-            value: doctor.kdcRegistration,
-            description: doctor.council || "Karnataka State Dental Council",
-          },
-        }
-      : {}),
-    alumniOf: doctor.alumniOf.map((name) => ({
-      "@type": "CollegeOrUniversity",
-      name,
-    })),
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: SITE.address.street,
-      addressLocality: SITE.address.locality,
-      addressRegion: SITE.address.region,
-      postalCode: SITE.address.postalCode,
-      addressCountry: SITE.address.country,
-    },
-    telephone: SITE.phones.primaryTel,
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: `${treatment.name} in Yelahanka, Bengaluru`,
+        about: { "@id": `${pageUrl}#procedure` },
+        author: { "@id": doctorPhysicianId },
+        reviewedBy: { "@id": doctorPhysicianId },
+        lastReviewed: treatment.lastUpdated || "[[FILL: YYYY-MM-DD]]",
+        publisher: { "@id": "https://kumarsdentistry.in/#clinic" },
+      },
+      {
+        "@type": "MedicalProcedure",
+        "@id": `${pageUrl}#procedure`,
+        name: treatment.name,
+        procedureType: "https://schema.org/TherapeuticProcedure",
+        bodyLocation: "Tooth",
+        howPerformed: treatment.process.slice(0, 3).join(". "),
+        availableService: { "@id": "https://kumarsdentistry.in/#clinic" },
+      },
+      {
+        "@type": "Service",
+        serviceType: treatment.name,
+        provider: { "@id": "https://kumarsdentistry.in/#clinic" },
+        areaServed: "Yelahanka, Bengaluru",
+        offers: {
+          "@type": "Offer",
+          priceCurrency: "INR",
+          price: "[[FILL: starting price or delete offers]]",
+        },
+      },
+      breadcrumbSchema(crumbs),
+      faqSchema(treatment.faqs),
+      doctorPhysicianSchema(doctor),
+    ],
   };
 }
 
 export function medicalProcedureSchema(treatment: Treatment, doctor: Doctor) {
   return {
-    "@context": "https://schema.org",
     "@type": "MedicalProcedure",
     name: treatment.name,
     description: treatment.overview,
     url: `${SITE_URL}/treatments/${treatment.slug}`,
     procedureType: treatment.category,
-    howPerformed: treatment.process
-      .map((step, i) => `${i + 1}. ${step}`)
-      .join("\n"),
-    preparation: treatment.whoNeedsIt.join("; "),
-    followup: treatment.recovery,
-    provider: {
-      "@id": "https://kumarsdentistry.in/#clinic",
-    },
+    provider: { "@id": "https://kumarsdentistry.in/#clinic" },
     performer: {
       "@type": "Physician",
       name: doctor.name,
@@ -281,9 +250,8 @@ export function medicalProcedureSchema(treatment: Treatment, doctor: Doctor) {
 
 export function locationDentistSchema(location: LocationPage) {
   return {
-    "@context": "https://schema.org",
     "@type": "WebPage",
-    name: `Dentist near ${location.name}, Bengaluru | Pediatric & Microscopic Dental Care | Kumar's Dental`,
+    name: `Dentist near ${location.name}, Bengaluru | Pediatric & Microscopic Dental Care`,
     url: `${SITE_URL}/locations/${location.slug}`,
     about: { "@id": "https://kumarsdentistry.in/#clinic" },
     spatialCoverage: {
@@ -293,27 +261,38 @@ export function locationDentistSchema(location: LocationPage) {
   };
 }
 
-export function articleSchema(post: BlogPost) {
+export function articleSchema(post: BlogPost, doctorAuthor?: Doctor) {
+  const authorId = post.authorId === "roshini"
+    ? "https://kumarsdentistry.in/doctors/dr-rv-roshini#physician"
+    : "https://kumarsdentistry.in/doctors/dr-prem-kumar#physician";
+
   return {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "MedicalWebPage",
     headline: post.title,
     description: post.excerpt,
     datePublished: post.datePublished,
     dateModified: post.dateModified || post.datePublished,
+    lastReviewed: post.dateModified || post.datePublished,
     author: {
-      "@type": "Person",
+      "@type": "Physician",
+      "@id": authorId,
       name: post.authorName,
+      url: authorId.replace("#physician", ""),
     },
-    ...(post.reviewerName
-      ? { reviewer: { "@type": "Person", name: post.reviewerName } }
-      : {}),
+    reviewedBy: {
+      "@type": "Physician",
+      "@id": authorId,
+      name: post.reviewerName,
+      url: authorId.replace("#physician", ""),
+    },
     publisher: {
       "@type": "Organization",
-      name: SITE.name,
+      "@id": "https://kumarsdentistry.in/#clinic",
+      name: "Kumar's Microscopic Dental Care",
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_URL}${SITE.logo}`,
+        url: "https://kumarsdentistry.in/website-images/kd-logo.jpg",
       },
     },
     mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,

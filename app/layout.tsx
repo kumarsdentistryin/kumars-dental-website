@@ -65,6 +65,10 @@ export const metadata: Metadata = {
     google: "ChewK2TICyuIqOsm9r95lsEqa1j5MPSn-16w9MpNzPA",
   },
   alternates: {
+    canonical: SITE_URL,
+    languages: {
+      "en-IN": SITE_URL,
+    },
     types: {
       "application/rss+xml": `${SITE_URL}/feed.xml`,
     },

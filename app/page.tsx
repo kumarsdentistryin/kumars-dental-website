@@ -298,6 +298,37 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* Clinic Location & Map Section */}
+      <section className="py-14 px-4 bg-white border-t border-slate-200">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-8">
+            <span className="text-xs font-bold uppercase tracking-wider text-red-600 bg-red-100 px-3 py-1 rounded-full">
+              📍 Clinic Location
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
+              Visit Kumar&apos;s Microscopic Dental Care in Yelahanka New Town
+            </h2>
+            <p className="text-gray-600 text-sm max-w-2xl mx-auto mt-2">
+              No.12, 1st Floor, Attur Main Road, Attur Layout, Yelahanka New Town, Bengaluru, Karnataka 560064 &middot; Open Monday–Sunday 10:00 AM – 9:00 PM
+            </p>
+          </div>
+          <div className="rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.008398418086!2d77.56442087599026!3d13.101625487225722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.10!3m3!1m2!1s0x3bae190013b5bf0b%3A0x7d022ff77dfa8ba8!2sKumar&#39;s%20Microscopic%20Dental%20Care!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="100%"
+              height="400"
+              style={{ border: 0 }}
+              allowFullScreen={false}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Google Map - Kumar's Microscopic Dental Care Clinic in Yelahanka New Town"
+              className="w-full h-80 sm:h-96"
+            />
+          </div>
+        </div>
+      </section>
+
       <section className="py-14 px-4 bg-linear-to-r from-slate-800 to-blue-900 text-white text-center">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold mb-4">Ready to book?</h2>

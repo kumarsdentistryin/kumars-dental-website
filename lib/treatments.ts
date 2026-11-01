@@ -10,6 +10,7 @@ export type Treatment = {
   metaDescription: string;
   keywords: string[];
   heroSubtitle: string;
+  answerFirst?: string;
   overview: string;
   whoNeedsIt: string[];
   symptoms: string[];
@@ -37,9 +38,8 @@ export const treatments: Treatment[] = [
     slug: "root-canal-treatment",
     name: "Microscopic Root Canal Treatment",
     shortName: "Root Canal Treatment",
-    metaTitle: "Microscopic Root Canal Bangalore | Painless Single-Sitting RCT | Dr. Prem Kumar",
-    metaDescription:
-      "Specialist microscopic endodontics & root canal treatment in Bangalore (Yelahanka New Town) by Dr. Prem Kumar R (KSDC 47094 A). Single-sitting RCT under 25x magnification. Call +91 81972 80019.",
+    metaTitle: "Root Canal in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Microscopic root canal treatment in Yelahanka by Dr. Prem Kumar R. Gentle single-sitting RCT under 25x magnification. Book now — open 7 days till 9 PM.",
     keywords: [
       "microscopic endodontics dentistry bangalore",
       "microscopic root canal bangalore",
@@ -67,6 +67,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Magnification-guided microscopic endodontics at our Attur / Yelahanka New Town clinic—precision canal care with Dr. Prem Kumar R (MDS, KSDC 47094 A).",
+    answerFirst: "Microscopic root canal treatment in Yelahanka at Kumar's Microscopic Dental Care removes infected dental pulp under 25x magnification to preserve natural teeth. Performed by specialist Dr. Prem Kumar R (MDS), single-visit options take 45–90 minutes. Call +91 81972 80019 or WhatsApp to book.",
     overview:
       "Root canal treatment removes infected or inflamed pulp from inside a tooth, then cleans and seals the canal system so the natural tooth can be retained. At Kumar's Microscopic Dental Care on Attur Main Road, Yelahanka New Town, Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry; formerly Associate Professor at Ramaiah) performs many RCTs under microscopic magnification to improve visualisation of fine canals, calcified anatomy, and cracks.",
     whoNeedsIt: [
@@ -118,30 +119,37 @@ export const treatments: Treatment[] = [
       "When canals are thoroughly disinfected under magnification and promptly sealed with a quality crown, tooth retention rates exceed 95% in clinical literature.",
     faqs: [
       {
-        question: "Is microscopic RCT better than conventional root canal?",
-        answer:
-          "Yes. High-power magnification (up to 25x) and co-axial illumination allow Dr. Prem Kumar R to locate extra canals, narrow calcified roots, and micro-cracks that are completely invisible to the naked eye.",
+        question: "Is microscopic root canal treatment painful?",
+        answer: "No. With computerized local anesthesia and 25x surgical magnification, the treatment is gentle, precise, and virtually pain-free.",
       },
       {
-        question: "Can a root canal be done on a tooth that already has a crown?",
-        answer:
-          "Yes. We can access the pulp chamber directly through a precision window in the crown or remove the old crown if there is recurrent decay underneath, treat the root canal, and place a fresh crown.",
+        question: "How many visits does a root canal take?",
+        answer: "Most primary root canal cases at our Yelahanka clinic are completed in a single 60–90 minute sitting. Severely infected cases with active drainage may require two visits.",
       },
       {
-        question: "Is root canal treatment painful?",
-        answer:
-          "No. Modern computerized local anesthesia ensures the entire procedure is comfortable and pain-free. Most patients report immediate relief from their throbbing toothache.",
+        question: "Why is a microscope necessary for a root canal?",
+        answer: "Dental surgical microscopes provide up to 25x magnification and direct coaxial illumination, allowing the endodontist to spot calcified hidden canals, cracks, and avoid procedural errors.",
       },
       {
-        question: "Is root canal safe during pregnancy?",
-        answer:
-          "Yes. Emergency dental care and root canal treatments are safe during pregnancy, especially during the second trimester, using pregnancy-safe local anesthetics and protective lead aprons.",
+        question: "Do I always need a crown (cap) after an RCT?",
+        answer: "For premolars and molars (back chewing teeth), a crown is strongly recommended to protect against structural fracture under chewing loads. Front teeth may only require a composite restoration if substantial natural enamel remains.",
       },
       {
-        question: "Will I need a crown after a root canal?",
-        answer:
-          "For premolars and molars (back teeth), a dental crown is strongly recommended to protect the brittle tooth structure from biting fractures. Dr. RV Roshini, MDS Prosthodontist, designs precision zirconia or ceramic crowns.",
+        question: "How long does a root-canal-treated tooth last?",
+        answer: "With an accurate coronal seal (crown) and routine oral hygiene, a root-canal-treated tooth can last decades or a lifetime.",
       },
+      {
+        question: "What should I eat right after a root canal procedure?",
+        answer: "Wait until the numbness completely wears off before chewing. Stick to soft foods like rice, dal, idlis, and curd for the first 24 hours, avoiding hard or sticky foods on the treated side.",
+      },
+      {
+        question: "What is the cost of root canal treatment in Yelahanka?",
+        answer: "Root canal treatment costs depend on tooth type (front tooth vs. multi-canal molar) and whether surgical stereomicroscopy is used ([[FILL: exact clinic fee range]]). An intraoral exam and digital RVG radiograph confirm exact pricing.",
+      },
+      {
+        question: "Can a previously failed root canal be retreated (Re-RCT)?",
+        answer: "Yes. Under microscope magnification, old filling materials and ledges can be safely cleared, disinfected, and resealed to save the tooth.",
+      }
     ],
     relatedSlugs: ["microscopic-dentistry", "crowns", "emergency-dentistry"],
     leadDoctor: "prem",
@@ -153,9 +161,8 @@ export const treatments: Treatment[] = [
     slug: "dental-implants",
     name: "Dental Implants",
     shortName: "Dental Implants",
-    metaTitle: "Dental Implants Bangalore | Implant Cost & Crowns | Dr. RV Roshini",
-    metaDescription:
-      "Permanent dental implants in Bangalore (Yelahanka New Town) led by prosthodontist Dr. RV Roshini. Single tooth, multiple teeth, All-on-4 implants & custom zirconia crowns. Book consultation.",
+    metaTitle: "Dental Implants in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Permanent dental implants in Yelahanka by prosthodontist Dr. RV Roshini. Computer-guided placement & lifelike zirconia crowns. Open 7 days till 9 PM.",
     keywords: [
       "dental implants Bangalore",
       "affordable dental implants near me",
@@ -172,6 +179,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Titanium implant fixtures restored with custom crowns or bridges for a durable tooth replacement solution.",
+    answerFirst: "Dental implants in Yelahanka at Kumar's Microscopic Dental Care provide durable tooth replacements anchored into the jawbone. Led by Dr. RV Roshini, MDS Prosthodontist, surgical placement takes 30–60 minutes followed by custom zirconia crowns. Call +91 81972 80019 or WhatsApp to schedule.",
     overview:
       "Dental implants replace missing tooth roots with biocompatible titanium or ceramic fixtures that fuse securely into the jawbone to support crowns, bridges, or fixed full-arch teeth. At Kumar's Microscopic Dental Care in Yelahanka, implant planning and prosthetic restorations are led by Dr. RV Roshini, MDS Prosthodontist & Implant Specialist.",
     whoNeedsIt: [
@@ -218,25 +226,33 @@ export const treatments: Treatment[] = [
       "Modern dental implants boast over 98% long-term clinical success when maintained with routine dental check-ups and daily brushing.",
     faqs: [
       {
-        question: "How much do dental implants cost in Bangalore?",
-        answer:
-          "In Bangalore, single dental implants typically range from ₹25,000 to ₹55,000+ depending on the implant brand (e.g. Osstem, Nobel Biocare), bone grafting requirements, and whether a metal-ceramic or premium zirconia crown is chosen.",
+        question: "How long does a dental implant procedure take?",
+        answer: "Placing a single titanium implant fixture takes approximately 30 to 45 minutes under local anesthesia. Osseointegration (bone fusion) follows over 2 to 3 months before crown placement.",
       },
       {
-        question: "Is getting a dental implant painful?",
-        answer:
-          "The implant procedure is performed under gentle local anesthesia and is virtually painless. Most patients describe it as easier and less uncomfortable than a standard tooth extraction.",
+        question: "Is the dental implant surgery painful?",
+        answer: "No. Performed under gentle local anesthesia, patients generally experience minimal to no pain during surgery, describing recovery as milder than a routine extraction.",
       },
       {
-        question: "Who designs my implant teeth at Kumar's Dental?",
-        answer:
-          "Dr. RV Roshini, MDS Prosthodontist & Implant Specialist, personally designs and fits your custom abutment and crown for optimal bite alignment and lifelike aesthetics.",
+        question: "How long do dental implants last?",
+        answer: "With good oral hygiene and biannual checkups, dental implants routinely last 20 to 25 years or a lifetime.",
       },
       {
-        question: "Can dental implants replace all my missing teeth?",
-        answer:
-          "Yes. With All-on-4 or All-on-6 implant protocols, we can restore an entire upper or lower jaw of missing teeth with fixed, permanent teeth.",
+        question: "Am I a candidate for dental implants if I have low bone density?",
+        answer: "Yes. Advanced techniques like localized bone grafting or sinus lifting performed by Dr. RV Roshini (MDS Prosthodontist) can restore adequate bone support.",
       },
+      {
+        question: "What is the difference between an implant and a dental bridge?",
+        answer: "An implant replaces the missing tooth root independently without trimming adjacent healthy teeth. A bridge requires grinding down neighboring teeth for support.",
+      },
+      {
+        question: "Can diabetic patients safely receive dental implants?",
+        answer: "Yes, provided diabetes is reasonably controlled with stable HbA1c levels and sound post-operative care.",
+      },
+      {
+        question: "What is the cost of a dental implant in Yelahanka?",
+        answer: "Single tooth dental implant packages (fixture, abutment, and zirconia crown) depend on the international implant system chosen ([[FILL: clinic implant fee range]]).",
+      }
     ],
     relatedSlugs: ["crowns", "bridges", "dentures", "smile-designing"],
     leadDoctor: "roshini",
@@ -248,9 +264,8 @@ export const treatments: Treatment[] = [
     slug: "smile-designing",
     name: "Smile Designing",
     shortName: "Smile Design",
-    metaTitle: "Smile Designing Bangalore | Dr. RV Roshini | Kumar's Dental",
-    metaDescription:
-      "Smile design and esthetic planning in Yelahanka by Dr. RV Roshini—crowns, veneers, and prosthetic harmony for a confident smile.",
+    metaTitle: "Smile Design in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Comprehensive smile design & cosmetic rehabilitation in Yelahanka by Dr. RV Roshini. Custom veneers, crowns & alignment. Open 7 days till 9 PM.",
     keywords: [
       "smile designing Bangalore",
       "smile makeover Yelahanka",
@@ -258,6 +273,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Prosthodontic smile planning that balances aesthetics, bite, and durable restorations.",
+    answerFirst: "Smile designing in Yelahanka at Kumar's Microscopic Dental Care plans aesthetic and functional bite harmony using custom ceramic veneers, crowns, and aligners. Led by MDS Prosthodontist Dr. RV Roshini across 2–4 comfortable visits. Call +91 81972 80019 to book your digital smile preview.",
     overview:
       "Smile designing is a structured plan to improve tooth colour, shape, alignment appearance, and lip–tooth display using restorative and cosmetic options. Dr. RV Roshini leads smile design cases involving crowns, veneers, and prosthetic rebuilds at Kumar's Microscopic Dental Care.",
     whoNeedsIt: [
@@ -326,9 +342,8 @@ export const treatments: Treatment[] = [
     slug: "invisible-aligners",
     name: "Invisible Aligners",
     shortName: "Invisible Aligners",
-    metaTitle: "Invisalign & Invisible Aligners Bangalore | Clear Aligners Cost | Kumar's Dental",
-    metaDescription:
-      "Discreet invisible aligners and Invisalign treatment in Bangalore (Yelahanka). Customized clear teeth aligners, digital 3D scans & flexible EMI options. Call +91 81972 80019.",
+    metaTitle: "Invisalign in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Invisalign & clear aligners in Yelahanka with 3D iTero intraoral scanning. See your planned smile simulation chairside. Open 7 days till 9 PM.",
     keywords: [
       "invisible aligners Bangalore",
       "invisalign price Bangalore",
@@ -350,6 +365,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Advanced Invisalign® & clear aligners with iTero® 3D intraoral optical scanning—digital preview of your planned smile without messy impressions.",
+    answerFirst: "Invisible aligners in Yelahanka at Kumar's Microscopic Dental Care straighten teeth discreetly with custom SmartTrack trays and 3D iTero optical scanning. Evaluated by specialists Dr. RV Roshini and Dr. Prem Kumar R over 6–18 months. Call +91 81972 80019 to book your scan.",
     overview:
       "Invisible aligners (including Invisalign® and specialized clear aligner systems) straighten crooked, crowded, or gapped teeth comfortably and discreetly without metal wires. At Kumar's Microscopic Dental Care in Yelahanka, treatment starts with the state-of-the-art iTero® 3D Intraoral Scanner—capturing 6,000 optical frames per second so you can see a digital preview of your planned smile on screen immediately before beginning.",
     whoNeedsIt: [
@@ -399,25 +415,33 @@ export const treatments: Treatment[] = [
       "Over 98% patient satisfaction with high predictability guided by iTero 3D digital planning.",
     faqs: [
       {
-        question: "What is the iTero 3D Scanner at Kumar's Dental?",
-        answer:
-          "The iTero 3D intraoral scanner is cutting-edge optical technology that captures a complete high-definition 3D digital model of your teeth in under 5 minutes. It completely eliminates uncomfortable impression pastes and generates an instant simulation of what your teeth will look like after Invisalign treatment.",
+        question: "How many hours a day must clear aligners be worn?",
+        answer: "Aligners must be worn for 20 to 22 hours per day, removing them only when eating, drinking anything other than plain water, or brushing.",
       },
       {
-        question: "How much does Invisalign and clear aligners cost in Bangalore?",
-        answer:
-          "Clear aligner treatment in Bangalore generally costs between ₹60,000 and ₹2,50,000 depending on the degree of misalignment, treatment duration, and system selected (Invisalign vs premium certified clear aligners). Flexible monthly 0% EMI plans are available.",
+        question: "How long does Invisalign treatment take compared to braces?",
+        answer: "Most cases take between 6 and 18 months. With predictable digital force application and high compliance, treatment duration is often comparable to or faster than braces.",
       },
       {
-        question: "Are clear aligners as effective as traditional metal braces?",
-        answer:
-          "Yes, for mild, moderate, and complex orthodontic misalignment, clear aligners planned with 3D digital scanners achieve identical or superior results with unmatched aesthetics and zero food restrictions.",
+        question: "Can I see my final smile outcome before starting?",
+        answer: "Yes. Our in-house iTero 3D intraoral scanner generates a real-time digital 3D simulation of your expected tooth movement before aligner fabrication begins.",
       },
       {
-        question: "How many hours a day must I wear invisible aligners?",
-        answer:
-          "Aligners should be worn for 20 to 22 hours every day, removing them only when eating, drinking hot/colored beverages, and brushing.",
+        question: "Are clear aligners painful?",
+        answer: "You may feel mild pressure or tightness for the first 24–48 hours of switching to a new tray, which indicates gentle, active tooth movement.",
       },
+      {
+        question: "Can clear aligners fix severe crowding and bite issues?",
+        answer: "Yes, modern Invisalign attachments and elastics allow orthodontists to correct complex crossbites, overbites, and severe crowding.",
+      },
+      {
+        question: "Do clear aligners affect speech?",
+        answer: "You might experience a very minor lisp for the first couple of days as your tongue adjusts to the smooth plastic trays.",
+      },
+      {
+        question: "What do clear aligners cost in Yelahanka?",
+        answer: "Clear aligner packages range from lite/express for minor spacing to comprehensive systems for severe bites ([[FILL: aligner fee range]]), with monthly 0% EMI plans.",
+      }
     ],
     relatedSlugs: ["metal-braces", "ceramic-braces", "smile-designing", "cosmetic-dentistry"],
     leadDoctor: "roshini",
@@ -429,12 +453,12 @@ export const treatments: Treatment[] = [
     slug: "metal-braces",
     name: "Metal Braces",
     shortName: "Metal Braces",
-    metaTitle: "Metal Braces Bangalore | Orthodontics Yelahanka",
-    metaDescription:
-      "Metal braces for reliable teeth straightening in Yelahanka. Orthodontic assessment at Kumar's Microscopic Dental Care.",
+    metaTitle: "Metal Braces in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Reliable metal braces orthodontic treatment in Yelahanka New Town. Correction for crowding, spacing & bites for all ages. Open 7 days till 9 PM.",
     keywords: ["metal braces Bangalore", "braces Yelahanka", "orthodontist near Yelahanka"],
     heroSubtitle:
       "Fixed stainless-steel brackets and wires for predictable orthodontic tooth movement.",
+    answerFirst: "Metal braces in Yelahanka at Kumar's Microscopic Dental Care correct teeth crowding, spacing, and bite misalignments using durable stainless-steel brackets. Guided by MDS specialists Dr. Prem Kumar R and team over 12–24 months. Call +91 81972 80019 to schedule an orthodontic consultation.",
     overview:
       "Metal braces remain a highly effective option for correcting crowding, spacing, and many bite problems across ages. Our clinic provides assessment, referral coordination where needed, and integrated hygiene support—including pediatric guidance with Dr. Prem Kumar R for younger patients.",
     whoNeedsIt: [
@@ -501,12 +525,12 @@ export const treatments: Treatment[] = [
     slug: "ceramic-braces",
     name: "Ceramic Braces",
     shortName: "Ceramic Braces",
-    metaTitle: "Ceramic Braces Bangalore | Tooth-Coloured Braces Yelahanka",
-    metaDescription:
-      "Tooth-coloured ceramic braces in Yelahanka for a subtler fixed orthodontic option. Assess at Kumar's Dental.",
+    metaTitle: "Ceramic Braces in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Discreet tooth-coloured ceramic braces in Yelahanka. Aesthetic fixed orthodontic treatment for teens & adults. Open 7 days a week till 9 PM.",
     keywords: ["ceramic braces Bangalore", "tooth coloured braces Yelahanka"],
     heroSubtitle:
       "Fixed braces with ceramic brackets that blend better with natural tooth shade.",
+    answerFirst: "Ceramic braces in Yelahanka at Kumar's Microscopic Dental Care offer natural tooth-coloured brackets for discreet orthodontic alignment with fixed control. Evaluated by specialist doctors for teens and working adults over 12–24 months. Call +91 81972 80019 for an exam.",
     overview:
       "Ceramic braces work like metal braces but use tooth-coloured or clear brackets for a less noticeable look while still providing fixed orthodontic control.",
     whoNeedsIt: [
@@ -565,9 +589,8 @@ export const treatments: Treatment[] = [
     slug: "children-dentistry",
     name: "Children's Dentistry",
     shortName: "Pediatric Dentistry",
-    metaTitle: "Pediatric Dentist Bangalore | Kids Dental Clinic Yelahanka | Dr. Prem Kumar R",
-    metaDescription:
-      "Specialist pediatric dentist in Bangalore (Attur / Yelahanka New Town) — Dr. Prem Kumar R (MDS Pediatric Dentistry, KSDC 47094 A). Gentle, painless child cavity fillings, pulpectomy & special needs dental care. Call +91 81972 80019.",
+    metaTitle: "Pediatric Dentist in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Specialist pediatric dental clinic in Yelahanka led by Dr. Prem Kumar R (MDS). Gentle child dental care, painless fillings & pulpectomy. Open 7 days till 9 PM.",
     keywords: [
       "pediatric dentist near me",
       "kids dentist Bangalore",
@@ -598,6 +621,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Specialist pediatric dental care in Bangalore & Yelahanka New Town—led by Dr. Prem Kumar R (MDS Pediatric Dentistry, KSDC 47094 A).",
+    answerFirst: "Pediatric dentistry in Yelahanka at Kumar's Microscopic Dental Care delivers specialized child dental care from first tooth to adolescence. Led by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC 47094 A), visits take 20–45 minutes in a gentle setting. Call +91 81972 80019.",
     overview:
       "Pediatric dentistry focuses on the complete oral health and psychological comfort of children from their first baby tooth through adolescence. Dr. Prem Kumar R, MDS Pediatric & Preventive Dentist (formerly Associate Professor at Ramaiah Dental College), practices at Kumar's Microscopic Dental Care on Attur Main Road, Yelahanka New Town—delivering trusted child dentistry, painless fillings, pulpectomy root care, space maintainers, and sensory-friendly care for children with special needs across Bangalore.",
     whoNeedsIt: [
@@ -645,40 +669,37 @@ export const treatments: Treatment[] = [
       "Exceptional preventive success when paired with positive parental home brushing routines and 6-month check-ups.",
     faqs: [
       {
-        question: "Who is the specialist pediatric dentist at Kumar's Dental?",
-        answer:
-          "Dr. Prem Kumar R, MDS (Pediatric & Preventive Dentistry), formerly Associate Professor at Ramaiah Dental College, personally oversees all children's dental care, preventive sealants, and pediatric treatments.",
+        question: "When should my child have their first dental visit?",
+        answer: "The Indian Society of Pedodontics and Preventive Dentistry recommends the first visit when the first baby tooth erupts or by age 1.",
       },
       {
-        question: "Who provides specialist kids dentistry for Singanayakanahalli and Yelahanka, Bangalore?",
-        answer:
-          "Dr. Prem Kumar R, MDS (Pediatric & Preventive Dentistry, formerly Associate Professor at M.S. Ramaiah Dental College), leads pediatric dental care at Kumar's Microscopic Dental Care on Attur Main Road, Yelahanka New Town. Located just 7–10 minutes from Singanayakanahalli, Godrej Avenues, and Doddaballapur Road, Dr. Prem Kumar R provides university-level pediatric dentistry, painless pulpectomy, and positive behavioral management for infants, toddlers, and children.",
+        question: "Why treat baby teeth if they will naturally fall out?",
+        answer: "Milk teeth preserve space for permanent teeth, guide facial jaw development, and enable clear speech and proper chewing. Untreated infections can damage underlying adult tooth buds.",
       },
       {
-        question: "Do you treat children with autism, ADHD, or special needs?",
-        answer:
-          "Yes. Dr. Prem Kumar R is deeply experienced in compassionate, sensory-friendly pediatric dentistry for children with autism spectrum disorder, ADHD, and special healthcare needs, using quiet pacing, desensitization, and individualized care.",
+        question: "Is pediatric dental anesthesia painful for children?",
+        answer: "No. Dr. Prem Kumar R uses computer-assisted painless anesthesia delivery systems that deliver numbing solution at controlled physiological rates, eliminating the sting.",
       },
       {
-        question: "When should a child have their very first dental visit?",
-        answer:
-          "The Indian and International Pediatric Dental Associations recommend a child's first visit by their 1st birthday, or within 6 months of their first milk tooth erupting.",
+        question: "What is a milk tooth root canal (pulpectomy)?",
+        answer: "A pulpectomy gently removes infected pulp tissue inside baby teeth, disinfects the canals, and fills them with resorbable paste to save the tooth until natural exfoliation.",
       },
       {
-        question: "Why should baby teeth be treated if they eventually fall out?",
-        answer:
-          "Primary (baby) teeth are vital for proper chewing, speech development, and holding space for permanent adult teeth. Untreated infections can spread to the permanent tooth bud underneath and cause chronic pain.",
+        question: "What are pit and fissure sealants?",
+        answer: "Sealants are protective resin coatings bonded into the deep chewing grooves of permanent molars to prevent food entrapment and reduce cavity risk by up to 80%.",
       },
       {
-        question: "What is a painless cavity filling for children?",
-        answer:
-          "We use gentle, non-invasive techniques, flavored topical numbing gels, and tooth-colored composite or glass ionomer fillings that release cavity-protecting fluoride into the tooth.",
+        question: "What if my child is extremely anxious or uncooperative?",
+        answer: "Dr. Prem Kumar R holds an MDS in Paedodontics and employs behavioral guidance techniques including 'Tell-Show-Do', distraction, and positive reinforcement for a tear-free visit.",
       },
       {
-        question: "Where is the clinic located relative to Singanayakanahalli & Godrej Avenues?",
-        answer:
-          "Our clinic is at No.12, 1st Floor, Attur Main Road, Yelahanka New Town (Bangalore 560064)—only 4.2 km from Singanayakanahalli and Godrej Avenues. Direct parking is available.",
+        question: "Are parents allowed inside the operatory during treatment?",
+        answer: "Yes, parents are welcome to accompany their children, especially during initial examinations and familiarization.",
       },
+      {
+        question: "Are you open on Sundays for pediatric dental visits?",
+        answer: "Yes, our Yelahanka clinic is open every Sunday from 10:00 AM to 9:00 PM so kids never have to miss school for dental appointments.",
+      }
     ],
     relatedSlugs: ["teeth-cleaning", "root-canal-treatment", "emergency-dentistry"],
     leadDoctor: "prem",
@@ -690,15 +711,15 @@ export const treatments: Treatment[] = [
     slug: "wisdom-tooth-removal",
     name: "Wisdom Tooth Removal",
     shortName: "Wisdom Tooth Removal",
-    metaTitle: "Wisdom Tooth Removal Bangalore | Yelahanka Extraction",
-    metaDescription:
-      "Wisdom tooth assessment and removal in Yelahanka. Pain relief and surgical extraction planning at Kumar's Microscopic Dental Care.",
+    metaTitle: "Wisdom Tooth Removal in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Safe & painless wisdom tooth extraction in Yelahanka New Town. Low-trauma surgical removal for impacted third molars. Open 7 days till 9 PM.",
     keywords: [
       "wisdom tooth removal Bangalore",
       "wisdom tooth extraction Yelahanka",
     ],
     heroSubtitle:
       "Evaluation and extraction of third molars that are decayed, impacted, or causing recurrent infection.",
+    answerFirst: "Wisdom tooth removal in Yelahanka at Kumar's Microscopic Dental Care relieves recurrent infection, pericoronitis, and pain from impacted third molars. Completed under computerized local anaesthesia in 20–45 minutes with clear aftercare. Call +91 81972 80019 or WhatsApp for appointment.",
     overview:
       "Wisdom teeth (third molars) may need removal when impacted, partially erupted, decayed, or linked to repeated gum infections. We assess with clinical exam and imaging, then plan simple or surgical extraction.",
     whoNeedsIt: [
@@ -746,15 +767,29 @@ export const treatments: Treatment[] = [
       "Most patients recover uneventfully with adherence to post-op care. Difficulty grade predicts surgical time and swelling—not a failure rate metric we quote as universal.",
     faqs: [
       {
-        question: "Must all wisdom teeth be removed?",
-        answer:
-          "No. Fully erupted, cleanable, symptom-free third molars may be monitored. Removal is advised when pathology or high-risk position is present.",
+        question: "Does wisdom tooth extraction hurt?",
+        answer: "No. The procedure is performed under profound local anesthesia. You will feel pressure, but no sharp pain. Post-op discomfort is managed with prescribed analgesics.",
       },
       {
-        question: "Can kids need wisdom tooth advice?",
-        answer:
-          "Teens are often assessed for eruption path. Pediatric guidance from Dr. Prem Kumar R helps with earlier crowding and hygiene while planning future third-molar decisions.",
+        question: "How long is recovery after wisdom tooth surgery?",
+        answer: "Most initial swelling and soreness subside within 3 to 5 days. Full soft-tissue healing occurs over 1 to 2 weeks.",
       },
+      {
+        question: "Do all wisdom teeth need to be removed?",
+        answer: "No. If a wisdom tooth has erupted completely, is functional, cleanable, and disease-free, it can be preserved. Removal is indicated for impaction, decay, or repeated pericoronitis infections.",
+      },
+      {
+        question: "What can I eat after wisdom tooth extraction?",
+        answer: "Consume soft, cool foods such as smoothies, curd rice, mashed potatoes, and ice cream for the first 48 hours. Avoid hot liquids, spicy dishes, and drinking through a straw.",
+      },
+      {
+        question: "What is a dry socket and how is it prevented?",
+        answer: "A dry socket occurs if the blood clot dislodges prematurely from the socket. Avoid spitting, smoking, or using straws for 72 hours post-surgery to maintain the healing clot.",
+      },
+      {
+        question: "Can both upper and lower wisdom teeth be removed together?",
+        answer: "Yes, removing both teeth on the same side in a single visit is common and limits your overall recovery period to just one healing phase.",
+      }
     ],
     relatedSlugs: ["emergency-dentistry", "teeth-cleaning", "laser-dentistry"],
     leadDoctor: "prem",
@@ -766,9 +801,8 @@ export const treatments: Treatment[] = [
     slug: "teeth-cleaning",
     name: "Teeth Cleaning & Scaling",
     shortName: "Teeth Cleaning",
-    metaTitle: "Teeth Cleaning & Polishing Bangalore | Walk-In Dental Cleaning | Yelahanka",
-    metaDescription:
-      "Professional ultrasonic teeth cleaning, scaling & polishing in Bangalore (Yelahanka). Remove stubborn tartar, stains, bad breath & bleeding gums. Same-day appointments available.",
+    metaTitle: "Teeth Cleaning in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Ultrasonic teeth cleaning, scaling & polishing in Yelahanka. Remove tartar, stubborn stains & bad breath. Walk-ins welcome — open 7 days till 9 PM.",
     keywords: [
       "teeth cleaning Bangalore",
       "scaling Yelahanka",
@@ -784,6 +818,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Ultrasonic tartar removal and polishing to protect gums, prevent cavities, and brighten your natural smile.",
+    answerFirst: "Teeth cleaning and scaling in Yelahanka at Kumar's Microscopic Dental Care removes hardened tartar, bacterial biofilm, and surface stains using gentle ultrasonic scalers. Completed in 30–45 minutes to protect gums and freshen breath. Call +91 81972 80019 to book your slot.",
     overview:
       "Professional teeth cleaning (ultrasonic scaling and polishing) removes calcified tartar (calculus), plaque biofilm, and surface stains from tea, coffee, and tobacco that regular toothbrushing cannot reach. It is the cornerstone of lifelong oral health for children and adults at Kumar's Microscopic Dental Care in Yelahanka, Bangalore.",
     whoNeedsIt: [
@@ -828,20 +863,29 @@ export const treatments: Treatment[] = [
       "Over 98% of patients see complete resolution of gum bleeding within 7–10 days of professional scaling when accompanied by daily brushing and flossing.",
     faqs: [
       {
-        question: "Does teeth cleaning damage or weaken tooth enamel?",
-        answer:
-          "No. Modern ultrasonic scaling uses ultra-fine water vibrations to lift off tartar without scratching or removing your natural tooth enamel.",
+        question: "Does ultrasonic teeth cleaning weaken enamel or loosen teeth?",
+        answer: "No. Ultrasonic scaling uses high-frequency vibrations and water irrigation to remove hardened tartar (calculus). It does not scrape or damage natural enamel.",
       },
       {
         question: "How often should I get my teeth professionally cleaned?",
-        answer:
-          "For most adults and children, once every 6 months is ideal. If you have active gum inflammation or diabetes, a 3–4 month maintenance schedule may be recommended.",
+        answer: "Dental associations recommend professional scaling and polishing once every 6 months to prevent gingivitis and periodontal bone loss.",
       },
       {
-        question: "Is teeth cleaning painful?",
-        answer:
-          "Routine cleaning is very comfortable. If you have extremely sensitive teeth or inflamed gums, our dentists apply a gentle topical numbing gel for a completely pain-free experience.",
+        question: "Will teeth cleaning remove yellow stains?",
+        answer: "Scaling removes extrinsic surface stains from tea, coffee, and tobacco, restoring natural tooth brightness. For deep intrinsic yellowing, professional bleaching is advised.",
       },
+      {
+        question: "Is dental scaling painful?",
+        answer: "Routine scaling causes minimal sensation. Patients with inflamed gums or sensitive roots may experience brief tingling, which can be managed with topical numbing gel.",
+      },
+      {
+        question: "Will my teeth feel sensitive after cleaning?",
+        answer: "Mild transient sensitivity to cold liquids is normal for 24–48 hours after heavy tartar removal as cleaned root surfaces adapt.",
+      },
+      {
+        question: "What is the cost of teeth cleaning in Yelahanka?",
+        answer: "Routine ultrasonic scaling and polishing ranges between [[FILL: scaling fee range]], depending on calculus buildup.",
+      }
     ],
     relatedSlugs: ["children-dentistry", "laser-dentistry", "cosmetic-dentistry"],
     leadDoctor: "prem",
@@ -853,9 +897,8 @@ export const treatments: Treatment[] = [
     slug: "crowns",
     name: "Dental Crowns",
     shortName: "Dental Crowns",
-    metaTitle: "Dental Crowns Bangalore | Zirconia & Ceramic Caps | Dr. RV Roshini",
-    metaDescription:
-      "Premium zirconia & ceramic dental crowns in Bangalore (Yelahanka). Led by prosthodontist Dr. RV Roshini. 3D digital iTero optical scanning for flawless margins & bite accuracy.",
+    metaTitle: "Dental Crowns in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Zirconia & ceramic dental crowns in Yelahanka planned by MDS prosthodontist Dr. RV Roshini. Precise bite fit & natural look. Open 7 days till 9 PM.",
     keywords: [
       "dental crowns Bangalore",
       "tooth crown Yelahanka",
@@ -876,6 +919,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Precision-milled zirconia and ceramic caps planned with iTero® 3D optical scanning—restoring structural strength under Dr. RV Roshini (MDS Prosthodontist).",
+    answerFirst: "Dental crowns in Yelahanka at Kumar's Microscopic Dental Care protect fractured, heavily filled, or post-RCT teeth with precision monolithic zirconia and ceramic restorations. Designed by Dr. RV Roshini, MDS Prosthodontist, across 2 short visits. Call +91 81972 80019 to schedule.",
     overview:
       "A dental crown (tooth cap) encases a heavily decayed, cracked, or root-canal-treated tooth to protect it from biting fractures while restoring normal chewing and lifelike aesthetics. At Kumar's Microscopic Dental Care in Yelahanka, crowns are digitally scanned using our advanced iTero® 3D Intraoral Scanner—ensuring flawless microscopic margin fit without messy impression pastes—and planned by Dr. RV Roshini, MDS Prosthodontist & Crown Specialist.",
     whoNeedsIt: [
@@ -920,20 +964,29 @@ export const treatments: Treatment[] = [
       "Properly fitted Zirconia crowns designed by an MDS prosthodontist boast 95%+ durability over 15+ years with good oral hygiene.",
     faqs: [
       {
-        question: "Which dental crown material is recommended: Zirconia or PFM?",
-        answer:
-          "Zirconia is widely recommended today because it is metal-free, exceptionally strong, and mimics the translucency and shade of natural teeth without developing dark gumlines over time.",
+        question: "What is the difference between zirconia and metal-ceramic (PFM) crowns?",
+        answer: "Monolithic zirconia is 100% metal-free, biocompatible, and virtually unbreakable. PFM crowns have a metal core that can eventually show a dark line near receding gums.",
       },
       {
-        question: "Why is a crown necessary after a root canal?",
-        answer:
-          "After a root canal, the tooth loses its blood supply and becomes brittle like dry wood. Biting forces on molars can easily split an uncapped tooth down to the root, requiring an extraction. A crown acts like a protective helmet.",
+        question: "How long does a dental crown last?",
+        answer: "High-grade zirconia and ceramic crowns typically last 15 to 20 years or longer with proper oral hygiene and regular dental checkups.",
       },
       {
-        question: "What should I do if my crown feels loose or falls off?",
-        answer:
-          "Keep the crown safe, avoid chewing on that side, and contact our Yelahanka clinic immediately. Dr. RV Roshini will inspect for underlying decay, clean the abutment, and re-cement or replace the crown promptly.",
+        question: "How many appointments are needed for a crown?",
+        answer: "Typically 2 appointments: Visit 1 for tooth preparation and 3D digital optical scanning with iTero; Visit 2 for trial and precision cementation.",
       },
+      {
+        question: "Will my prepared tooth feel sensitive while waiting for the permanent crown?",
+        answer: "We place a customized temporary crown to protect the tooth against temperature changes and maintain chewing comfort between visits.",
+      },
+      {
+        question: "Can a dental crown fall off or break?",
+        answer: "Zirconia crowns are engineered with flexural strengths exceeding 1100 MPa, making fractures extremely rare. If a crown dislodges due to sticky food, it can usually be recemented promptly.",
+      },
+      {
+        question: "What is the cost of a zirconia crown in Yelahanka?",
+        answer: "Zirconia crowns in Yelahanka generally vary by aesthetic translucency and lab warranty length ([[FILL: zirconia price range]]).",
+      }
     ],
     relatedSlugs: ["bridges", "dental-implants", "root-canal-treatment", "smile-designing"],
     leadDoctor: "roshini",
@@ -945,12 +998,12 @@ export const treatments: Treatment[] = [
     slug: "bridges",
     name: "Dental Bridges",
     shortName: "Dental Bridges",
-    metaTitle: "Dental Bridges Bangalore | Dr. RV Roshini | Tooth Bridge",
-    metaDescription:
-      "Fixed dental bridges in Yelahanka by prosthodontist Dr. RV Roshini. Replace missing teeth with crown-supported bridges.",
+    metaTitle: "Dental Bridges in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Fixed dental bridges in Yelahanka to replace missing teeth without removable dentures. Prosthodontic care by Dr. RV Roshini. Open 7 days till 9 PM.",
     keywords: ["dental bridges Bangalore", "tooth bridge Yelahanka", "fixed bridge dentist"],
     heroSubtitle:
       "Fixed prostheses that replace missing teeth by anchoring to adjacent crowns—prosthodontist-led.",
+    answerFirst: "Dental bridges in Yelahanka at Kumar's Microscopic Dental Care replace one or more missing natural teeth with fixed, non-removable ceramic or zirconia units. Designed by MDS Prosthodontist Dr. RV Roshini in 2–3 visits for seamless chewing and speech. Call +91 81972 80019.",
     overview:
       "A dental bridge replaces one or more missing teeth by linking artificial teeth (pontics) to crowns on neighbouring abutments—or to implants. Dr. RV Roshini plans bridge cases for strength, hygiene access, and aesthetics.",
     whoNeedsIt: [
@@ -1013,12 +1066,12 @@ export const treatments: Treatment[] = [
     slug: "dentures",
     name: "Dentures",
     shortName: "Dentures",
-    metaTitle: "Dentures Bangalore | Complete & Partial Dentures Yelahanka",
-    metaDescription:
-      "Complete and partial dentures planned by Dr. RV Roshini in Yelahanka. Comfortable prosthetic tooth replacement options.",
+    metaTitle: "Dentures in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Complete & partial dentures in Yelahanka New Town. BPS flexible & implant-supported options fitted by prosthodontist Dr. RV Roshini. Open 7 days till 9 PM.",
     keywords: ["dentures Bangalore", "partial dentures Yelahanka", "false teeth Bangalore"],
     heroSubtitle:
       "Removable complete or partial dentures to restore chewing and smile after multiple tooth loss.",
+    answerFirst: "Dentures in Yelahanka at Kumar's Microscopic Dental Care replace multiple missing teeth with custom complete, partial, or implant-supported prosthetics. Custom-fitted by Dr. RV Roshini, MDS Prosthodontist, to ensure comfortable chewing and speech. Call +91 81972 80019 to book.",
     overview:
       "Dentures replace several or all teeth in an arch with removable prostheses. As MDS Prosthodontist, Dr. RV Roshini designs partial and complete dentures for retention, speech, and facial support.",
     whoNeedsIt: [
@@ -1080,12 +1133,12 @@ export const treatments: Treatment[] = [
     slug: "laser-dentistry",
     name: "Laser Dentistry",
     shortName: "Laser Dentistry",
-    metaTitle: "Laser Dentistry Bangalore | Soft Tissue Laser Yelahanka",
-    metaDescription:
-      "Laser-assisted dental procedures in Yelahanka for select gum and soft-tissue needs at Kumar's Microscopic Dental Care.",
+    metaTitle: "Laser Dentistry in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Minimally invasive dental laser treatments in Yelahanka for gum contouring, frenectomy & infection control. Fast healing — open 7 days till 9 PM.",
     keywords: ["laser dentistry Bangalore", "dental laser Yelahanka"],
     heroSubtitle:
       "Adjunctive laser protocols for selected soft-tissue procedures with comfort-focused care.",
+    answerFirst: "Laser dentistry in Yelahanka at Kumar's Microscopic Dental Care performs precise gum contouring, painless frenectomies, and deep root disinfection without scalpels or sutures. Quick, low-bleeding procedures with rapid recovery. Call +91 81972 80019 or WhatsApp to consult.",
     overview:
       "Laser dentistry uses focused light energy for certain soft-tissue procedures such as gingival contouring or assisting in managing inflamed tissues. It complements—not replaces—standard drilling and surgical methods when clinically indicated.",
     whoNeedsIt: [
@@ -1142,10 +1195,8 @@ export const treatments: Treatment[] = [
     slug: "microscopic-dentistry",
     name: "Microscopic Dentistry",
     shortName: "Microscopic Dentistry",
-    metaTitle:
-      "Microscopic Dentistry Attur & Yelahanka | Dr. Prem Kumar R",
-    metaDescription:
-      "Microscopic dentistry on Attur Main Road, Yelahanka New Town with Dr. Prem Kumar R—enhanced visualisation for RCT and precision care.",
+    metaTitle: "Microscopic Dentistry in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "High-magnification microscopic dentistry in Yelahanka by Dr. Prem Kumar R. 25x Carl Zeiss optical precision for RCT & restorative care. Open 7 days till 9 PM.",
     keywords: [
       "microscopic dentistry Attur",
       "microscopic dentistry Yelahanka New Town",
@@ -1155,6 +1206,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Dental operating microscope protocols at Attur Main Road, Yelahanka New Town—led by Dr. Prem Kumar R.",
+    answerFirst: "Microscopic dentistry in Yelahanka at Kumar's Microscopic Dental Care provides diagnostic and restorative precision under 25x magnification with co-axial illumination. Led by Dr. Prem Kumar R (MDS), revealing micro-cracks and hidden root anatomy. Call +91 81972 80019 to consult.",
     overview:
       "Microscopic dentistry uses magnification and illumination—often up to high power such as 25x protocols—to improve the clinician's view of fine anatomy. Dr. Prem Kumar R (formerly Associate Professor at Ramaiah; certified in microscopic dentistry) leads microscopic endodontic care at our Attur Main Road / Yelahanka New Town clinic, offering precision-driven endodontic treatment under surgical magnification.",
     whoNeedsIt: [
@@ -1214,9 +1266,8 @@ export const treatments: Treatment[] = [
     slug: "cosmetic-dentistry",
     name: "Cosmetic Dentistry",
     shortName: "Cosmetic Dentistry",
-    metaTitle: "Cosmetic Dentistry Bangalore | Teeth Whitening & Smile Makeover | Dr. RV Roshini",
-    metaDescription:
-      "Transform your smile with cosmetic dentistry in Bangalore (Yelahanka). Laser teeth whitening, aesthetic composite bonding, porcelain veneers & smile design by Dr. RV Roshini.",
+    metaTitle: "Cosmetic Dentistry in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Cosmetic dentistry & smile aesthetics in Yelahanka by Dr. RV Roshini. Teeth whitening, composite bonding & ceramic veneers. Open 7 days till 9 PM.",
     keywords: [
       "cosmetic dentistry Bangalore",
       "smile makeover Yelahanka",
@@ -1232,6 +1283,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Transformative aesthetic dental care grounded in biological health, balanced bite principles, and lifelike beauty.",
+    answerFirst: "Cosmetic dentistry in Yelahanka at Kumar's Microscopic Dental Care enhances tooth color, shape, alignment, and spacing through personalized aesthetic treatments. Planned by Dr. RV Roshini, MDS Prosthodontist, with minimal enamel removal. Call +91 81972 80019 to book.",
     overview:
       "Cosmetic dentistry enhances the shape, alignment, brightness, and overall harmony of your smile using in-clinic laser teeth whitening, direct composite bonding, custom porcelain veneers, and all-ceramic crowns. At Kumar's Microscopic Dental Care in Yelahanka, all cosmetic smile transformations are customized by Dr. RV Roshini, MDS Prosthodontist & Aesthetic Specialist.",
     whoNeedsIt: [
@@ -1273,20 +1325,29 @@ export const treatments: Treatment[] = [
       "High patient satisfaction; teeth typically brighten by 4 to 8 shades in a single clinical whitening session.",
     faqs: [
       {
-        question: "How long do professional teeth whitening results last?",
-        answer:
-          "Professional in-clinic laser teeth whitening typically lasts 1 to 3 years depending on dietary habits (coffee, tea, smoking) and daily oral hygiene. Occasional maintenance touch-ups keep teeth bright.",
+        question: "What treatments are included in cosmetic dentistry?",
+        answer: "Cosmetic dentistry includes porcelain veneers, composite bonding, teeth whitening, gum contouring, and full smile makeovers planned with digital 3D scans.",
       },
       {
-        question: "What is the difference between dental bonding and porcelain veneers?",
-        answer:
-          "Dental bonding uses tooth-colored composite resin sculpted directly onto teeth in a single visit with minimal to no enamel removal. Porcelain veneers are custom ultra-thin ceramic shells made in a dental lab that provide superior stain resistance and longevity.",
+        question: "Can I preview my smile makeover before starting?",
+        answer: "Yes. Using digital intraoral scanning and 3D smile design protocols, we simulate expected tooth length, shape, and alignment before touching enamel.",
       },
       {
-        question: "Is laser teeth whitening safe for tooth enamel?",
-        answer:
-          "Yes. Under professional dental supervision, certified bleaching gels safely break down deep organic stains within the enamel structure without softening or eroding the tooth mineral.",
+        question: "How long do porcelain veneers last?",
+        answer: "Custom porcelain and ceramic veneers typically last 10 to 15 years with routine oral hygiene and avoiding habits like biting ice or opening packages with teeth.",
       },
+      {
+        question: "Does cosmetic dental treatment look natural?",
+        answer: "Yes. Dr. RV Roshini (MDS Prosthodontist) customizes shade graduation, incisal translucency, and surface texture to ensure restorations match natural teeth seamlessly.",
+      },
+      {
+        question: "Is tooth enamel damaged during cosmetic bonding or veneers?",
+        answer: "Composite bonding requires minimal to zero enamel reduction. Veneers require ultra-conservative microscopic preparation (0.3 to 0.5 mm) within the enamel layer.",
+      },
+      {
+        question: "What is the cost of cosmetic dentistry in Yelahanka?",
+        answer: "Cosmetic procedures vary by technique—from conservative composite bonding to custom ceramic veneers ([[FILL: cosmetic price ranges]]).",
+      }
     ],
     relatedSlugs: ["smile-designing", "dental-veneers", "teeth-cleaning", "crowns"],
     leadDoctor: "roshini",
@@ -1298,9 +1359,8 @@ export const treatments: Treatment[] = [
     slug: "dental-veneers",
     name: "Dental Veneers",
     shortName: "Dental Veneers",
-    metaTitle: "Dental Veneers Bangalore | Porcelain & Composite Veneers | Dr. RV Roshini",
-    metaDescription:
-      "Custom porcelain & ceramic dental veneers in Bangalore (Yelahanka). Fix chipped, stained, or gapped front teeth with prosthodontist Dr. RV Roshini. Book consultation.",
+    metaTitle: "Dental Veneers in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Custom porcelain & composite dental veneers in Yelahanka by Dr. RV Roshini. Fix chipped, discoloured, or gapped teeth. Open 7 days till 9 PM.",
     keywords: [
       "dental veneers Bangalore",
       "porcelain veneers near me",
@@ -1314,6 +1374,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Ultra-thin custom ceramic shells bonded to front teeth to create a perfectly aligned, bright, natural smile.",
+    answerFirst: "Dental veneers in Yelahanka at Kumar's Microscopic Dental Care transform smile aesthetics by placing ultra-thin custom ceramic or composite shells over front teeth. Crafted by MDS Prosthodontist Dr. RV Roshini across 2–3 visits for lifelike translucency. Call +91 81972 80019.",
     overview:
       "Dental veneers are paper-thin, custom-crafted shells of medical-grade porcelain or ceramic bonded to the front surface of teeth to correct deep discoloration, chips, gaps, or minor misalignment. At Kumar's Microscopic Dental Care in Yelahanka, veneers are designed and applied by Dr. RV Roshini, MDS Prosthodontist.",
     whoNeedsIt: [
@@ -1381,9 +1442,8 @@ export const treatments: Treatment[] = [
     slug: "emergency-dentistry",
     name: "Emergency Dentistry",
     shortName: "Emergency Dentistry",
-    metaTitle: "Emergency Dentist Bangalore | Same-Day Tooth Pain Relief & Extractions | Yelahanka",
-    metaDescription:
-      "Immediate dental emergency care in Bangalore (Yelahanka New Town). Severe toothache, knocked-out teeth, swelling & extractions. Open Mon–Sun. Call +91 81972 80019 for priority slots.",
+    metaTitle: "Emergency Dentist in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Immediate emergency dental care in Yelahanka for acute toothache, broken teeth, facial swelling & trauma. Open Monday–Sunday 10 AM to 9 PM.",
     keywords: [
       "emergency dentist Yelahanka",
       "emergency dentist near me",
@@ -1399,6 +1459,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Immediate care for acute tooth pain, facial swelling, broken restorations, and dental trauma—open Monday to Sunday.",
+    answerFirst: "Emergency dentistry in Yelahanka at Kumar's Microscopic Dental Care provides immediate relief for acute toothache, knocked-out teeth, broken crowns, and dental trauma. Open all 7 days from 10:00 AM to 9:00 PM on Attur Main Road. Call +91 81972 80019 immediately.",
     overview:
       "Emergency dentistry provides urgent relief for severe toothaches, acute pulp infections, knocked-out (avulsed) teeth, fractured crowns, facial swelling, and post-extraction bleeding. At Kumar's Microscopic Dental Care in Yelahanka New Town, emergency appointments are prioritized to eliminate pain and save natural teeth. Pediatric dental injuries are promptly managed by Dr. Prem Kumar R.",
     whoNeedsIt: [
@@ -1443,20 +1504,29 @@ export const treatments: Treatment[] = [
       "Knocked-out permanent teeth have an 85%+ survival rate when brought in milk and replanted within the first hour of trauma.",
     faqs: [
       {
-        question: "What should I do if a permanent tooth is completely knocked out?",
-        answer:
-          "Pick the tooth up by the white crown only (DO NOT touch the root). Rinse gently in cold water for 10 seconds if dirty (do not scrub). Place the tooth in a cup of cold milk or the patient's own saliva, and rush to Kumar's Dental in Yelahanka immediately within 30–60 minutes.",
+        question: "What should I do immediately for a severe toothache?",
+        answer: "Rinse gently with warm water, take an over-the-counter analgesic (if medically safe for you), and avoid biting on that tooth. Call +91 81972 80019 immediately for same-day relief.",
       },
       {
-        question: "Is your dental clinic open on weekends for emergencies?",
-        answer:
-          "Yes! We are open Monday through Saturday from 10:00 AM to 9:00 PM, and on Sundays from 10:00 AM to 9:00 PM. Call +91 81972 80019 for urgent slot allocation.",
+        question: "Can a knocked-out permanent tooth be saved?",
+        answer: "Yes, if re-implanted within 30–60 minutes. Keep the tooth moist in cold milk or saliva without touching the root, and rush to our Yelahanka clinic.",
       },
       {
-        question: "Can emergency tooth extractions be done on the same day?",
-        answer:
-          "Yes. If a tooth is hopelessly fractured or causing severe acute infection that cannot be saved, gentle same-day emergency extraction is performed under full local anesthesia for immediate relief.",
+        question: "Are emergency appointments available on Sundays in Yelahanka?",
+        answer: "Yes, Kumar's Microscopic Dental Care is open on Sundays from 10:00 AM to 9:00 PM for acute pain and dental trauma.",
       },
+      {
+        question: "What if my dental crown or filling falls out?",
+        answer: "Keep the crown safe in a clean container, avoid chewing on that side, and visit us for evaluation and prompt recementation.",
+      },
+      {
+        question: "How quickly can you relieve acute dental pain?",
+        answer: "We administer rapid computer-controlled anesthesia within minutes of arrival, followed by focused treatment to eradicate the infection.",
+      },
+      {
+        question: "Do you accept walk-in emergency dental patients?",
+        answer: "Yes, walk-ins for acute toothache and trauma are accommodated promptly at No.12, 1st Floor, Attur Main Road, Yelahanka New Town.",
+      }
     ],
     relatedSlugs: ["root-canal-treatment", "children-dentistry", "wisdom-tooth-removal"],
     leadDoctor: "prem",
@@ -1468,9 +1538,8 @@ export const treatments: Treatment[] = [
     slug: "itero-3d-scanner",
     name: "iTero® 3D Intraoral Digital Scanning",
     shortName: "iTero® 3D Scanner",
-    metaTitle: "iTero 3D Dental Scanner Bangalore | Digital Teeth Scan Yelahanka | Kumar's Dental",
-    metaDescription:
-      "Advanced iTero® 3D intraoral digital optical scanning in Bangalore (Yelahanka New Town). No messy impressions. Instant chairside digital preview of your planned smile for Invisalign & crowns. Call +91 81972 80019.",
+    metaTitle: "iTero 3D Scanner in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
+    metaDescription: "Digital 3D iTero intraoral scanner in Yelahanka. Optical teeth impressions in 5 minutes with instant Invisalign smile simulation. Open 7 days till 9 PM.",
     keywords: [
       "itero 3d scanner bangalore",
       "digital dental scan bangalore",
@@ -1489,6 +1558,7 @@ export const treatments: Treatment[] = [
     ],
     heroSubtitle:
       "Radiation-free 3D optical scanning capturing 6,000 frames/sec—chairside digital preview of your planned smile in under 5 minutes with comfortable, impression-free scanning.",
+    answerFirst: "The iTero 3D intraoral scanner in Yelahanka at Kumar's Microscopic Dental Care captures 6,000 optical frames per second to replace gag-inducing impression pastes. In 5 minutes, see an accurate 3D model and digital smile outcome simulation. Call +91 81972 80019 to book your scan.",
     overview:
       "The iTero® Intraoral Scanner is a revolutionary digital optical imaging system that replaces traditional, messy putty impression trays with a fast, comfortable, high-definition digital wand. At Kumar's Microscopic Dental Care in Yelahanka New Town, our iTero® system creates an exact 3D digital model of your teeth and gums in minutes. Paired with the chairside Outcome Simulator, you can see a high-precision digital preview of your planned smile before deciding on Invisalign® or clear aligner treatment.",
     whoNeedsIt: [

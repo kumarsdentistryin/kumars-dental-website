@@ -10,6 +10,7 @@ import { getTreatment, getRelatedTreatments } from "@/lib/treatments";
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import TreatmentQuickFacts from "@/components/TreatmentQuickFacts";
 import {
   breadcrumbSchema,
   faqSchema,
@@ -107,6 +108,11 @@ export default function RootCanalTreatmentPage() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-3">
             Microscopic Root Canal Treatment in Yelahanka
           </h1>
+          {treatment.answerFirst && (
+            <p className="text-base sm:text-lg opacity-95 max-w-3xl leading-relaxed mb-4 bg-white/10 backdrop-blur-xs p-4 rounded-xl border border-white/15">
+              {treatment.answerFirst}
+            </p>
+          )}
           <p className="text-lg opacity-95 max-w-3xl mt-2 mb-6">
             Microscope-assisted RCT by Dr. Prem Kumar R (MDS) · single-visit
             where clinically suitable · Attur Main Road
@@ -185,6 +191,8 @@ export default function RootCanalTreatmentPage() {
           </div>
 
           {/* What is it? */}
+          <TreatmentQuickFacts treatment={treatment} doctor={doctor} />
+
           <Section title="What is it?">
             <p className="text-gray-700 leading-relaxed">{treatment.overview}</p>
           </Section>
@@ -417,14 +425,19 @@ export default function RootCanalTreatmentPage() {
           </Section>
 
           {/* Disclaimer */}
-          <p className="text-xs text-gray-500 mt-8">
-            {doctor.medicalReviewerLine} Last updated {treatment.lastUpdated}.
+          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 my-8 text-xs text-gray-700">
+            <p className="font-semibold text-gray-900 mb-1">
+              Written by Dr. Prem Kumar R &middot; Medically reviewed by Dr. Prem Kumar R, MDS &middot; Updated {treatment.lastUpdated || "2026-11-01"}
+            </p>
+            <p className="text-gray-500">
+              {doctor.medicalReviewerLine} Last updated {treatment.lastUpdated}.
             Educational references include publicly available guidance from
             organisations such as the Indian Dental Association (IDA) and
             American Dental Association (ADA) patient education
             materials—adapted for general understanding, not as case-specific
             advice.
-          </p>
+            </p>
+          </div>
         </article>
 
         {/* ---------------------------------------------------------------- */}

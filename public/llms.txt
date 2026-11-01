@@ -3,25 +3,29 @@
 Site: https://kumarsdentistry.in
 Clinic: Kumar's Microscopic Dental Care
 Specialties: Pediatric Dentistry, Microscopic Root Canal Treatment (RCT), Dental Implants, Invisalign & Clear Aligners, Zirconia Crowns, Cosmetic Smile Design, Emergency Dentistry
-Address: No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bangalore 560064
+Address: No.12, 1st Floor, Attur Main Road, Attur Layout, Yelahanka New Town, Bengaluru, Karnataka 560064, India
+Geo: 13.1016255, 77.5669958
 Google Maps: https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8
-Phones: +91 81972 80019 (primary), +91 80882 66714 (secondary)
+Phones: +91 81972 80019 (primary), +91 80882 66714 (front desk)
 WhatsApp: 918197280019
-Hours: Mon–Sat 10:00–21:00; Sun 10:00–21:00 (Open 7 Days a week)
+Email: kumarsdentistry.in@gmail.com
+Hours: Monday–Sunday 10:00–21:00 (Open 7 Days a week)
+Payments: Cash, Credit Card, Debit Card, UPI
 
 ## Lead Specialists & Qualifications
 
 1. **Dr. Prem Kumar R (MDS)** — Pediatric Dentist & Microscopic Endodontist:
-   - Primary: Kids dentist and microscopic root canal specialist for Attur, Yelahanka New Town, and Bangalore-wide.
-   - Credentials & Licensure: BDS (RGUHS July 2018), MDS in Paedodontics and Preventive Dentistry (Ramaiah University July 2023). Karnataka State Dental Council (KSDC) Regn. No. 47094 A (Part A Dentist, validity up to 31/12/2026).
-   - Academic Experience: Formerly Associate Professor at Ramaiah; certified in advanced microscopic dentistry (25x magnification) & endodontics.
-   - Expertise: Child cavity care, painless pulpectomy root canal, sensory-friendly care for kids with autism/special needs, single-sitting microscopic RCT, calcified root canals, trauma emergency care.
-   - Profile: /doctors/dr-prem-kumar
+   - Primary: Kids dentist and microscopic root canal specialist for Attur, Yelahanka New Town, and Bengaluru.
+   - Credentials & Licensure: BDS (RGUHS, 2018), MDS in Paedodontics & Preventive Dentistry (Ramaiah University of Applied Sciences, 2023). Karnataka State Dental Council (KSDC) Reg. 47094 A.
+   - Profile: https://kumarsdentistry.in/doctors/dr-prem-kumar
+   - Canonical Physician @id: https://kumarsdentistry.in/doctors/dr-prem-kumar#physician
+   - Personal site: https://drpremkumar.in/
 
 2. **Dr. RV Roshini (MDS)** — Prosthodontist, Implantologist & Smile Design Specialist:
-   - Credentials: MDS (Prosthodontics & Crown & Bridge, Implantology).
-   - Expertise: Permanent titanium dental implants, All-on-4 implants, monolithic Zirconia and E.max crowns, fixed dental bridges, porcelain veneers, full mouth smile makeover, clear aligners.
-   - Profile: /doctors/dr-rv-roshini
+   - Credentials: MDS Prosthodontics, KSDC Reg. 33149 A (BDS university/year: [[FILL]], MDS university/year: [[FILL]]).
+   - Expertise: Dental implants, zirconia crowns, fixed bridges, dentures, smile design, clear aligners.
+   - Profile: https://kumarsdentistry.in/doctors/dr-rv-roshini
+   - Canonical Physician @id: https://kumarsdentistry.in/doctors/dr-rv-roshini#physician
 
 ## Key URLs & Treatment Hubs
 
@@ -35,21 +39,9 @@ Hours: Mon–Sat 10:00–21:00; Sun 10:00–21:00 (Open 7 Days a week)
 - Dental Veneers & Smile Makeover: /treatments/dental-veneers
 - Teeth Cleaning & Scaling: /treatments/teeth-cleaning
 - Emergency Dentistry: /treatments/emergency-dentistry
-- Locations Hub: /locations
-- Primary Locations: /locations/yelahanka, /locations/attur, /locations/singanayakanahalli, /locations/doddaballapur-road, /locations/judicial-layout, /locations/allalasandra, /locations/bagalur-cross, /locations/kogilu, /locations/rajanukunte, /locations/vidyaranyapura, /locations/sahakar-nagar, /locations/hebbal, /locations/thanisandra, /locations/jakkur, /locations/rt-nagar, /locations/new-bel-road
+- Cost Pages: /cost/root-canal-cost-yelahanka, /cost/dental-implant-cost-yelahanka, /cost/invisalign-cost-yelahanka, /cost/braces-cost-yelahanka, /cost/zirconia-crown-cost-yelahanka, /cost/kids-dental-treatment-cost-yelahanka
+- Special Landings: /emergency-dentist-yelahanka, /sunday-dentist-yelahanka, /kids-dentist-yelahanka, /reviews
 - Sitemaps: /sitemap.xml, /ai-sitemap.xml, /feed.xml
-- Full AI Brief: /llms-full.txt
+- Full AI Document: /llms-full.txt
 - Directives: /ai-directives.txt
 - Discovery JSON: /discovery.json
-
-
-## Patient guides
-
-- /guides/root-canal-cost-factors-bengaluru: Clinical and anatomical factors determining root canal costs in Bengaluru.
-- /guides/microscopic-vs-conventional-root-canal: Magnification, extra canal discovery, and precision differences between microscopic and regular RCT.
-- /guides/child-first-dental-visit: Age recommendations (first tooth/first birthday), what to expect, and how parents prepare.
-- /guides/clear-aligners-vs-braces: Comprehensive comparison of visibility, hygiene, wear time, and digital planning.
-- /guides/what-is-itero-scan: Optical 3D scanning technology and eliminating traditional impression trays.
-- /guides/pulpectomy-for-children: Primary tooth pulp therapy indications, procedures, and crown restoration.
-- /guides/dental-emergency-child: Immediate steps for pediatric knocked-out or fractured teeth and emergency contact.
-- /guides/how-many-visits-root-canal: Criteria for single-visit vs multi-visit root canal treatments.

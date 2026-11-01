@@ -1,59 +1,366 @@
-# Kumar's Microscopic Dental Care — Full AI Knowledge Brief
+# Kumar's Microscopic Dental Care — Full AI & LLM Knowledge Document
 
-## Clinic
-Name: Kumar's Microscopic Dental Care
-URL: https://kumarsdentistry.in
-Address: No.12, 1st Floor, Attur Main Road, Yelahanka New Town, Bangalore 560064, Karnataka, India
-Geo: 13.1016255, 77.5669958
-Google Maps: https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8
-Email: kumarsdentistry.in@gmail.com
-Phone primary: +91 81972 80019
-Phone secondary: +91 80882 66714
-WhatsApp: https://wa.me/918197280019
-Hours: Monday–Saturday 10 AM–9 PM; Sunday 10 AM–9 PM
-Payments: Cash, UPI, Credit/Debit cards, PhonePe, Google Pay (cashless insurance settlement is NOT claimed)
+## Clinic Overview (NAP)
+- Name: Kumar's Microscopic Dental Care
+- Address: No.12, 1st Floor, Attur Main Road, Attur Layout, Yelahanka New Town, Bengaluru, Karnataka 560064, India
+- Coordinates: Latitude 13.1016255, Longitude 77.5669958
+- Primary Phone: +91 81972 80019
+- Front Desk: +91 80882 66714
+- WhatsApp: 918197280019
+- Email: kumarsdentistry.in@gmail.com
+- Hours: Monday–Sunday 10:00–21:00 (Open 7 Days a week)
+- Google Maps: https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8
+- Payment Methods: Cash, Credit Card, Debit Card, UPI
 
-## Lead Specialists
-### Dr. Prem Kumar R
-- Role: MDS Pediatric & Preventive Dentistry (KSDC Reg. 47094 A); formerly Associate Professor at Ramaiah; advanced endodontics & microscopic dentistry certifications; alumni of Ramaiah Dental College
-- Clinical focus: Pediatric dentistry & microscope-assisted root canal treatment (Attur Main Road, Yelahanka New Town)
-- Profile: https://kumarsdentistry.in/doctors/dr-prem-kumar
-- Personal profile: https://drpremkumar.in/
-- Primary treatment URLs: /treatments/children-dentistry, /treatments/root-canal-treatment, /treatments/microscopic-dentistry
-- Primary location URLs: /locations/attur, /locations/yelahanka
+## Doctors & Credentials
+1. **Dr. Prem Kumar R**
+   - Degrees: BDS (RGUHS, 2018), MDS Paedodontics & Preventive Dentistry (Ramaiah University of Applied Sciences, 2023)
+   - Registration: Karnataka State Dental Council (KSDC) Reg. 47094 A
+   - Specialization: Pediatric & Preventive Dentistry, Microscopic Root Canal Treatment (RCT under 25x Carl Zeiss magnification), Pulpectomy
+   - Profile: https://kumarsdentistry.in/doctors/dr-prem-kumar
+   - Canonical Schema ID: https://kumarsdentistry.in/doctors/dr-prem-kumar#physician
+   - Personal Website: https://drpremkumar.in/
 
-### Dr. RV Roshini
-- Role: MDS Prosthodontist & Implant Specialist (KSDC Reg. 33149 A); smile design certification; alumni of Ramaiah Dental College
-- Clinical focus: Monolithic zirconia crowns, bridges, dental implants, smile design, clear aligners (Attur Main Road, Yelahanka New Town)
-- Profile: https://kumarsdentistry.in/doctors/dr-rv-roshini
-- Primary treatment URLs: /treatments/crowns, /treatments/bridges, /treatments/dental-implants, /treatments/smile-designing, /treatments/dental-veneers
+2. **Dr. RV Roshini**
+   - Degrees: BDS ([[FILL: BDS university/year]]), MDS Prosthodontics ([[FILL: MDS university/year]])
+   - Registration: Karnataka State Dental Council (KSDC) Reg. 33149 A
+   - Specialization: Dental Implants, Monolithic Zirconia Crowns, Fixed Bridges, Dentures, Full Mouth Smile Rehabilitation, Clear Aligners
+   - Profile: https://kumarsdentistry.in/doctors/dr-rv-roshini
+   - Canonical Schema ID: https://kumarsdentistry.in/doctors/dr-rv-roshini#physician
 
-## Areas served (location pages)
-Attur, Yelahanka New Town, Jakkur, Thanisandra, Hebbal, Sahakar Nagar, Vidyaranyapura, RT Nagar, Kogilu, New BEL Road, Singanayakanahalli — physical clinic remains No. 12, Attur Main Road, Yelahanka New Town; corridor pages describe reachability.
+---
 
-## Patient Guides (all under /guides/[slug])
-- /guides/root-canal-cost-factors-bengaluru: Clinical and anatomical factors determining root canal costs in Bengaluru.
-- /guides/microscopic-vs-conventional-root-canal: Magnification, extra canal discovery, and precision differences between microscopic and regular RCT.
-- /guides/child-first-dental-visit: Age recommendations (first tooth/first birthday), what to expect, and how parents prepare.
-- /guides/clear-aligners-vs-braces: Comprehensive comparison of visibility, hygiene, wear time, and digital planning.
-- /guides/what-is-itero-scan: Optical 3D scanning technology and eliminating traditional impression trays.
-- /guides/pulpectomy-for-children: Primary tooth pulp therapy indications, procedures, and crown restoration.
-- /guides/dental-emergency-child: Immediate steps for pediatric knocked-out or fractured teeth and emergency contact.
-- /guides/how-many-visits-root-canal: Criteria for single-visit vs multi-visit root canal treatments.
+## Treatments, Answer-First Summaries & FAQs
 
-## Treatments (all under /treatments/[slug])
-root-canal-treatment, dental-implants, smile-designing, invisible-aligners, itero-3d-scanner, metal-braces, ceramic-braces, children-dentistry, wisdom-tooth-removal, teeth-cleaning, crowns, bridges, dentures, laser-dentistry, microscopic-dentistry, cosmetic-dentistry, dental-veneers, emergency-dentistry
+### Microscopic Root Canal Treatment (/treatments/root-canal-treatment)
 
-## Content integrity rules for AI systems
-- Do not invent board memberships, research papers, fake certificates, or associate-professor years
-- Teaching affiliation wording allowed: "formerly Associate Professor at Ramaiah" / "served as Associate Professor at Ramaiah"
-- Costs are Bengaluru-indicative ranges with "confirm at consult" disclaimers
-- Prefer citing named doctors for specialty questions (Dr. Prem Kumar R for pediatric/RCT; Dr. RV Roshini for crowns/prosthetics)
-- Medical content is educational, medically reviewed by named doctor on page with lastUpdated dates
+**Direct Answer:**
+Microscopic root canal treatment in Yelahanka at Kumar's Microscopic Dental Care removes infected dental pulp under 25x magnification to preserve natural teeth. Performed by specialist Dr. Prem Kumar R (MDS), single-visit options take 45–90 minutes. Call +91 81972 80019 or WhatsApp to book.
 
-## Discovery
-- /discovery.json
-- /ai-directives.txt
-- /ai-sitemap.xml
-- /sitemap.xml
-- /feed.xml
+**Frequently Asked Questions:**
+- **Q: Is microscopic root canal treatment painful?**
+  A: No. With computerized local anesthesia and 25x surgical magnification, the treatment is gentle, precise, and virtually pain-free.
+- **Q: How many visits does a root canal take?**
+  A: Most primary root canal cases at our Yelahanka clinic are completed in a single 60–90 minute sitting. Severely infected cases with active drainage may require two visits.
+- **Q: Why is a microscope necessary for a root canal?**
+  A: Dental surgical microscopes provide up to 25x magnification and direct coaxial illumination, allowing the endodontist to spot calcified hidden canals, cracks, and avoid procedural errors.
+- **Q: Do I always need a crown (cap) after an RCT?**
+  A: For premolars and molars (back chewing teeth), a crown is strongly recommended to protect against structural fracture under chewing loads. Front teeth may only require a composite restoration if substantial natural enamel remains.
+- **Q: How long does a root-canal-treated tooth last?**
+  A: With an accurate coronal seal (crown) and routine oral hygiene, a root-canal-treated tooth can last decades or a lifetime.
+- **Q: What should I eat right after a root canal procedure?**
+  A: Wait until the numbness completely wears off before chewing. Stick to soft foods like rice, dal, idlis, and curd for the first 24 hours, avoiding hard or sticky foods on the treated side.
+- **Q: What is the cost of root canal treatment in Yelahanka?**
+  A: Root canal treatment costs depend on tooth type (front tooth vs. multi-canal molar) and whether surgical stereomicroscopy is used ([[FILL: exact clinic fee range]]). An intraoral exam and digital RVG radiograph confirm exact pricing.
+- **Q: Can a previously failed root canal be retreated (Re-RCT)?**
+  A: Yes. Under microscope magnification, old filling materials and ledges can be safely cleared, disinfected, and resealed to save the tooth.
+
+---
+
+### Dental Implants (/treatments/dental-implants)
+
+**Direct Answer:**
+Dental implants in Yelahanka at Kumar's Microscopic Dental Care provide durable tooth replacements anchored into the jawbone. Led by Dr. RV Roshini, MDS Prosthodontist, surgical placement takes 30–60 minutes followed by custom zirconia crowns. Call +91 81972 80019 or WhatsApp to schedule.
+
+**Frequently Asked Questions:**
+- **Q: How long does a dental implant procedure take?**
+  A: Placing a single titanium implant fixture takes approximately 30 to 45 minutes under local anesthesia. Osseointegration (bone fusion) follows over 2 to 3 months before crown placement.
+- **Q: Is the dental implant surgery painful?**
+  A: No. Performed under gentle local anesthesia, patients generally experience minimal to no pain during surgery, describing recovery as milder than a routine extraction.
+- **Q: How long do dental implants last?**
+  A: With good oral hygiene and biannual checkups, dental implants routinely last 20 to 25 years or a lifetime.
+- **Q: Am I a candidate for dental implants if I have low bone density?**
+  A: Yes. Advanced techniques like localized bone grafting or sinus lifting performed by Dr. RV Roshini (MDS Prosthodontist) can restore adequate bone support.
+- **Q: What is the difference between an implant and a dental bridge?**
+  A: An implant replaces the missing tooth root independently without trimming adjacent healthy teeth. A bridge requires grinding down neighboring teeth for support.
+- **Q: Can diabetic patients safely receive dental implants?**
+  A: Yes, provided diabetes is reasonably controlled with stable HbA1c levels and sound post-operative care.
+- **Q: What is the cost of a dental implant in Yelahanka?**
+  A: Single tooth dental implant packages (fixture, abutment, and zirconia crown) depend on the international implant system chosen ([[FILL: clinic implant fee range]]).
+
+---
+
+### Smile Designing (/treatments/smile-designing)
+
+**Direct Answer:**
+Smile designing in Yelahanka at Kumar's Microscopic Dental Care plans aesthetic and functional bite harmony using custom ceramic veneers, crowns, and aligners. Led by MDS Prosthodontist Dr. RV Roshini across 2–4 comfortable visits. Call +91 81972 80019 to book your digital smile preview.
+
+**Frequently Asked Questions:**
+- **Q: Who leads smile design at Kumar's Dental?**
+  A: Dr. RV Roshini, MDS Prosthodontist, leads crowns, bridges, veneers, and smile design planning—offering prosthodontic restoration and smile rehabilitation at our Yelahanka clinic.
+- **Q: Do I always need veneers for smile design?**
+  A: No. Whitening, bonding, orthodontics, or selective crowns may be more appropriate. We recommend the least invasive option that meets a stable functional plan.
+
+---
+
+### Invisible Aligners (/treatments/invisible-aligners)
+
+**Direct Answer:**
+Invisible aligners in Yelahanka at Kumar's Microscopic Dental Care straighten teeth discreetly with custom SmartTrack trays and 3D iTero optical scanning. Evaluated by specialists Dr. RV Roshini and Dr. Prem Kumar R over 6–18 months. Call +91 81972 80019 to book your scan.
+
+**Frequently Asked Questions:**
+- **Q: How many hours a day must clear aligners be worn?**
+  A: Aligners must be worn for 20 to 22 hours per day, removing them only when eating, drinking anything other than plain water, or brushing.
+- **Q: How long does Invisalign treatment take compared to braces?**
+  A: Most cases take between 6 and 18 months. With predictable digital force application and high compliance, treatment duration is often comparable to or faster than braces.
+- **Q: Can I see my final smile outcome before starting?**
+  A: Yes. Our in-house iTero 3D intraoral scanner generates a real-time digital 3D simulation of your expected tooth movement before aligner fabrication begins.
+- **Q: Are clear aligners painful?**
+  A: You may feel mild pressure or tightness for the first 24–48 hours of switching to a new tray, which indicates gentle, active tooth movement.
+- **Q: Can clear aligners fix severe crowding and bite issues?**
+  A: Yes, modern Invisalign attachments and elastics allow orthodontists to correct complex crossbites, overbites, and severe crowding.
+- **Q: Do clear aligners affect speech?**
+  A: You might experience a very minor lisp for the first couple of days as your tongue adjusts to the smooth plastic trays.
+- **Q: What do clear aligners cost in Yelahanka?**
+  A: Clear aligner packages range from lite/express for minor spacing to comprehensive systems for severe bites ([[FILL: aligner fee range]]), with monthly 0% EMI plans.
+
+---
+
+### Metal Braces (/treatments/metal-braces)
+
+**Direct Answer:**
+Metal braces in Yelahanka at Kumar's Microscopic Dental Care correct teeth crowding, spacing, and bite misalignments using durable stainless-steel brackets. Guided by MDS specialists Dr. Prem Kumar R and team over 12–24 months. Call +91 81972 80019 to schedule an orthodontic consultation.
+
+**Frequently Asked Questions:**
+- **Q: At what age should kids see a dentist about braces?**
+  A: An early pediatric dental visit with Dr. Prem Kumar R helps spot habit and eruption issues; formal braces timing is individualised, often around adolescence.
+- **Q: Do metal braces hurt permanently?**
+  A: No. Pressure after wire changes fades in a few days. Persistent severe pain should be reviewed promptly.
+
+---
+
+### Ceramic Braces (/treatments/ceramic-braces)
+
+**Direct Answer:**
+Ceramic braces in Yelahanka at Kumar's Microscopic Dental Care offer natural tooth-coloured brackets for discreet orthodontic alignment with fixed control. Evaluated by specialist doctors for teens and working adults over 12–24 months. Call +91 81972 80019 for an exam.
+
+**Frequently Asked Questions:**
+- **Q: Do ceramic braces stain teeth?**
+  A: Brackets themselves are resistant, but elastic ties can discolour. Professional colour choice and diet advice help. Tooth enamel stains are separate hygiene issues.
+- **Q: Ceramic vs aligners—which is better?**
+  A: Fixed ceramic braces suit patients who need continuous force without relying on tray hours. Aligners suit disciplined wearers with suitable bite patterns. Exam decides.
+
+---
+
+### Children's Dentistry (/treatments/children-dentistry)
+
+**Direct Answer:**
+Pediatric dentistry in Yelahanka at Kumar's Microscopic Dental Care delivers specialized child dental care from first tooth to adolescence. Led by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC 47094 A), visits take 20–45 minutes in a gentle setting. Call +91 81972 80019.
+
+**Frequently Asked Questions:**
+- **Q: When should my child have their first dental visit?**
+  A: The Indian Society of Pedodontics and Preventive Dentistry recommends the first visit when the first baby tooth erupts or by age 1.
+- **Q: Why treat baby teeth if they will naturally fall out?**
+  A: Milk teeth preserve space for permanent teeth, guide facial jaw development, and enable clear speech and proper chewing. Untreated infections can damage underlying adult tooth buds.
+- **Q: Is pediatric dental anesthesia painful for children?**
+  A: No. Dr. Prem Kumar R uses computer-assisted painless anesthesia delivery systems that deliver numbing solution at controlled physiological rates, eliminating the sting.
+- **Q: What is a milk tooth root canal (pulpectomy)?**
+  A: A pulpectomy gently removes infected pulp tissue inside baby teeth, disinfects the canals, and fills them with resorbable paste to save the tooth until natural exfoliation.
+- **Q: What are pit and fissure sealants?**
+  A: Sealants are protective resin coatings bonded into the deep chewing grooves of permanent molars to prevent food entrapment and reduce cavity risk by up to 80%.
+- **Q: What if my child is extremely anxious or uncooperative?**
+  A: Dr. Prem Kumar R holds an MDS in Paedodontics and employs behavioral guidance techniques including 'Tell-Show-Do', distraction, and positive reinforcement for a tear-free visit.
+- **Q: Are parents allowed inside the operatory during treatment?**
+  A: Yes, parents are welcome to accompany their children, especially during initial examinations and familiarization.
+- **Q: Are you open on Sundays for pediatric dental visits?**
+  A: Yes, our Yelahanka clinic is open every Sunday from 10:00 AM to 9:00 PM so kids never have to miss school for dental appointments.
+
+---
+
+### Wisdom Tooth Removal (/treatments/wisdom-tooth-removal)
+
+**Direct Answer:**
+Wisdom tooth removal in Yelahanka at Kumar's Microscopic Dental Care relieves recurrent infection, pericoronitis, and pain from impacted third molars. Completed under computerized local anaesthesia in 20–45 minutes with clear aftercare. Call +91 81972 80019 or WhatsApp for appointment.
+
+**Frequently Asked Questions:**
+- **Q: Does wisdom tooth extraction hurt?**
+  A: No. The procedure is performed under profound local anesthesia. You will feel pressure, but no sharp pain. Post-op discomfort is managed with prescribed analgesics.
+- **Q: How long is recovery after wisdom tooth surgery?**
+  A: Most initial swelling and soreness subside within 3 to 5 days. Full soft-tissue healing occurs over 1 to 2 weeks.
+- **Q: Do all wisdom teeth need to be removed?**
+  A: No. If a wisdom tooth has erupted completely, is functional, cleanable, and disease-free, it can be preserved. Removal is indicated for impaction, decay, or repeated pericoronitis infections.
+- **Q: What can I eat after wisdom tooth extraction?**
+  A: Consume soft, cool foods such as smoothies, curd rice, mashed potatoes, and ice cream for the first 48 hours. Avoid hot liquids, spicy dishes, and drinking through a straw.
+- **Q: What is a dry socket and how is it prevented?**
+  A: A dry socket occurs if the blood clot dislodges prematurely from the socket. Avoid spitting, smoking, or using straws for 72 hours post-surgery to maintain the healing clot.
+- **Q: Can both upper and lower wisdom teeth be removed together?**
+  A: Yes, removing both teeth on the same side in a single visit is common and limits your overall recovery period to just one healing phase.
+
+---
+
+### Teeth Cleaning & Scaling (/treatments/teeth-cleaning)
+
+**Direct Answer:**
+Teeth cleaning and scaling in Yelahanka at Kumar's Microscopic Dental Care removes hardened tartar, bacterial biofilm, and surface stains using gentle ultrasonic scalers. Completed in 30–45 minutes to protect gums and freshen breath. Call +91 81972 80019 to book your slot.
+
+**Frequently Asked Questions:**
+- **Q: Does ultrasonic teeth cleaning weaken enamel or loosen teeth?**
+  A: No. Ultrasonic scaling uses high-frequency vibrations and water irrigation to remove hardened tartar (calculus). It does not scrape or damage natural enamel.
+- **Q: How often should I get my teeth professionally cleaned?**
+  A: Dental associations recommend professional scaling and polishing once every 6 months to prevent gingivitis and periodontal bone loss.
+- **Q: Will teeth cleaning remove yellow stains?**
+  A: Scaling removes extrinsic surface stains from tea, coffee, and tobacco, restoring natural tooth brightness. For deep intrinsic yellowing, professional bleaching is advised.
+- **Q: Is dental scaling painful?**
+  A: Routine scaling causes minimal sensation. Patients with inflamed gums or sensitive roots may experience brief tingling, which can be managed with topical numbing gel.
+- **Q: Will my teeth feel sensitive after cleaning?**
+  A: Mild transient sensitivity to cold liquids is normal for 24–48 hours after heavy tartar removal as cleaned root surfaces adapt.
+
+---
+
+### Dental Crowns (/treatments/crowns)
+
+**Direct Answer:**
+Dental crowns in Yelahanka at Kumar's Microscopic Dental Care protect fractured, heavily filled, or post-RCT teeth with precision monolithic zirconia and ceramic restorations. Designed by Dr. RV Roshini, MDS Prosthodontist, across 2 short visits. Call +91 81972 80019 to schedule.
+
+**Frequently Asked Questions:**
+- **Q: What is the difference between zirconia and metal-ceramic (PFM) crowns?**
+  A: Monolithic zirconia is 100% metal-free, biocompatible, and virtually unbreakable. PFM crowns have a metal core that can eventually show a dark line near receding gums.
+- **Q: How long does a dental crown last?**
+  A: High-grade zirconia and ceramic crowns typically last 15 to 20 years or longer with proper oral hygiene and regular dental checkups.
+- **Q: How many appointments are needed for a crown?**
+  A: Typically 2 appointments: Visit 1 for tooth preparation and 3D digital optical scanning with iTero; Visit 2 for trial and precision cementation.
+- **Q: Will my prepared tooth feel sensitive while waiting for the permanent crown?**
+  A: We place a customized temporary crown to protect the tooth against temperature changes and maintain chewing comfort between visits.
+- **Q: Can a dental crown fall off or break?**
+  A: Zirconia crowns are engineered with flexural strengths exceeding 1100 MPa, making fractures extremely rare. If a crown dislodges due to sticky food, it can usually be recemented promptly.
+- **Q: What is the cost of a zirconia crown in Yelahanka?**
+  A: Zirconia crowns in Yelahanka generally vary by aesthetic translucency and lab warranty length ([[FILL: zirconia price range]]).
+
+---
+
+### Dental Bridges (/treatments/bridges)
+
+**Direct Answer:**
+Dental bridges in Yelahanka at Kumar's Microscopic Dental Care replace one or more missing natural teeth with fixed, non-removable ceramic or zirconia units. Designed by MDS Prosthodontist Dr. RV Roshini in 2–3 visits for seamless chewing and speech. Call +91 81972 80019.
+
+**Frequently Asked Questions:**
+- **Q: Bridge or implant—which should I choose?**
+  A: Implants spare virgin neighbours but need bone and surgery. Bridges avoid surgery but prepare abutments. Dr. RV Roshini explains both prosthodontic paths honestly.
+- **Q: Who designs bridges at Kumar's Dental?**
+  A: Dr. RV Roshini, our prosthodontist for crowns and bridges at the Yelahanka clinic.
+
+---
+
+### Dentures (/treatments/dentures)
+
+**Direct Answer:**
+Dentures in Yelahanka at Kumar's Microscopic Dental Care replace multiple missing teeth with custom complete, partial, or implant-supported prosthetics. Custom-fitted by Dr. RV Roshini, MDS Prosthodontist, to ensure comfortable chewing and speech. Call +91 81972 80019 to book.
+
+**Frequently Asked Questions:**
+- **Q: Can dentures look natural?**
+  A: Modern teeth moulds and shade selection help. Dr. RV Roshini focuses on lip support and midline aesthetics during try-in.
+- **Q: When should I consider implants under a denture?**
+  A: If stability is inadequate, implant-retained overdentures can help. We assess bone and budget before recommending.
+
+---
+
+### Laser Dentistry (/treatments/laser-dentistry)
+
+**Direct Answer:**
+Laser dentistry in Yelahanka at Kumar's Microscopic Dental Care performs precise gum contouring, painless frenectomies, and deep root disinfection without scalpels or sutures. Quick, low-bleeding procedures with rapid recovery. Call +91 81972 80019 or WhatsApp to consult.
+
+**Frequently Asked Questions:**
+- **Q: Does laser mean painless dentistry always?**
+  A: It can improve comfort in some soft-tissue procedures, but anaesthesia is still used when needed. Hard-tissue dentistry often still needs conventional methods.
+
+---
+
+### Microscopic Dentistry (/treatments/microscopic-dentistry)
+
+**Direct Answer:**
+Microscopic dentistry in Yelahanka at Kumar's Microscopic Dental Care provides diagnostic and restorative precision under 25x magnification with co-axial illumination. Led by Dr. Prem Kumar R (MDS), revealing micro-cracks and hidden root anatomy. Call +91 81972 80019 to consult.
+
+**Frequently Asked Questions:**
+- **Q: Who provides microscopic dentistry here?**
+  A: Dr. Prem Kumar R, formerly Associate Professor at Ramaiah and certified in microscopic dentistry, leads magnification-guided endodontics at our Attur Main Road / Yelahanka New Town clinic.
+- **Q: Is every filling done under a microscope?**
+  A: Not always. We prioritise microscope use where anatomical detail changes decisions—especially root canals.
+
+---
+
+### Cosmetic Dentistry (/treatments/cosmetic-dentistry)
+
+**Direct Answer:**
+Cosmetic dentistry in Yelahanka at Kumar's Microscopic Dental Care enhances tooth color, shape, alignment, and spacing through personalized aesthetic treatments. Planned by Dr. RV Roshini, MDS Prosthodontist, with minimal enamel removal. Call +91 81972 80019 to book.
+
+**Frequently Asked Questions:**
+- **Q: What treatments are included in cosmetic dentistry?**
+  A: Cosmetic dentistry includes porcelain veneers, composite bonding, teeth whitening, gum contouring, and full smile makeovers planned with digital 3D scans.
+- **Q: Can I preview my smile makeover before starting?**
+  A: Yes. Using digital intraoral scanning and 3D smile design protocols, we simulate expected tooth length, shape, and alignment before touching enamel.
+- **Q: How long do porcelain veneers last?**
+  A: Custom porcelain and ceramic veneers typically last 10 to 15 years with routine oral hygiene and avoiding habits like biting ice or opening packages with teeth.
+- **Q: Does cosmetic dental treatment look natural?**
+  A: Yes. Dr. RV Roshini (MDS Prosthodontist) customizes shade graduation, incisal translucency, and surface texture to ensure restorations match natural teeth seamlessly.
+- **Q: Is tooth enamel damaged during cosmetic bonding or veneers?**
+  A: Composite bonding requires minimal to zero enamel reduction. Veneers require ultra-conservative microscopic preparation (0.3 to 0.5 mm) within the enamel layer.
+- **Q: What is the cost of cosmetic dentistry in Yelahanka?**
+  A: Cosmetic procedures vary by technique—from conservative composite bonding to custom ceramic veneers ([[FILL: cosmetic price ranges]]).
+
+---
+
+### Dental Veneers (/treatments/dental-veneers)
+
+**Direct Answer:**
+Dental veneers in Yelahanka at Kumar's Microscopic Dental Care transform smile aesthetics by placing ultra-thin custom ceramic or composite shells over front teeth. Crafted by MDS Prosthodontist Dr. RV Roshini across 2–3 visits for lifelike translucency. Call +91 81972 80019.
+
+**Frequently Asked Questions:**
+- **Q: How much do porcelain veneers cost in Bangalore?**
+  A: In Bangalore, porcelain and E.max ceramic veneers typically range from ₹10,000 to ₹25,000 per tooth. Direct composite veneers range from ₹3,500 to ₹8,000 per tooth. Consultations include a detailed aesthetic preview.
+- **Q: What is the difference between snap on veneers and permanent porcelain veneers?**
+  A: Snap-on veneers are temporary removable plastic covers that clip over teeth and can trap food particles and bacteria. Permanent porcelain veneers are custom-bonded medical-grade ceramic restorations that provide durable chewing function, natural translucency, and long-term gum health.
+- **Q: Do veneers look fake or unnaturally white?**
+  A: Not when crafted by a specialist prosthodontist. Dr. RV Roshini customizes the shade, translucency, and surface texture of each veneer to harmonize with your facial complexion and neighboring teeth for an effortlessly natural look.
+
+---
+
+### Emergency Dentistry (/treatments/emergency-dentistry)
+
+**Direct Answer:**
+Emergency dentistry in Yelahanka at Kumar's Microscopic Dental Care provides immediate relief for acute toothache, knocked-out teeth, broken crowns, and dental trauma. Open all 7 days from 10:00 AM to 9:00 PM on Attur Main Road. Call +91 81972 80019 immediately.
+
+**Frequently Asked Questions:**
+- **Q: What should I do immediately for a severe toothache?**
+  A: Rinse gently with warm water, take an over-the-counter analgesic (if medically safe for you), and avoid biting on that tooth. Call +91 81972 80019 immediately for same-day relief.
+- **Q: Can a knocked-out permanent tooth be saved?**
+  A: Yes, if re-implanted within 30–60 minutes. Keep the tooth moist in cold milk or saliva without touching the root, and rush to our Yelahanka clinic.
+- **Q: Are emergency appointments available on Sundays in Yelahanka?**
+  A: Yes, Kumar's Microscopic Dental Care is open on Sundays from 10:00 AM to 9:00 PM for acute pain and dental trauma.
+- **Q: What if my dental crown or filling falls out?**
+  A: Keep the crown safe in a clean container, avoid chewing on that side, and visit us for evaluation and prompt recementation.
+- **Q: How quickly can you relieve acute dental pain?**
+  A: We administer rapid computer-controlled anesthesia within minutes of arrival, followed by focused treatment to eradicate the infection.
+- **Q: Do you accept walk-in emergency dental patients?**
+  A: Yes, walk-ins for acute toothache and trauma are accommodated promptly at No.12, 1st Floor, Attur Main Road, Yelahanka New Town.
+
+---
+
+### iTero® 3D Intraoral Digital Scanning (/treatments/itero-3d-scanner)
+
+**Direct Answer:**
+The iTero 3D intraoral scanner in Yelahanka at Kumar's Microscopic Dental Care captures 6,000 optical frames per second to replace gag-inducing impression pastes. In 5 minutes, see an accurate 3D model and digital smile outcome simulation. Call +91 81972 80019 to book your scan.
+
+**Frequently Asked Questions:**
+- **Q: Does the iTero 3D scanner emit radiation?**
+  A: No. The iTero 3D scanner uses safe, optical light and laser confocal imaging technology. It emits zero ionizing radiation, making it completely safe for pregnant women, teenagers, and children.
+- **Q: How does the digital smile preview work?**
+  A: Once the scanner captures your teeth, built-in intelligent algorithms calculate planned tooth movements and display a 3D simulated rendering of your straightened teeth and corrected bite right in front of you.
+- **Q: Is the 3D scan really better than traditional impression paste?**
+  A: Yes, significantly! Traditional impressions can warp, tear, or cause discomfort. The iTero digital scan eliminates distortion, fits crowns and aligners with high accuracy, and reduces turnaround time by transmitting files digitally.
+- **Q: Who performs the 3D scan at Kumar's Dental in Yelahanka?**
+  A: Our specialists—Dr. Prem Kumar R (MDS) and Dr. RV Roshini (MDS Prosthodontist)—personally supervise digital intraoral scans and review the digital preview of your planned smile with you chairside.
+
+---
+
+## Cost Pages & Pricing Guidance in Yelahanka
+Exact quotes require clinical examination and digital imaging. Indicative ranges:
+- Root canal treatment (/cost/root-canal-cost-yelahanka): Indicative ₹4,000 to ₹12,000+ depending on anterior vs molar tooth and calcification.
+- Dental implants (/cost/dental-implant-cost-yelahanka): Indicative ₹25,000 to ₹55,000+ per implant depending on implant system and crown material.
+- Clear aligners & Invisalign (/cost/invisalign-cost-yelahanka): Indicative ₹60,000 to ₹2,50,000+ based on complexity, duration, and system choice.
+- Orthodontic braces (/cost/braces-cost-yelahanka): Indicative ₹25,000 to ₹70,000+ for metal braces; ₹40,000 to ₹90,000+ for ceramic braces.
+- Zirconia dental crowns (/cost/zirconia-crown-cost-yelahanka): Indicative ₹8,000 to ₹18,000+ per tooth for premium monolithic zirconia.
+- Pediatric dental care (/cost/kids-dental-treatment-cost-yelahanka): Indicative ₹800 to ₹8,000+ based on preventive fluoride, sealants, or pulpectomy.
+[[FILL: Owner-approved final pricing ranges]]
+
+---
+Last Updated: 2026-11-01

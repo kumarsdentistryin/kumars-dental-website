@@ -57,11 +57,11 @@ export default async function GuidePage({ params }: Props) {
     name: guide.title,
     description: guide.directAnswer,
     reviewedBy: {
-      "@id": "https://drpremkumar.in/#doctor",
+      "@id": "https://kumarsdentistry.in/doctors/dr-prem-kumar#physician",
     },
     lastReviewed: guide.lastReviewed,
     author: {
-      "@id": "https://drpremkumar.in/#doctor",
+      "@id": "https://kumarsdentistry.in/doctors/dr-prem-kumar#physician",
     },
     publisher: {
       "@id": `${SITE_URL}/#clinic`,
@@ -88,8 +88,8 @@ export default async function GuidePage({ params }: Props) {
               <span className="text-xs font-semibold px-2.5 py-1 rounded bg-blue-100 text-blue-800">
                 Patient Guide
               </span>
-              <span className="text-xs text-slate-500">
-                Medically reviewed by Dr. Prem Kumar R, MDS – last reviewed {guide.lastReviewed}
+              <span className="text-xs text-slate-700 bg-slate-100 px-3 py-1 rounded-full font-medium">
+                Written by Dr. Prem Kumar R · Medically reviewed by Dr. Prem Kumar R, MDS · Updated {guide.lastReviewed}
               </span>
             </div>
 

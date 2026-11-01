@@ -43,11 +43,9 @@ export default function TermsPage() {
           Emergency medical situations may require hospital care before or instead of dental
           clinic attendance.
         </p>
-        <h2 className="text-xl font-bold text-gray-900">Accuracy of fees & ratings</h2>
+        <h2 className="text-xl font-bold text-gray-900">Accuracy of fees & reviews</h2>
         <p>
-          Cost figures are Bangalore-indicative ranges. The displayed aggregate rating of{" "}
-          {SITE.rating.display} ({SITE.rating.count}+ reviews) is presented consistently; live
-          third-party platforms may differ over time.
+          Cost figures are Bangalore-indicative ranges. Patient feedback and reviews are sourced from verified public profiles such as Google Maps; third-party platform listings may update over time.
         </p>
         <h2 className="text-xl font-bold text-gray-900">Intellectual property</h2>
         <p>

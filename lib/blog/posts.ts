@@ -21,9 +21,13 @@ export type BlogPost = {
   category: BlogCategory;
   datePublished: string;
   dateModified?: string;
+  lastReviewed?: string;
   readMinutes: number;
+  authorId: "prem" | "roshini";
   authorName: string;
+  authorRole: string;
   reviewerName: string;
+  reviewerRole: string;
   image?: string;
   keywords: string[];
   sections: BlogSection[];
@@ -33,14 +37,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "pediatric-dental-care-guide-yelahanka",
     title: "Pediatric Dental Care Guide for Yelahanka Parents",
-    excerpt:
-      "How to choose a kids dentist in Yelahanka—and why Dr. Prem Kumar R leads pediatric dentistry at Kumar's Microscopic Dental Care.",
+    excerpt: "Pediatric dental care in Yelahanka by Dr. Prem Kumar R (MDS). Preventive child dental care, painless fillings & habit guidance. Open 7 days till 9 PM.",
     category: "Children Dentistry",
     datePublished: "2026-01-10",
     dateModified: "2026-07-01",
     readMinutes: 8,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "prem",
+    authorName: "Dr. Prem Kumar R",
+    authorRole: "MDS Pediatric & Preventive Dentistry",
     reviewerName: "Dr. Prem Kumar R",
+    reviewerRole: "MDS Pediatric & Preventive Dentistry",
+    lastReviewed: "2026-11-01",
     image: "/website-images/pedsfin.jpeg",
     keywords: [
       "pediatric dentist Yelahanka",
@@ -85,14 +92,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "microscopic-root-canal-treatment-bangalore",
     title: "Microscopic Root Canal Treatment in Bangalore: What Patients Should Know",
-    excerpt:
-      "How magnification-assisted RCT works and how Dr. Prem Kumar R approaches precision endodontics in Yelahanka.",
+    excerpt: "Specialist microscopic root canal treatment in Yelahanka by Dr. Prem Kumar R. 25x magnification for precision canal cleaning. Open 7 days till 9 PM.",
     category: "RCT",
     datePublished: "2026-01-10",
     dateModified: "2026-07-01",
     readMinutes: 7,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "prem",
+    authorName: "Dr. Prem Kumar R",
+    authorRole: "MDS Pediatric & Preventive Dentist (Microscopic RCT)",
     reviewerName: "Dr. Prem Kumar R",
+    reviewerRole: "MDS Pediatric & Preventive Dentist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/RCT.png",
     keywords: [
       "microscopic root canal Bangalore",
@@ -128,14 +138,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dental-braces-aligners-bangalore",
     title: "Dental Braces and Aligners in Bangalore: Choosing the Right Path",
-    excerpt:
-      "Metal braces, ceramic braces, or clear aligners—how our Yelahanka team helps you choose after examination.",
+    excerpt: "Compare metal braces, ceramic braces & Invisalign clear aligners in Yelahanka. Clinical guidance by Dr. RV Roshini & Dr. Prem. Open 7 days till 9 PM.",
     category: "Braces",
     datePublished: "2026-01-10",
     dateModified: "2026-07-01",
     readMinutes: 6,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "roshini",
+    authorName: "Dr. RV Roshini",
+    authorRole: "MDS Prosthodontist & Aligners Specialist",
     reviewerName: "Dr. Prem Kumar R",
+    reviewerRole: "MDS Pediatric & Preventive Dentist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/braces1.webp",
     keywords: ["braces Bangalore", "aligners Yelahanka", "orthodontics"],
     sections: [
@@ -168,14 +181,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dr-prem-kumar-pediatric-dentist-bangalore",
     title: "Dr. Prem Kumar R: MDS Pediatric & Preventive Dentistry in Bangalore",
-    excerpt:
-      "Credentials, clinical focus, and how families across Yelahanka and North Bangalore access specialist kids’ dental care.",
+    excerpt: "Dr. Prem Kumar R (MDS, KSDC Reg. 47094 A) provides gentle pediatric dental care & microscopic root canals in Yelahanka New Town. Open 7 days till 9 PM.",
     category: "Children Dentistry",
     datePublished: "2026-03-15",
     dateModified: "2026-07-01",
     readMinutes: 5,
-    authorName: "Kumar's Dental Editorial",
-    reviewerName: "Dr. Prem Kumar R",
+    authorId: "prem",
+    authorName: "Dr. Prem Kumar R",
+    authorRole: "MDS Pediatric & Preventive Dentistry",
+    reviewerName: "Dr. RV Roshini",
+    reviewerRole: "MDS Prosthodontist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/dr-prem-kumar.webp",
     keywords: [
       "Dr Prem Kumar pediatric dentist Bangalore",
@@ -209,14 +225,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dr-rv-roshini-crowns-specialist-bangalore",
     title: "Dr. RV Roshini: Crowns, Bridges & Smile Design in Bangalore",
-    excerpt:
-      "Why prosthodontist Dr. RV Roshini leads crown and bridge care at Kumar's Dental—Bangalore entity focus for prosthetic excellence.",
+    excerpt: "Dr. RV Roshini (MDS Prosthodontics, KSDC 33149 A) leads zirconia crowns, bridges & smile design in Yelahanka, Bengaluru. Open Monday–Sunday till 9 PM.",
     category: "Cosmetic Dentistry",
     datePublished: "2026-03-20",
     dateModified: "2026-07-01",
     readMinutes: 5,
-    authorName: "Kumar's Dental Editorial",
-    reviewerName: "Dr. RV Roshini",
+    authorId: "roshini",
+    authorName: "Dr. RV Roshini",
+    authorRole: "MDS Prosthodontist & Implant Specialist",
+    reviewerName: "Dr. Prem Kumar R",
+    reviewerRole: "MDS Pediatric & Preventive Dentist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/dr-roshini.jpg",
     keywords: [
       "Dr RV Roshini crowns Bangalore",
@@ -251,14 +270,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "kids-first-dental-visit-bangalore",
     title: "Your Child’s First Dental Visit in Bangalore: A Calm Checklist",
-    excerpt:
-      "Practical prep tips for parents before seeing pediatric dentist Dr. Prem Kumar R in Yelahanka.",
+    excerpt: "Prepare your toddler for their first dental visit in Yelahanka with pediatric dentist Dr. Prem Kumar R. Gentle habit guidance. Open 7 days till 9 PM.",
     category: "Children Dentistry",
     datePublished: "2026-04-05",
     dateModified: "2026-07-01",
     readMinutes: 4,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "prem",
+    authorName: "Dr. Prem Kumar R",
+    authorRole: "MDS Pediatric & Preventive Dentistry",
     reviewerName: "Dr. Prem Kumar R",
+    reviewerRole: "MDS Pediatric & Preventive Dentistry",
+    lastReviewed: "2026-11-01",
     image: "/website-images/pedsfin.jpeg",
     keywords: ["first dental visit kids Bangalore", "pediatric dentist tips"],
     sections: [
@@ -288,14 +310,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "zirconia-crowns-vs-metal-ceramic-bangalore",
     title: "Zirconia Crowns vs Metal-Ceramic: A Bangalore Patient Guide",
-    excerpt:
-      "Prosthodontist Dr. RV Roshini explains practical differences—strength, aesthetics, and when each crown type fits.",
+    excerpt: "Zirconia vs metal-ceramic dental crowns explained by MDS Prosthodontist Dr. RV Roshini in Yelahanka. Strength, aesthetics & lifespan. Open 7 days till 9 PM.",
     category: "Cosmetic Dentistry",
     datePublished: "2026-04-18",
     dateModified: "2026-07-01",
     readMinutes: 6,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "roshini",
+    authorName: "Dr. RV Roshini",
+    authorRole: "MDS Prosthodontist",
     reviewerName: "Dr. RV Roshini",
+    reviewerRole: "MDS Prosthodontist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/FMRfin.jpeg",
     keywords: ["zirconia crowns Bangalore", "PFM crown Yelahanka"],
     sections: [
@@ -324,14 +349,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "oral-hygiene-routine-bangalore-families",
     title: "Oral Hygiene Routine for Bangalore Families",
-    excerpt:
-      "Simple daily habits that reduce cavities—tips aligned with preventive guidance at Kumar's Dental.",
+    excerpt: "Daily oral hygiene and cavity prevention routine for families in Bengaluru by Dr. Prem Kumar R. Brushing, flossing & food tips. Open 7 days till 9 PM.",
     category: "Oral Hygiene",
     datePublished: "2026-05-02",
     dateModified: "2026-07-01",
     readMinutes: 4,
-    authorName: "Kumar's Dental Editorial",
-    reviewerName: "Dr. Prem Kumar R",
+    authorId: "prem",
+    authorName: "Dr. Prem Kumar R",
+    authorRole: "MDS Pediatric & Preventive Dentistry",
+    reviewerName: "Dr. RV Roshini",
+    reviewerRole: "MDS Prosthodontist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/routinefin.jpeg",
     keywords: ["oral hygiene Bangalore", "how to brush teeth kids"],
     sections: [
@@ -355,14 +383,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dental-implants-recovery-tips-yelahanka",
     title: "Dental Implant Recovery Tips from Our Yelahanka Prosthodontist",
-    excerpt:
-      "Practical aftercare following implant placement—guidance reviewed by Dr. RV Roshini.",
+    excerpt: "Dental implant recovery and aftercare guidance by MDS prosthodontist Dr. RV Roshini in Yelahanka, Bengaluru. Diet & healing tips. Open 7 days till 9 PM.",
     category: "Implants",
     datePublished: "2026-05-20",
     dateModified: "2026-07-01",
     readMinutes: 5,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "roshini",
+    authorName: "Dr. RV Roshini",
+    authorRole: "MDS Prosthodontist & Implant Specialist",
     reviewerName: "Dr. RV Roshini",
+    reviewerRole: "MDS Prosthodontist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/implantsfin.jpeg",
     keywords: ["dental implant recovery Bangalore", "implant aftercare Yelahanka"],
     sections: [
@@ -386,14 +417,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "microscopic-dentistry-why-magnification-matters",
     title: "Why Microscopic Magnification Matters in Modern Dentistry",
-    excerpt:
-      "Educational overview of dental microscopes—and how Dr. Prem Kumar R applies them in Yelahanka.",
+    excerpt: "Why high-power dental microscopes matter for root canal precision in Yelahanka. Insights from specialist Dr. Prem Kumar R. Open 7 days till 9 PM.",
     category: "Microscopic Dentistry",
     datePublished: "2026-06-08",
     dateModified: "2026-07-01",
     readMinutes: 5,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "prem",
+    authorName: "Dr. Prem Kumar R",
+    authorRole: "MDS Pediatric & Preventive Dentist (Microscopic RCT)",
     reviewerName: "Dr. Prem Kumar R",
+    reviewerRole: "MDS Pediatric & Preventive Dentist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/rct-under-microscope.jpg",
     keywords: ["microscopic dentistry Bangalore", "dental microscope"],
     sections: [
@@ -417,14 +451,17 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dental-tips-before-wedding-smile-bangalore",
     title: "Dental Tips Before a Wedding Smile Makeover in Bangalore",
-    excerpt:
-      "Timeline advice for whitening, veneers, and crowns—coordinated with Dr. RV Roshini’s smile design approach.",
+    excerpt: "Wedding smile makeover timeline in Bengaluru: whitening, composite bonding & zirconia veneers with Dr. RV Roshini in Yelahanka. Open 7 days till 9 PM.",
     category: "Dental Tips",
     datePublished: "2026-06-22",
     dateModified: "2026-07-01",
     readMinutes: 5,
-    authorName: "Kumar's Dental Editorial",
+    authorId: "roshini",
+    authorName: "Dr. RV Roshini",
+    authorRole: "MDS Prosthodontist & Smile Designer",
     reviewerName: "Dr. RV Roshini",
+    reviewerRole: "MDS Prosthodontist",
+    lastReviewed: "2026-11-01",
     image: "/website-images/smile-makeover.jpg",
     keywords: ["wedding smile Bangalore", "smile design tips"],
     sections: [

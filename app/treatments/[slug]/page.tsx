@@ -15,6 +15,7 @@ import {
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import TreatmentQuickFacts from "@/components/TreatmentQuickFacts";
 import {
   breadcrumbSchema,
   faqSchema,
@@ -97,8 +98,13 @@ export default async function TreatmentPage({ params }: Props) {
           <p className="text-sm uppercase tracking-wide opacity-80 mb-2">
             {treatment.category}
           </p>
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">{treatment.name}</h1>
-          <p className="text-lg opacity-95 max-w-3xl">{treatment.heroSubtitle}</p>
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4">{treatment.name} in Yelahanka</h1>
+          {treatment.answerFirst && (
+            <p className="text-base sm:text-lg opacity-95 max-w-3xl leading-relaxed mb-4 bg-white/10 backdrop-blur-xs p-4 rounded-xl border border-white/15">
+              {treatment.answerFirst}
+            </p>
+          )}
+          <p className="text-base opacity-90 max-w-3xl">{treatment.heroSubtitle}</p>
           <div className="my-8">
             <QuickCallbackForm defaultChoice="For me" />
           </div>
@@ -125,6 +131,8 @@ export default async function TreatmentPage({ params }: Props) {
               priority
             />
           </div>
+
+          <TreatmentQuickFacts treatment={treatment} doctor={doctor} />
 
           <Section title="What is it?">
             <p className="text-gray-700 leading-relaxed">{treatment.overview}</p>
@@ -271,12 +279,17 @@ export default async function TreatmentPage({ params }: Props) {
             </ul>
           </Section>
 
-          <p className="text-xs text-gray-500 mt-8">
-            {doctor.medicalReviewerLine} Last updated {treatment.lastUpdated}. Educational
+          <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 my-8 text-xs text-gray-700">
+            <p className="font-semibold text-gray-900 mb-1">
+              Written by Dr. Prem Kumar R &amp; Dr. RV Roshini &middot; Medically reviewed by {doctor.name} &middot; Updated {treatment.lastUpdated || "2026-11-01"}
+            </p>
+            <p className="text-gray-500">
+              {doctor.medicalReviewerLine} Last updated {treatment.lastUpdated}. Educational
             references include publicly available guidance from organisations such as the
             Indian Dental Association (IDA) and American Dental Association (ADA) patient
             education materials—adapted for general understanding, not as case-specific advice.
-          </p>
+            </p>
+          </div>
         </article>
 
         <aside className="space-y-6 lg:sticky lg:top-24 self-start">

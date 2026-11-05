@@ -61,21 +61,23 @@ export default async function BlogPostPage({ params }: Props) {
     <SiteShell>
       <JsonLd data={[breadcrumbSchema(crumbs), articleSchema(post)]} />
 
-      <section className="py-12 px-4 bg-linear-to-r from-slate-800 to-blue-900 text-white">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
-          <p className="text-sm opacity-80 mb-2">{post.category}</p>
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">{post.title}</h1>
-          <p className="opacity-90 mb-2">{post.excerpt}</p>
-          <p className="text-xs sm:text-sm opacity-90 mt-4 bg-white/10 backdrop-blur-xs p-3 rounded-lg border border-white/15">
+          <p className="text-xs font-semibold text-[#28594A] uppercase tracking-wider mb-2">{post.category}</p>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mb-4 tracking-tight">{post.title}</h1>
+          <p className="text-base sm:text-lg text-[#354A42] mb-4 leading-relaxed">{post.excerpt}</p>
+          <div className="text-xs sm:text-sm text-[#5C6E66] bg-[#EAE5D8] p-3.5 rounded-xl border border-[#E5DFC9]">
             Written by{" "}
             <Link
               href={post.authorId === "roshini" ? "/doctors/dr-rv-roshini" : "/doctors/dr-prem-kumar"}
-              className="underline font-semibold hover:text-amber-300"
+              className="underline font-semibold text-[#184E42] hover:text-[#123C33]"
             >
               {post.authorName}
             </Link>{" "}
-            · Medically reviewed by {post.reviewerName} · Updated {post.lastReviewed || post.dateModified || post.datePublished}
-          </p>
+            · Medically reviewed by{" "}
+            <span className="font-semibold text-[#184E42]">{post.reviewerName || "Dr. RV Roshini, MDS"}</span> · Updated{" "}
+            {post.lastReviewed || post.dateModified || post.datePublished}
+          </div>
         </div>
       </section>
 

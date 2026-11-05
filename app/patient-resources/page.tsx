@@ -19,10 +19,11 @@ export default function PatientResourcesPage() {
 
   return (
     <SiteShell>
-      <section className="py-12 px-4 bg-gradient-to-r from-slate-800 to-blue-900 text-white">
-        <div className="max-w-3xl mx-auto">
-          <h1 className="text-4xl font-bold mb-3">Patient Resources</h1>
-          <p className="opacity-95">Practical guides before and after your dental visit.</p>
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#EAE5D8] text-[#28594A] text-xs font-semibold tracking-wider uppercase mb-3">Patient Information</span>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] tracking-tight">Patient Resources</h1>
+          <p className="mt-3.5 text-base sm:text-lg text-[#354A42] max-w-2xl mx-auto">Guides, instructions, and practical information for your dental visits.</p>
         </div>
       </section>
       <div className="max-w-3xl mx-auto px-4 py-12 space-y-10">

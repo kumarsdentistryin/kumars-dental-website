@@ -101,24 +101,16 @@ export default async function LocationPage({ params }: Props) {
         ]}
       />
 
-      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-slate-800 to-blue-900 text-white">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <p className="text-sm font-semibold text-blue-200 uppercase tracking-wider mb-2">
+          <p className="text-xs font-semibold text-[#28594A] uppercase tracking-wider mb-2">
             Serving {location.name}, Bengaluru
           </p>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mb-4 tracking-tight">
             Dental care for families in {location.name}
           </h1>
-          <p className="text-base sm:text-lg opacity-95 leading-relaxed">
-            Specialist dental clinic at No. 12, Attur Main Road, Yelahanka New Town — MDS specialists{" "}
-            <Link href="/doctors/dr-prem-kumar" className="underline font-semibold hover:text-blue-200">
-              Dr. Prem Kumar R
-            </Link>{" "}
-            (Pediatric Dentistry &amp; Microscopic RCT) &middot;{" "}
-            <Link href="/doctors/dr-rv-roshini" className="underline font-semibold hover:text-blue-200">
-              Dr. RV Roshini
-            </Link>{" "}
-            (Crowns, Bridges &amp; Implants).
+          <p className="text-base sm:text-lg text-[#354A42] leading-relaxed">
+            Specialist dental clinic at No. 12, Attur Main Road, Yelahanka New Town — MDS specialists in microscope-assisted root canals, pediatric dentistry, and clear aligners.
           </p>
         </div>
       </section>

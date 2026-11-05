@@ -47,26 +47,15 @@ export default function ReviewsPage() {
     <SiteShell>
       <JsonLd data={pageSchema} />
 
-      <section className="bg-gradient-to-r from-slate-900 to-blue-950 text-white py-12 px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-4 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-4 tracking-tight">
             Patient Stories & Google Reviews
           </h1>
-          <p className="mt-3 text-lg text-blue-100 max-w-3xl leading-relaxed">
-            Real feedback from patients treated at Kumar&apos;s Microscopic Dental Care on Attur Main Road, Yelahanka New Town.
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            Real feedback from patients treated at Kumar's Microscopic Dental Care on Attur Main Road, Yelahanka New Town.
           </p>
-          <div className="mt-5">
-            <a
-              href="https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 font-semibold text-white text-sm shadow transition"
-            >
-              <span>View Live Google Business Profile Reviews</span>
-              <span>↗</span>
-            </a>
-          </div>
         </div>
       </section>
 
@@ -116,7 +105,7 @@ export default function ReviewsPage() {
               href="https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm transition"
+              className="inline-block px-6 py-3 rounded-lg bg-[#184E42] hover:bg-[#123C33] text-white font-medium text-sm transition"
             >
               Read All Verified Google Reviews on Google Maps →
             </a>

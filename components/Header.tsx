@@ -36,8 +36,9 @@ export default function Header() {
             <p className="font-serif font-bold text-[#184E42] text-lg sm:text-xl tracking-tight">
               Kumar&apos;s Microscopic Dental Care
             </p>
-            <p className="text-[11px] sm:text-xs text-[#5C6E66] font-medium tracking-wide">
-              Attur Main Road, Yelahanka New Town · Open 7 Days
+            <p className="text-[11px] sm:text-xs text-[#5C6E66] font-medium tracking-wide flex items-center gap-1.5 mt-0.5">
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
+              <span>Open 7 Days · 10:00 AM – 9:00 PM</span>
             </p>
           </div>
         </Link>

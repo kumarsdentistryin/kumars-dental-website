@@ -29,15 +29,11 @@ export default function GuidesIndexPage() {
   return (
     <SiteShell>
       <JsonLd data={breadcrumbSchema(crumbs)} />
-      <section className="py-12 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-slate-800 to-blue-900 text-white">
-        <div className="max-w-4xl mx-auto">
-          <p className="text-sm uppercase tracking-wider text-blue-200 mb-2 font-semibold">
-            Evidence-Based Patient Education
-          </p>
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Clinical Dental Guides</h1>
-          <p className="text-lg opacity-90 leading-relaxed max-w-2xl">
-            Direct clinical answers on treatment procedures, cost factors, pediatric milestones, and microscope-assisted tooth preservation.
-          </p>
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#EAE5D8] text-[#28594A] text-xs font-semibold tracking-wider uppercase mb-3">Patient Knowledge</span>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] tracking-tight">Patient Guides</h1>
+          <p className="mt-3.5 text-base sm:text-lg text-[#354A42] max-w-2xl mx-auto">Comprehensive clinical guides on treatments, preparation, aftercare, and costs.</p>
         </div>
       </section>
 

@@ -70,43 +70,18 @@ export default function EmergencyDentistPage() {
     <SiteShell>
       <JsonLd data={pageSchema} />
 
-      <section className="bg-gradient-to-r from-red-950 via-slate-900 to-red-950 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-red-900/50">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <div className="inline-block mt-4 px-3 py-1 bg-red-600/30 border border-red-500/40 rounded-full text-red-200 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-block mt-4 px-3 py-1 bg-red-100 border border-red-200 rounded-full text-red-800 text-xs font-semibold uppercase tracking-wider">
             Urgent Dental Care · Open 7 Days Till 9 PM
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-3 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             Emergency Dentist in Yelahanka
           </h1>
-          <p className="mt-3 text-lg text-red-100 max-w-3xl leading-relaxed">
-            Immediate pain relief for acute toothache, dental trauma, knocked-out teeth, and facial swelling. Open 10:00 AM to 9:00 PM every day including Sundays at Attur Main Road, Yelahanka New Town.
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            Immediate relief for severe toothache, broken crowns, dental abscesses, trauma, and knocked-out teeth. Carl Zeiss microscope diagnostic assessment and same-day pain control.
           </p>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="tel:+918197280019"
-              className="px-6 py-3.5 rounded-lg bg-red-600 hover:bg-red-500 font-bold text-white shadow-lg transition text-base"
-            >
-              Call Clinic Now: +91 81972 80019
-            </a>
-            <a
-              href="tel:+918088266714"
-              className="px-5 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-white border border-slate-700 transition text-sm"
-            >
-              Front Desk: +91 80882 66714
-            </a>
-            <a
-              href={whatsappBookingUrl(
-                "EMERGENCY: I need urgent dental assistance for acute pain/swelling in Yelahanka."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3.5 rounded-lg bg-teal-600 hover:bg-teal-500 font-semibold text-white transition text-sm"
-            >
-              WhatsApp Emergency
-            </a>
-          </div>
         </div>
       </section>
 

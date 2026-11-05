@@ -70,37 +70,18 @@ export default function SundayDentistPage() {
     <SiteShell>
       <JsonLd data={pageSchema} />
 
-      <section className="bg-gradient-to-r from-blue-900 via-slate-900 to-indigo-950 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-blue-900/40">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <div className="inline-block mt-4 px-3 py-1 bg-blue-500/20 border border-blue-400/30 rounded-full text-blue-200 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-block mt-4 px-3 py-1 bg-[#EAE5D8] border border-[#E5DFC9] rounded-full text-[#28594A] text-xs font-semibold uppercase tracking-wider">
             Open All 7 Days · Sunday 10:00 AM – 9:00 PM
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-3 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             Sunday Dentist in Yelahanka
           </h1>
-          <p className="mt-3 text-lg text-blue-100 max-w-3xl leading-relaxed">
-            Convenient weekend dental care for busy families and professionals. No rushed visits, no school leaves, no extra weekend charges. Attur Main Road, Yelahanka New Town.
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            Full clinical team available on Sundays for families, IT professionals, students, and emergency toothache relief. No weekend surcharge.
           </p>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="tel:+918197280019"
-              className="px-6 py-3.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-bold text-white shadow-md transition"
-            >
-              Call +91 81972 80019
-            </a>
-            <a
-              href={whatsappBookingUrl(
-                "Hi, I would like to book a Sunday dental appointment at Kumar's Microscopic Dental Care."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3.5 rounded-lg bg-teal-600 hover:bg-teal-500 font-semibold text-white shadow-md transition"
-            >
-              WhatsApp for Sunday Slot
-            </a>
-          </div>
         </div>
       </section>
 

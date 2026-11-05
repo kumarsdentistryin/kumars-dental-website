@@ -177,48 +177,18 @@ export default function VeneersPage() {
       <JsonLd data={pageSchema} />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-blue-900/40">
-        <div className="max-w-5xl mx-auto">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <div className="inline-block mt-4 px-3 py-1 bg-blue-500/20 border border-blue-400/30 rounded-full text-blue-200 text-xs font-semibold uppercase tracking-wider">
-            Cosmetic Dentistry &amp; Smile Design · Yelahanka
+          <div className="inline-block mt-4 px-3 py-1 bg-[#EAE5D8] border border-[#E5DFC9] rounded-full text-[#28594A] text-xs font-semibold uppercase tracking-wider">
+            Cosmetic Dentistry · Smile Design
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-3 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             Veneers in Yelahanka – Smile Design by an MDS Prosthodontist
           </h1>
-          <p className="mt-3 text-lg text-blue-100 max-w-3xl leading-relaxed">
-            Custom porcelain and composite veneers designed by Dr. RV Roshini (MDS Prosthodontist) with iTero® 3D digital smile simulation. Conveniently located on Attur Main Road, Yelahanka New Town. Open 10 AM to 9 PM, all 7 days.
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            Transform chipped, discoloured, or gapped teeth with handcrafted porcelain and composite veneers by Dr. RV Roshini (MDS Prosthodontist) with iTero 3D digital smile simulation.
           </p>
-
-          {/* Quick Doctor Byline */}
-          <div className="mt-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-300">
-            <span>Clinical Lead: <strong>Dr. RV Roshini</strong> (MDS Prosthodontics, KSDC Reg. 33149 A)</span>
-            <span>·</span>
-            <span>Last reviewed by Dr. RV Roshini, MDS · November 5, 2026</span>
-          </div>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="tel:+918197280019"
-              className="px-5 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-semibold text-white shadow-md transition"
-            >
-              Call +91 81972 80019
-            </a>
-            <a
-              href={VENEERS_WA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3 rounded-lg bg-teal-600 hover:bg-teal-500 font-semibold text-white shadow-md transition"
-            >
-              Book an iTero Smile Scan on WhatsApp
-            </a>
-            <Link
-              href="/treatments/smile-designing"
-              className="px-5 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-blue-200 border border-slate-700 transition"
-            >
-              View Full Smile Makeovers →
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -429,7 +399,7 @@ export default function VeneersPage() {
           </div>
 
           {/* Section: Meet Dr. RV Roshini */}
-          <div className="p-6 rounded-2xl bg-gradient-to-r from-blue-900 to-slate-900 text-white shadow-md">
+          <div className="p-6 rounded-2xl bg-[#184E42] text-white shadow-sm border border-[#123C33]">
             <div className="flex flex-col sm:flex-row items-center gap-6">
               <div className="relative w-28 h-28 sm:w-36 sm:h-36 rounded-full overflow-hidden border-3 border-amber-300 shrink-0">
                 <Image
@@ -503,7 +473,7 @@ export default function VeneersPage() {
           </div>
 
           {/* Dedicated CTA Box */}
-          <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-blue-950 via-slate-900 to-blue-950 text-white border border-blue-800 text-center">
+          <div className="p-6 sm:p-8 rounded-2xl bg-[#184E42] text-white border border-[#123C33] text-center">
             <h3 className="text-2xl sm:text-3xl font-extrabold mb-2">
               Ready to Design Your New Smile?
             </h3>

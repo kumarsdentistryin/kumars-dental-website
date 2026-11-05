@@ -70,49 +70,18 @@ export default function KidsDentistPage() {
     <SiteShell>
       <JsonLd data={pageSchema} />
 
-      <section className="bg-gradient-to-r from-sky-900 via-blue-900 to-indigo-950 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-blue-900/40">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <div className="inline-block mt-4 px-3 py-1 bg-sky-500/20 border border-sky-400/30 rounded-full text-sky-200 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-block mt-4 px-3 py-1 bg-[#EAE5D8] border border-[#E5DFC9] rounded-full text-[#28594A] text-xs font-semibold uppercase tracking-wider">
             MDS Pediatric Dentist · Yelahanka New Town
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-3 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             Pediatric Dentist in Yelahanka
           </h1>
-          <p className="mt-3 text-lg text-sky-100 max-w-3xl leading-relaxed">
-            MDS Pediatric & Preventive Dentist Dr. Prem Kumar R · Attur Main Road, Yelahanka New Town · Open till 9 PM, all 7 days including Sundays.
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            Gentle, specialized pediatric dental care led by Dr. Prem Kumar R (MDS Paedodontics). Pain-free fillings, pulpectomy, stainless steel crowns, fluoride protection, and smile correction for children.
           </p>
-
-          <div className="mt-5 flex flex-wrap gap-2 text-xs sm:text-sm text-sky-200">
-            <span className="px-3 py-1 rounded-full bg-slate-800/60 border border-slate-700">MDS + KSDC Reg. 47094 A</span>
-            <span className="px-3 py-1 rounded-full bg-slate-800/60 border border-slate-700">Child-Friendly Painless Anaesthesia</span>
-            <span className="px-3 py-1 rounded-full bg-slate-800/60 border border-slate-700">Digital Low-Dose X-Ray</span>
-          </div>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="tel:+918197280019"
-              className="px-6 py-3.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-bold text-white shadow-md transition text-base"
-            >
-              Call +91 81972 80019
-            </a>
-            <a
-              href={whatsappBookingUrl(
-                "Hi, I'd like to book a kids dental appointment with Dr. Prem Kumar R at Kumar's Microscopic Dental Care."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3.5 rounded-lg bg-teal-600 hover:bg-teal-500 font-semibold text-white shadow-md transition text-sm"
-            >
-              WhatsApp to Book
-            </a>
-            <Link
-              href="/treatments/children-dentistry"
-              className="px-5 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-blue-200 border border-slate-700 transition text-sm"
-            >
-              Full Clinical Details →
-            </Link>
-          </div>
         </div>
       </section>
 

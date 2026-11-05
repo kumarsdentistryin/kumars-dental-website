@@ -24,13 +24,11 @@ export default function BlogIndexPage() {
 
   return (
     <SiteShell>
-      <section className="py-12 px-4 bg-gradient-to-r from-slate-800 to-blue-900 text-white">
-        <div className="max-w-5xl mx-auto">
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Dental Health Blog</h1>
-          <p className="text-lg opacity-95">
-            Pediatric dentistry, microscopic RCT, crowns, implants, braces, and prevention—
-            medically reviewed by our MDS specialists.
-          </p>
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#EAE5D8] text-[#28594A] text-xs font-semibold tracking-wider uppercase mb-3">Clinical Library</span>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] tracking-tight">Dental Health Articles</h1>
+          <p className="mt-3.5 text-base sm:text-lg text-[#354A42] max-w-2xl mx-auto">Evidence-based oral health advice written and verified by our clinical specialists.</p>
         </div>
       </section>
 

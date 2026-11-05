@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import SiteShell from "@/components/SiteShell";
-import Breadcrumbs from "@/components/Breadcrumbs";
+import SubpageHeader from "@/components/SubpageHeader";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { doctors } from "@/lib/doctors";
@@ -29,41 +29,53 @@ export default function TeamPage() {
           ...doctors.map((d) => physicianSchema(d)),
         ]}
       />
-      <section className="py-12 px-4 bg-gradient-to-r from-slate-800 to-blue-900 text-white">
-        <div className="max-w-7xl mx-auto">
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Our Dental Experts</h1>
-          <p className="text-xl opacity-95">
-            Practising at Attur Main Road, Yelahanka New Town—specialized roles for
-            pediatric/microscopic care and crowns/prosthetics.
-          </p>
-        </div>
-      </section>
 
-      <div className="max-w-7xl mx-auto px-4 py-12">
-        <Breadcrumbs items={crumbs} />
-        <div className="grid md:grid-cols-2 gap-10">
+      <SubpageHeader
+        breadcrumbs={crumbs}
+        tag="Clinical Specialists"
+        title="Our Dental Specialists"
+        subtitle="Consult directly with university-trained MDS practitioners on Attur Main Road, Yelahanka New Town. Dedicated expertise for pediatric dentistry, microscopic endodontics, and prosthodontics."
+        metaLine="Dr. Prem Kumar R (MDS Paedodontics, KSDC 47094 A) · Dr. RV Roshini (MDS Prosthodontics, KSDC 33149 A)"
+      />
+
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div className="grid md:grid-cols-2 gap-8 sm:gap-10">
           {doctors.map((d) => (
-            <article key={d.slug} className="border border-gray-200 rounded-lg overflow-hidden">
-              <div className="relative w-full h-80 bg-gray-50">
-                <Image src={d.image} alt={d.name} fill className="object-contain" sizes="500px" />
+            <article
+              key={d.slug}
+              className="bg-[#FAF9F5] rounded-3xl overflow-hidden border border-[#E5DFC9] shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
+            >
+              <div className="relative w-full h-80 bg-[#EAE5D8]">
+                <Image
+                  src={d.image}
+                  alt={d.name}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 500px"
+                />
               </div>
-              <div className="p-8">
-                <h2 className="text-3xl font-bold text-red-700 mb-2">{d.name}</h2>
-                <p className="text-xl font-semibold text-gray-800 mb-3">{d.credentials}</p>
-                <p className="text-gray-700 mb-4">{d.authorityStatement}</p>
-                <ul className="flex flex-wrap gap-2 mb-6">
-                  {d.specializations.map((s) => (
-                    <li key={s} className="bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded">
-                      {s}
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  href={d.path}
-                  className="inline-block bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3 rounded-lg"
-                >
-                  View full profile
-                </Link>
+              <div className="p-6 sm:p-8 flex flex-col justify-between flex-1">
+                <div>
+                  <h2 className="font-serif text-2xl font-bold text-[#123C33] mb-1">
+                    {d.name}
+                  </h2>
+                  <p className="text-sm font-semibold text-[#A15E39] mb-4">
+                    {d.credentials}
+                  </p>
+                  <p className="text-xs sm:text-sm text-[#5C6E66] leading-relaxed mb-6 font-normal">
+                    {d.authorityStatement}
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-[#E5DFC9]/70 flex items-center justify-between">
+                  <span className="text-xs text-[#28594A] font-medium">Verified Specialist</span>
+                  <Link
+                    href={d.path}
+                    className="text-xs font-bold text-[#184E42] hover:text-[#123C33] inline-flex items-center gap-1 underline underline-offset-4"
+                  >
+                    <span>View qualifications &amp; bio</span>
+                    <span>→</span>
+                  </Link>
+                </div>
               </div>
             </article>
           ))}

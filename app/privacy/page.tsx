@@ -18,12 +18,10 @@ export default function PrivacyPolicyPage() {
 
   return (
     <SiteShell>
-      <section className="py-12 px-4 bg-gradient-to-r from-slate-800 to-blue-900 text-white">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Privacy Policy</h1>
-          <p className="text-lg opacity-95">
-            Your privacy matters at {SITE.name}
-          </p>
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[#123C33] tracking-tight">Privacy Policy</h1>
+          <p className="mt-2 text-sm sm:text-base text-[#5C6E66]">Kumar's Microscopic Dental Care · Last updated: January 2026</p>
         </div>
       </section>
 

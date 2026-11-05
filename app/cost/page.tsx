@@ -47,13 +47,16 @@ export default function CostIndexPage() {
     <SiteShell>
       <JsonLd data={indexSchema} />
 
-      <section className="bg-gradient-to-r from-slate-900 to-blue-950 text-white py-12 px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-4 tracking-tight">
+          <div className="inline-block mt-4 px-3 py-1 bg-[#EAE5D8] border border-[#E5DFC9] rounded-full text-[#28594A] text-xs font-semibold uppercase tracking-wider">
+            Fee Transparency · Yelahanka New Town
+          </div>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             Transparent Dental Treatment Pricing in Yelahanka
           </h1>
-          <p className="mt-3 text-lg text-blue-100 max-w-3xl leading-relaxed">
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
             Detailed clinical cost guides for microscope-assisted root canals, dental implants, clear aligners, orthodontic braces, monolithic zirconia crowns, and pediatric dental care.
           </p>
         </div>

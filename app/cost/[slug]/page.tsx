@@ -81,50 +81,22 @@ export default async function CostDetailPage({ params }: Props) {
       <JsonLd data={costPageSchema} />
 
       {/* Hero */}
-      <section className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-blue-900/40">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <div className="inline-block mt-4 px-3 py-1 bg-blue-500/20 border border-blue-400/30 rounded-full text-blue-200 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-block mt-4 px-3 py-1 bg-[#EAE5D8] border border-[#E5DFC9] rounded-full text-[#28594A] text-xs font-semibold uppercase tracking-wider">
             Transparent Pricing Guide · Yelahanka
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-3 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             {page.h1}
           </h1>
-          <p className="mt-3 text-lg text-blue-100 max-w-3xl leading-relaxed">
-            {page.subline}
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            {page.subline || page.overview}
           </p>
-
-          <div className="mt-4 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300">
-            <span>Written & Reviewed by: <strong>{doctor.name}</strong> ({doctor.credentials})</span>
-            <span>·</span>
-            <span>Attur Main Road, Yelahanka New Town</span>
-            <span>·</span>
-            <span>Open 10 AM – 9 PM (All 7 Days)</span>
-          </div>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="tel:+918197280019"
-              className="px-5 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-semibold text-white shadow-md transition"
-            >
-              Call +91 81972 80019
-            </a>
-            <a
-              href={whatsappBookingUrl(
-                `Hi, I have a query regarding ${page.treatmentName} cost at Kumar's Microscopic Dental Care.`
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3 rounded-lg bg-teal-600 hover:bg-teal-500 font-semibold text-white shadow-md transition"
-            >
-              WhatsApp to Inquire
-            </a>
-            <Link
-              href={`/treatments/${page.relatedTreatmentSlug}`}
-              className="px-5 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-blue-200 border border-slate-700 transition"
-            >
-              View Clinical Treatment Details →
-            </Link>
+          <div className="mt-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm text-[#5C6E66]">
+            <span>Verified by Dr. Prem Kumar R & Dr. RV Roshini</span>
+            <span>•</span>
+            <span>Reviewed: January 2026</span>
           </div>
         </div>
       </section>

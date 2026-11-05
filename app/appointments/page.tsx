@@ -63,7 +63,7 @@ export default function AppointmentsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-blue-50 to-white">
+    <div className="min-h-screen bg-[#FAF9F5]">
       <Header />
       <main id="main-content" className="flex items-center justify-center p-4 py-12">
         <div className="max-w-5xl w-full">
@@ -257,7 +257,7 @@ export default function AppointmentsPage() {
               )}
 
               <div className="space-y-4">
-                <div className="bg-linear-to-br from-slate-800 to-blue-900 text-white p-5 rounded-xl shadow-lg">
+                <div className="bg-[#184E42] text-white p-6 rounded-2xl shadow-sm border border-[#123C33]">
                   <h2 className="font-bold mb-3 text-lg">Visit Us</h2>
                   <p className="text-sm mb-1">{SITE.address.street}</p>
                   <p className="text-sm mb-1">

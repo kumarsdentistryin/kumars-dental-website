@@ -57,15 +57,20 @@ export default async function DoctorPage({ params }: Props) {
         ]}
       />
 
-      <section className="py-10 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-slate-800 to-blue-900 text-white">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto grid md:grid-cols-[220px_1fr] gap-8 items-center">
-          <div className="relative w-48 h-56 mx-auto md:mx-0 rounded-lg overflow-hidden bg-white/10">
-            <Image src={doctor.image} alt={doctor.name} fill className="object-contain" priority sizes="220px" />
+          <div className="relative w-48 h-56 mx-auto md:mx-0 rounded-3xl overflow-hidden bg-[#EAE5D8] border border-[#E5DFC9] shadow-sm">
+            <Image src={doctor.image} alt={doctor.name} fill className="object-cover" priority sizes="220px" />
           </div>
           <div>
-            <h1 className="text-4xl sm:text-5xl font-bold mb-2">{doctor.name}</h1>
-            <p className="text-xl opacity-95 mb-4">{doctor.credentials}</p>
-            <p className="text-base opacity-90 max-w-2xl">{doctor.authorityStatement}</p>
+            <div className="inline-block px-3 py-1 rounded-full bg-[#EAE5D8] text-xs font-semibold uppercase tracking-wider text-[#28594A] mb-3">
+              MDS Specialist Profile
+            </div>
+            <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] tracking-tight mb-2">
+              {doctor.name}
+            </h1>
+            <p className="text-base sm:text-lg font-semibold text-[#A15E39] mb-3">{doctor.credentials}</p>
+            <p className="text-sm sm:text-base text-[#354A42] leading-relaxed max-w-2xl font-normal">{doctor.authorityStatement}</p>
           </div>
         </div>
       </section>

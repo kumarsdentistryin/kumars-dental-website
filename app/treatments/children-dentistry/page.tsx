@@ -93,22 +93,25 @@ export default function ChildrenDentistryPage() {
       />
 
       {/* ── Hero ── */}
-      <section className="py-10 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-slate-800 to-blue-900 text-white">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
-          <p className="text-sm uppercase tracking-wide opacity-80 mb-2">
-            {treatment.category}
-          </p>
+          <div className="inline-block px-3 py-1 rounded-full bg-[#EAE5D8] text-xs font-semibold uppercase tracking-wider text-[#A15E39] mb-3">
+            Pediatric &amp; Preventive Dentistry · Yelahanka
+          </div>
 
-          <h1 className="text-4xl sm:text-5xl font-bold mb-3">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] tracking-tight leading-[1.18] mb-3">
             Pediatric Dentist in Yelahanka
           </h1>
           {treatment.answerFirst && (
-            <p className="text-base sm:text-lg opacity-95 max-w-3xl leading-relaxed mb-4 bg-white/10 backdrop-blur-xs p-4 rounded-xl border border-white/15">
-              {treatment.answerFirst}
-            </p>
+            <div className="bg-[#FAF9F5] p-5 rounded-2xl border border-[#E5DFC9] shadow-xs max-w-3xl mb-4">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#28594A] mb-1">Direct Clinical Answer</p>
+              <p className="text-sm sm:text-base text-[#354A42] leading-relaxed">
+                {treatment.answerFirst}
+              </p>
+            </div>
           )}
 
-          <p className="text-base sm:text-lg opacity-90 max-w-3xl mb-5">
+          <p className="text-base sm:text-lg text-[#5C6E66] max-w-3xl mb-5 font-normal">
             MDS Pediatric &amp; Preventive Dentist Dr. Prem Kumar R · Attur
             Main Road, Yelahanka New Town · Open till 9 pm, Sundays 10–9
           </p>
@@ -173,7 +176,7 @@ export default function ChildrenDentistryPage() {
         <article>
           <Breadcrumbs items={crumbs} />
 
-          <div className="relative w-full aspect-[4/3] sm:aspect-[16/10] md:aspect-[16/9] max-h-[460px] mb-8 rounded-2xl overflow-hidden bg-slate-900/5 border border-slate-200/90 shadow-md">
+          <div className="relative w-full aspect-[4/3] sm:aspect-[16/10] md:aspect-[16/9] max-h-[460px] mb-8 rounded-2xl overflow-hidden bg-[#EAE5D8]/5 border border-slate-200/90 shadow-md">
             <Image
               src={treatment.image}
               alt={treatment.name}

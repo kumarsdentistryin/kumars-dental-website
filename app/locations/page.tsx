@@ -54,15 +54,11 @@ export default function LocationsIndexPage() {
     <SiteShell>
       <JsonLd data={breadcrumbSchema(crumbs)} />
 
-      <section className="py-12 px-4 bg-linear-to-r from-slate-800 to-blue-900 text-white">
-        <div className="max-w-5xl mx-auto">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-            Areas We Serve Across North Bengaluru
-          </h1>
-          <p className="text-base sm:text-lg opacity-95 max-w-3xl leading-relaxed">
-            Our clinic is centrally located at No. 12, Attur Main Road, Yelahanka New Town — providing specialist pediatric dentistry, microscopic root canals, and digital 3D orthodontics to families throughout North Bengaluru.
-          </p>
-          <p className="mt-3 text-sm opacity-80">{SITE.address.full}</p>
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#EAE5D8] text-[#28594A] text-xs font-semibold tracking-wider uppercase mb-3">Service Coverage</span>
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] tracking-tight">Locations We Serve</h1>
+          <p className="mt-3.5 text-base sm:text-lg text-[#354A42] max-w-2xl mx-auto">Specialist microscopic dental care across Yelahanka and surrounding North Bengaluru neighbourhoods.</p>
         </div>
       </section>
 

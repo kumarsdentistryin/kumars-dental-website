@@ -178,47 +178,18 @@ export default function InvisalignFirstPage() {
       <JsonLd data={pageSchema} />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-sky-950 via-blue-900 to-indigo-950 text-white py-12 px-4 sm:px-6 lg:px-8 border-b border-blue-900/40">
-        <div className="max-w-5xl mx-auto">
+      <section className="bg-[#F3EFE6] border-b border-[#E5DFC9] py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
           <Breadcrumbs items={crumbs} />
-          <div className="inline-block mt-4 px-3 py-1 bg-sky-500/20 border border-sky-400/30 rounded-full text-sky-200 text-xs font-semibold uppercase tracking-wider">
-            Early Pediatric Orthodontics · Ages 6–10
+          <div className="inline-block mt-4 px-3 py-1 bg-[#EAE5D8] border border-[#E5DFC9] rounded-full text-[#28594A] text-xs font-semibold uppercase tracking-wider">
+            Phase 1 Early Orthodontics · Ages 6 to 10
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mt-3 tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mt-3 tracking-tight">
             Invisalign First for Kids in Yelahanka – Early Teeth Alignment
           </h1>
-          <p className="mt-3 text-lg text-sky-100 max-w-3xl leading-relaxed">
-            Gentle, removable clear aligners engineered specifically for growing children with mixed dentition. Guided collaboratively by Pediatric Dentist Dr. Prem Kumar R (MDS) and Dr. RV Roshini (MDS). Open 7 days a week till 9 PM on Attur Main Road, Yelahanka New Town.
+          <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
+            Child-friendly clear aligners designed specifically for growing jaws. Guide permanent teeth into position, prevent severe crowding, and avoid painful metal braces.
           </p>
-
-          <div className="mt-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-300">
-            <span>Specialist Team: <strong>Dr. Prem Kumar R</strong> (MDS Paedodontics) &amp; <strong>Dr. RV Roshini</strong> (MDS)</span>
-            <span>·</span>
-            <span>Last reviewed by Dr. RV Roshini, MDS · November 5, 2026</span>
-          </div>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a
-              href="tel:+918197280019"
-              className="px-5 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-semibold text-white shadow-md transition"
-            >
-              Call +91 81972 80019
-            </a>
-            <a
-              href={INVISALIGN_FIRST_WA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3 rounded-lg bg-teal-600 hover:bg-teal-500 font-semibold text-white shadow-md transition"
-            >
-              Book a Kids Alignment Check on WhatsApp
-            </a>
-            <Link
-              href="/treatments/children-dentistry"
-              className="px-5 py-3 rounded-lg bg-slate-800 hover:bg-slate-700 font-semibold text-blue-200 border border-slate-700 transition"
-            >
-              Explore Pediatric Dentistry →
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -455,7 +426,7 @@ export default function InvisalignFirstPage() {
           </div>
 
           {/* Dedicated CTA Box */}
-          <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-sky-950 via-blue-900 to-indigo-950 text-white border border-blue-800 text-center">
+          <div className="p-6 sm:p-8 rounded-2xl bg-[#184E42] text-white border border-[#123C33] text-center">
             <h3 className="text-2xl sm:text-3xl font-extrabold mb-2">
               Give Your Child a Confident, Healthy Smile
             </h3>

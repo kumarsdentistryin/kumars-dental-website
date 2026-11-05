@@ -1,11 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --brand-red: #b91c1c;
-  --brand-slate: #1e293b;
-  --brand-blue: #1e3a8a;
+  --background: #FAF9F5;
+  --foreground: #1E2923;
+  --brand-primary: #184E42;
+  --brand-primary-hover: #123C33;
+  --brand-accent: #A15E39;
+  --brand-surface: #F3EFE6;
+  --brand-surface-warm: #EAE5D8;
+  --brand-border: #E5DFC9;
+  --brand-dark: #0D2620;
 }
 
 @theme inline {
@@ -13,16 +17,22 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-serif);
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.011em;
+}
+
+.font-serif {
+  font-family: var(--font-serif), Georgia, Cambria, "Times New Roman", Times, serif;
 }
 
 :focus-visible {
-  outline: 2px solid #b91c1c;
+  outline: 2px solid #184E42;
   outline-offset: 2px;
 }
 
@@ -80,4 +90,3 @@ body {
 .animate-marquee:hover {
   animation-play-state: paused;
 }
-

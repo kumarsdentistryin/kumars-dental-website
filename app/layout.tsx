@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Newsreader } from "next/font/google";
 import "./globals.css";
 import Analytics from "../components/Analytics";
 import ChatbotWidget from "../components/ChatbotWidget";
@@ -16,6 +16,12 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const newsreader = Newsreader({
+  variable: "--font-serif",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -83,7 +89,6 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  // Allow zoom for WCAG accessibility (do not lock maximumScale)
 };
 
 export default function RootLayout({
@@ -98,10 +103,10 @@ export default function RootLayout({
       <head>
         <JsonLd data={clinicGraphSchema()} />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased pb-20 md:pb-0`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} font-sans antialiased pb-20 md:pb-0 bg-[#FAF9F5] text-[#1E2923]`}>
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-100 focus:bg-white focus:text-red-700 focus:px-4 focus:py-2 focus:rounded"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-100 focus:bg-white focus:text-[#184E42] focus:px-4 focus:py-2 focus:rounded"
         >
           Skip to content
         </a>

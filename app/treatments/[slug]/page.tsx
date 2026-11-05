@@ -138,6 +138,88 @@ export default async function TreatmentPage({ params }: Props) {
             <p className="text-gray-700 leading-relaxed">{treatment.overview}</p>
           </Section>
 
+          {/* Dedicated Invisalign sections if slug is invisible-aligners */}
+          {treatment.slug === "invisible-aligners" && (
+            <>
+              {/* TODO: Confirm with clinic owner whether Kumar's Microscopic Dental Care holds official Invisalign® Certified Provider tier badge */}
+              <div className="my-6 p-4 rounded-xl bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 flex items-center gap-3">
+                <span className="text-2xl">✨</span>
+                <div>
+                  <p className="text-xs uppercase font-bold tracking-wider text-blue-700">Technology &amp; Certification</p>
+                  <p className="text-sm font-semibold text-slate-900">Advanced Digital Orthodontics with iTero® 3D Intraoral Optical Scanning</p>
+                </div>
+              </div>
+
+              <Section title="Invisalign in Yelahanka">
+                <p className="text-gray-700 leading-relaxed mb-3">
+                  At Kumar&apos;s Microscopic Dental Care on Attur Main Road, Yelahanka New Town, Invisalign® clear aligners offer a modern, virtually undetectable method to straighten teeth and correct bite misalignments. Guided by MDS specialists Dr. RV Roshini and Dr. Prem Kumar R, adult and adolescent patients achieve healthy alignment without the discomfort of metallic brackets, broken wires, or restricted diets.
+                </p>
+                <p className="text-gray-700 leading-relaxed">
+                  Looking for early orthodontic interceptive care for young children aged 6 to 10? Explore our dedicated <Link href="/treatments/invisalign-first" className="text-blue-700 font-semibold underline">Invisalign First for Kids in Yelahanka</Link> program. For patients seeking aesthetic color or contour enhancements alongside alignment, see our <Link href="/treatments/veneers" className="text-blue-700 font-semibold underline">Smile Design &amp; Veneers</Link> care.
+                </p>
+              </Section>
+
+              <Section title="Invisalign Cost in Bangalore – what decides it">
+                <p className="text-gray-700 leading-relaxed mb-3">
+                  The overall fee for Invisalign and clear aligner therapy in Bangalore varies significantly depending on customized anatomical factors rather than a one-size-fits-all rate. Key clinical criteria include:
+                </p>
+                <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-3">
+                  <li><strong>Complexity of Malocclusion:</strong> Mild anterior spacing or minor relapse requires fewer aligner trays (Express / Lite packages) compared to severe crowding, deep overbites, or crossbites requiring Comprehensive systems.</li>
+                  <li><strong>Number of Aligner Stages &amp; Trays:</strong> Treatment duration ranging from 6 to 18+ months directly determines the number of precision SmartTrack trays manufactured.</li>
+                  <li><strong>Specialist Attachments &amp; Elastics:</strong> Complex tooth movements require small tooth-colored composite SmartForce attachments or inter-arch elastics programmed into your digital plan.</li>
+                  <li><strong>Refinement Trays &amp; Retainers:</strong> Comprehensive plans often include built-in refinement stages and final Vivera retention sets to permanently secure your final smile.</li>
+                </ul>
+                <p className="text-sm text-gray-600 bg-slate-50 p-3.5 rounded-lg border border-slate-200">
+                  Fees depend on your specific alignment requirements and are explained in full writing during your consultation. Transparent monthly installment options are available. Explore our detailed <Link href="/cost/invisalign-cost-yelahanka" className="text-blue-700 underline font-medium">Invisalign Cost in Yelahanka Guide</Link>.
+                </p>
+              </Section>
+
+              <Section title="See your smile in 5 minutes with iTero">
+                <p className="text-gray-700 leading-relaxed mb-3">
+                  Say goodbye to messy alginate impression pastes and gag reflexes. With our in-house <strong>iTero® 3D Intraoral Optical Scanner</strong>, we take a painless 3D digital scan of your mouth in under 5 minutes.
+                </p>
+                <p className="text-gray-700 leading-relaxed">
+                  The built-in Outcome Simulator immediately generates a 3D digital before-and-after simulation on screen—letting you see how your teeth will move and how your finished smile will look before you commit to treatment.
+                </p>
+                <div className="mt-4 p-4 rounded-xl bg-blue-900 text-white flex flex-col sm:flex-row items-center justify-between gap-4">
+                  <div>
+                    <p className="font-bold text-sm">Experience Your 3D Smile Preview</p>
+                    <p className="text-xs text-blue-200">Your first consultation and iTero 3D scan are complimentary.</p>
+                  </div>
+                  <a
+                    href="https://wa.me/918197280019?text=Hi%2C%20I%27d%20like%20to%20book%20an%20Invisalign%20and%20iTero%20scan%20consultation"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-4 py-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs rounded-lg transition shrink-0"
+                  >
+                    Book Scan on WhatsApp →
+                  </a>
+                </div>
+              </Section>
+            </>
+          )}
+
+          {/* Dedicated Smile Designing section */}
+          {treatment.slug === "smile-designing" && (
+            <Section title="Smile Makeover in North Bengaluru">
+              <p className="text-gray-700 leading-relaxed mb-3">
+                A customized smile makeover at Kumar&apos;s Microscopic Dental Care harmonizes the shape, shade, proportions, and alignment of your teeth with your individual facial features and gum architecture. Directed by MDS Prosthodontist Dr. RV Roshini, treatments combine 3D digital scanning, optical photography, and minimally invasive aesthetics.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-3">
+                Depending on your aesthetic goals, your comprehensive smile makeover may incorporate:
+              </p>
+              <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+                <li><Link href="/treatments/veneers" className="text-blue-700 font-semibold underline">Porcelain &amp; Composite Veneers</Link> for closing gaps, masking deep intrinsic stains, and correcting chipped enamel.</li>
+                <li><Link href="/treatments/invisible-aligners" className="text-blue-700 font-semibold underline">Invisalign &amp; Clear Aligners</Link> to straighten crowded teeth or correct bite balance discreetly.</li>
+                <li><Link href="/treatments/invisalign-first" className="text-blue-700 font-semibold underline">Invisalign First for Children</Link> for early arch development and interceptive smile design.</li>
+                <li><Link href="/treatments/crowns" className="text-blue-700 font-semibold underline">Metal-Free Monolithic Zirconia Crowns</Link> for structural restoration of fractured posterior teeth.</li>
+              </ul>
+              <p className="text-sm text-gray-600 bg-slate-50 p-3 rounded-lg border border-slate-200">
+                Your first consultation and iTero 3D scan are complimentary. Open all 7 days from 10:00 AM to 9:00 PM on Attur Main Road, Yelahanka New Town.
+              </p>
+            </Section>
+          )}
+
           <Section title="Who needs it?">
             <ul className="list-disc pl-6 space-y-2 text-gray-700">
               {treatment.whoNeedsIt.map((item) => (

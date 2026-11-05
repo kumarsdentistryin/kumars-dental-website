@@ -5,6 +5,7 @@ import { getAllLocationSlugs } from "@/lib/locations";
 import { getAllPostSlugs } from "@/lib/blog/posts";
 import { doctors } from "@/lib/doctors";
 import { getAllGuideSlugs } from "@/lib/guides";
+import { getAllCostSlugs } from "@/lib/costPages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE_URL;
@@ -20,18 +21,39 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/appointments",
     "/faqs",
     "/testimonials",
+    "/reviews",
     "/patient-resources",
     "/locations",
     "/guides",
+    "/cost",
+    "/emergency-dentist-yelahanka",
+    "/sunday-dentist-yelahanka",
+    "/kids-dentist-yelahanka",
+    "/treatments/veneers",
+    "/treatments/invisalign-first",
   ].map((path) => ({
     url: `${base}${path || "/"}`,
     lastModified: now,
     changeFrequency: path === "/blog" ? "daily" : "weekly",
-    priority: path === "" ? 1 : path === "/services" || path === "/appointments" ? 0.9 : 0.7,
+    priority:
+      path === ""
+        ? 1
+        : path === "/services" || path === "/appointments" || path === "/emergency-dentist-yelahanka"
+        ? 0.9
+        : 0.7,
   }));
 
-  const treatments = getAllTreatmentSlugs().map((slug) => ({
-    url: `${base}/treatments/${slug}`,
+  const treatments = getAllTreatmentSlugs()
+    .filter((slug) => slug !== "veneers" && slug !== "invisalign-first")
+    .map((slug) => ({
+      url: `${base}/treatments/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.85,
+    }));
+
+  const costRoutes = getAllCostSlugs().map((slug) => ({
+    url: `${base}/cost/${slug}`,
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.85,
@@ -65,5 +87,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...staticRoutes, ...treatments, ...locations, ...doctorRoutes, ...posts, ...guides];
+  return [
+    ...staticRoutes,
+    ...treatments,
+    ...costRoutes,
+    ...locations,
+    ...doctorRoutes,
+    ...posts,
+    ...guides,
+  ];
 }

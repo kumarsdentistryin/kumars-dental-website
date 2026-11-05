@@ -79,6 +79,16 @@ export default async function LocationPage({ params }: Props) {
       slug: "itero-3d-scanner",
       desc: "Comfortable, impression-free optical scanning generating digital 3D smile simulations in minutes.",
     },
+    {
+      name: "Dental Veneers & Smile Design",
+      slug: "veneers",
+      desc: "Custom porcelain and composite veneers designed by MDS Prosthodontist Dr. RV Roshini.",
+    },
+    {
+      name: "Invisalign First for Kids",
+      slug: "invisalign-first",
+      desc: "Early Phase 1 clear aligners for children aged 6–10 guiding natural jaw growth.",
+    },
   ];
 
   return (

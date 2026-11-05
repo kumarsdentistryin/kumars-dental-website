@@ -316,6 +316,27 @@ export default function ChildrenDentistryPage() {
             ) : null;
           })()}
 
+          {/* Early Teeth Alignment Link for Kids */}
+          <div className="my-8 p-5 bg-gradient-to-r from-sky-50 to-blue-50 border border-sky-200 rounded-2xl">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div>
+                <span className="text-xs uppercase font-extrabold tracking-wider text-sky-800 bg-sky-200/60 px-2.5 py-0.5 rounded-full inline-block mb-1.5">
+                  Early Interceptive Orthodontics (Ages 6–10)
+                </span>
+                <h3 className="font-bold text-slate-900 text-base">Invisalign First for Growing Children</h3>
+                <p className="text-slate-600 text-xs sm:text-sm mt-1">
+                  Gentle, removable clear aligners to expand dental arches and guide erupting adult teeth without metal brackets.
+                </p>
+              </div>
+              <Link
+                href="/treatments/invisalign-first"
+                className="px-4 py-2.5 bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs rounded-xl shadow-xs transition shrink-0"
+              >
+                Learn About Invisalign First →
+              </Link>
+            </div>
+          </div>
+
           {/* Location links */}
           <Section title="Serving North Bengaluru areas">
             <p className="text-sm text-gray-600 mb-3">

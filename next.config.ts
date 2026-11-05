@@ -63,6 +63,20 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/invisalign",
+        destination: "/treatments/invisible-aligners",
+        permanent: true,
+      },
+      {
+        source: "/veneers",
+        destination: "/treatments/veneers",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

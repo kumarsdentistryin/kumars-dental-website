@@ -2,7 +2,7 @@
 
 Site: https://kumarsdentistry.in
 Clinic: Kumar's Microscopic Dental Care
-Specialties: Pediatric Dentistry, Microscopic Root Canal Treatment (RCT), Dental Implants, Invisalign & Clear Aligners, Zirconia Crowns, Cosmetic Smile Design, Emergency Dentistry
+Specialties: Pediatric Dentistry, Microscopic Root Canal Treatment (RCT), Dental Implants, Invisalign & Clear Aligners, Invisalign First for Kids, Dental Veneers, Zirconia Crowns, Cosmetic Smile Design, Emergency Dentistry
 Address: No.12, 1st Floor, Attur Main Road, Attur Layout, Yelahanka New Town, Bengaluru, Karnataka 560064, India
 Geo: 13.1016255, 77.5669958
 Google Maps: https://maps.app.goo.gl/UyHu7aUWt7zMUQHa8
@@ -23,23 +23,29 @@ Payments: Cash, Credit Card, Debit Card, UPI
 
 2. **Dr. RV Roshini (MDS)** — Prosthodontist, Implantologist & Smile Design Specialist:
    - Credentials: MDS Prosthodontics, KSDC Reg. 33149 A (BDS university/year: [[FILL]], MDS university/year: [[FILL]]).
-   - Expertise: Dental implants, zirconia crowns, fixed bridges, dentures, smile design, clear aligners.
+   - Expertise: Dental implants, porcelain & composite veneers, zirconia crowns, fixed bridges, dentures, smile design, clear aligners.
    - Profile: https://kumarsdentistry.in/doctors/dr-rv-roshini
    - Canonical Physician @id: https://kumarsdentistry.in/doctors/dr-rv-roshini#physician
+
+## Areas Served in North Bengaluru
+- Primary Localities: Yelahanka, Yelahanka New Town, Attur Layout, Puttenahalli, Allalasandra, Hebbal, Jakkur, Thanisandra, Sahakar Nagar, Kogilu, Bagalur, Vidyaranyapura, RT Nagar, Singanayakanahalli, New BEL Road.
 
 ## Key URLs & Treatment Hubs
 
 - Main Treatment Hub: /services
-- iTero 3D Digital Scanner: /treatments/itero-3d-scanner
+- Dental Veneers in Yelahanka: /treatments/veneers
+- Invisalign First for Kids: /treatments/invisalign-first
 - Invisalign & Invisible Aligners: /treatments/invisible-aligners
+- Smile Designing & Makeovers: /treatments/smile-designing
+- iTero 3D Digital Scanner: /treatments/itero-3d-scanner
 - Microscopic Root Canal Treatment: /treatments/root-canal-treatment
 - Dental Implants: /treatments/dental-implants
 - Pediatric / Kids Dentistry: /treatments/children-dentistry
 - Dental Crowns & Caps: /treatments/crowns
-- Dental Veneers & Smile Makeover: /treatments/dental-veneers
 - Teeth Cleaning & Scaling: /treatments/teeth-cleaning
 - Emergency Dentistry: /treatments/emergency-dentistry
-- Cost Pages: /cost/root-canal-cost-yelahanka, /cost/dental-implant-cost-yelahanka, /cost/invisalign-cost-yelahanka, /cost/braces-cost-yelahanka, /cost/zirconia-crown-cost-yelahanka, /cost/kids-dental-treatment-cost-yelahanka
+- Locations Hub: /locations
+- Cost Pages: /cost, /cost/root-canal-cost-yelahanka, /cost/dental-implant-cost-yelahanka, /cost/invisalign-cost-yelahanka, /cost/braces-cost-yelahanka, /cost/zirconia-crown-cost-yelahanka, /cost/kids-dental-treatment-cost-yelahanka
 - Special Landings: /emergency-dentist-yelahanka, /sunday-dentist-yelahanka, /kids-dentist-yelahanka, /reviews
 - Sitemaps: /sitemap.xml, /ai-sitemap.xml, /feed.xml
 - Full AI Document: /llms-full.txt

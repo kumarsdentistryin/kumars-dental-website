@@ -193,6 +193,18 @@ export default function Home() {
               >
                 Learn About Invisalign
               </Link>
+              <Link
+                href="/treatments/veneers"
+                className="border border-white/30 hover:bg-white/10 text-white font-semibold py-3.5 px-6 rounded-xl transition text-center text-base"
+              >
+                Smile Design &amp; Veneers
+              </Link>
+              <Link
+                href="/treatments/invisalign-first"
+                className="border border-white/30 hover:bg-white/10 text-white font-semibold py-3.5 px-6 rounded-xl transition text-center text-base"
+              >
+                Invisalign for Kids
+              </Link>
             </div>
           </div>
 

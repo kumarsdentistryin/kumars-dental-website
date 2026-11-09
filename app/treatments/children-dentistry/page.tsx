@@ -10,6 +10,7 @@ import { getTreatment, getRelatedTreatments } from "@/lib/treatments";
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import DiwaliHighlightBox from "@/components/DiwaliHighlightBox";
 import TreatmentQuickFacts from "@/components/TreatmentQuickFacts";
 import {
   breadcrumbSchema,
@@ -115,6 +116,10 @@ export default function ChildrenDentistryPage() {
             MDS Pediatric &amp; Preventive Dentist Dr. Prem Kumar R · Attur
             Main Road, Yelahanka New Town · Open till 9 pm, Sundays 10–9
           </p>
+
+          <div className="mb-6">
+            <DiwaliHighlightBox />
+          </div>
 
           {/* CTA buttons */}
           <div className="flex flex-wrap gap-3 mb-7">

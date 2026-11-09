@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 import { trackAppointmentClick } from '@/lib/gtag';
+import DiwaliBanner from '@/components/DiwaliBanner';
 
 const nav = [
   { href: '/', label: 'Home' },
@@ -21,7 +22,9 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-[#FAF9F5]/90 backdrop-blur-md border-b border-[#E5DFC9]/80 transition-all">
+    <>
+      <DiwaliBanner />
+      <header className="sticky top-0 z-50 bg-[#FAF9F5]/90 backdrop-blur-md border-b border-[#E5DFC9]/80 transition-all">
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between" aria-label="Primary">
         <Link href="/" className="flex items-center gap-3.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#184E42] rounded-lg">
           <div className="relative h-11 w-11 rounded-xl overflow-hidden shadow-xs border border-[#E5DFC9] bg-white shrink-0">
@@ -120,5 +123,6 @@ export default function Header() {
         </div>
       )}
     </header>
+    </>
   );
 }

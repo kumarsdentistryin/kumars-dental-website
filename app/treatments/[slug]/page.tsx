@@ -15,6 +15,7 @@ import {
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import DiwaliHighlightBox from "@/components/DiwaliHighlightBox";
 import TreatmentQuickFacts from "@/components/TreatmentQuickFacts";
 import {
   breadcrumbSchema,

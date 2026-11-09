@@ -5,6 +5,7 @@ import SiteShell from "@/components/SiteShell";
 import JsonLd from "@/components/JsonLd";
 import LiveReviewMarquee from "@/components/LiveReviewMarquee";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import DiwaliHighlightBox from "@/components/DiwaliHighlightBox";
 import { SITE, SITE_URL, whatsappBookingUrl } from "@/lib/site";
 import { treatments } from "@/lib/treatments";
 import { doctors } from "@/lib/doctors";
@@ -107,6 +108,10 @@ export default function Home() {
                     <p className="text-[10px] text-[#28594A] font-medium">KSDC Reg. 33149 A</p>
                   </div>
                 </div>
+              </div>
+
+              <div className="pt-2 pb-1">
+                <DiwaliHighlightBox />
               </div>
 
               {/* Primary Call-to-Actions */}

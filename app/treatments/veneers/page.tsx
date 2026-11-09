@@ -5,6 +5,7 @@ import SiteShell from "@/components/SiteShell";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import DiwaliHighlightBox from "@/components/DiwaliHighlightBox";
 import TreatmentQuickFacts from "@/components/TreatmentQuickFacts";
 import { SITE, SITE_URL, whatsappBookingUrl } from "@/lib/site";
 import { getDoctor } from "@/lib/doctors";
@@ -217,6 +218,10 @@ export default function VeneersPage() {
           successRate="Over 95% 10-year aesthetic survival rate for porcelain veneers"
           leadDoctor="Dr. RV Roshini (MDS Prosthodontist, KSDC Reg. 33149 A)"
         />
+      </div>
+
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 my-6">
+        <DiwaliHighlightBox />
       </div>
 
       {/* Call Me Back Form Section */}

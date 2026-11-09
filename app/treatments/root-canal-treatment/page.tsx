@@ -10,6 +10,7 @@ import { getTreatment, getRelatedTreatments } from "@/lib/treatments";
 import { getGuidesForTreatment } from "@/lib/guides";
 import { locations } from "@/lib/locations";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
+import DiwaliHighlightBox from "@/components/DiwaliHighlightBox";
 import TreatmentQuickFacts from "@/components/TreatmentQuickFacts";
 import {
   breadcrumbSchema,
@@ -120,6 +121,10 @@ export default function RootCanalTreatmentPage() {
             Microscope-assisted RCT by Dr. Prem Kumar R (MDS) · single-visit
             where clinically suitable · Attur Main Road, Yelahanka New Town
           </p>
+
+          <div className="mt-4 mb-2">
+            <DiwaliHighlightBox />
+          </div>
 
           {/* CTA buttons */}
           <div className="flex flex-col sm:flex-row gap-3 mt-4">

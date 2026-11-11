@@ -93,3 +93,4 @@ export default function DiwaliBanner({ expiryIso = "2026-11-30T23:59:59+05:30" }
     </div>
   );
 }
+

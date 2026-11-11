@@ -7,7 +7,68 @@ export const GA_MEASUREMENT_ID =
   rawGaId && rawGaId !== 'G-XXXXXXXXXX' ? rawGaId : '';
 
 export const GOOGLE_ADS_ID =
-  process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || 'AW-6975350563';
+  process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || 'AW-16934662625';
+
+// Google Ads Conversion Labels
+export const GOOGLE_ADS_CONVERSIONS = {
+  CALLBACK: 'AW-16934662625/8-IACOnTjrAdEOHjiYs_',
+  BOOKING: 'AW-16934662625/FxddCODT7KcdEOHjiYs_',
+  LEGACY_DEFAULT: 'AW-16934662625/8-IACOnTjrAdEOHjiYs_',
+};
+
+/**
+ * Google Ads Callback Conversion Reporter
+ * Matches: gtag_report_callback_conversion(url)
+ */
+export const reportCallbackConversion = (url?: string) => {
+  if (typeof window !== 'undefined') {
+    const callback = () => {
+      if (typeof url !== 'undefined' && url) {
+        window.location.href = url;
+      }
+    };
+    if (window.gtag) {
+      window.gtag('event', 'conversion', {
+        send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
+        event_callback: callback,
+      });
+    }
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'conversion',
+      send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
+      conversion_type: 'callback_request',
+    });
+  }
+  return false;
+};
+
+/**
+ * Google Ads Booking Conversion Reporter
+ * Matches: gtag_report_booking_conversion(url)
+ */
+export const reportBookingConversion = (url?: string) => {
+  if (typeof window !== 'undefined') {
+    const callback = () => {
+      if (typeof url !== 'undefined' && url) {
+        window.location.href = url;
+      }
+    };
+    if (window.gtag) {
+      window.gtag('event', 'conversion', {
+        send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
+        event_callback: callback,
+      });
+    }
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: 'conversion',
+      send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
+      conversion_type: 'appointment_booking',
+    });
+  }
+  return false;
+};
 
 export const pageview = (url: string) => {
   if (typeof window !== 'undefined' && window.gtag && GA_MEASUREMENT_ID) {

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { trackFormSubmission, trackPhoneClick, trackWhatsAppClick } from '@/lib/gtag';
+import { trackFormSubmission, trackPhoneClick, trackWhatsAppClick, reportCallbackConversion } from '@/lib/gtag';
 
 interface QuickCallbackFormProps {
   defaultChoice?: 'For my child' | 'For me';
@@ -37,6 +37,7 @@ export default function QuickCallbackForm({
     setLoading(true);
     trackFormSubmission('quick_callback');
     trackWhatsAppClick();
+    reportCallbackConversion();
 
     const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
     const currentUrl = typeof window !== 'undefined' ? window.location.href : '';

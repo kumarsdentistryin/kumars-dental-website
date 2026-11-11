@@ -57,7 +57,30 @@ export default function Analytics() {
               window.gtag = gtag;
               gtag('js', new Date());
               gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: true });
-              gtag('config', 'AW-6975350563');
+              gtag('config', 'AW-16934662625');
+
+              // Expose Google Ads conversion functions globally
+              window.gtag_report_callback_conversion = function(url) {
+                var callback = function () {
+                  if (typeof(url) != 'undefined' && url) { window.location = url; }
+                };
+                gtag('event', 'conversion', {
+                  'send_to': 'AW-16934662625/8-IACOnTjrAdEOHjiYs_',
+                  'event_callback': callback
+                });
+                return false;
+              };
+
+              window.gtag_report_booking_conversion = function(url) {
+                var callback = function () {
+                  if (typeof(url) != 'undefined' && url) { window.location = url; }
+                };
+                gtag('event', 'conversion', {
+                  'send_to': 'AW-16934662625/FxddCODT7KcdEOHjiYs_',
+                  'event_callback': callback
+                });
+                return false;
+              };
             `}
           </Script>
         </>

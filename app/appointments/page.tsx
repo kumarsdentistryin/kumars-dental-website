@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { SITE, whatsappBookingUrl } from '@/lib/site';
-import { trackFormSubmission, trackPhoneClick, trackWhatsAppClick } from '@/lib/gtag';
+import { trackFormSubmission, trackPhoneClick, trackWhatsAppClick, reportBookingConversion } from '@/lib/gtag';
 
 export default function AppointmentsPage() {
   const [formData, setFormData] = useState({
@@ -38,6 +38,7 @@ export default function AppointmentsPage() {
     setLoading(true);
     trackFormSubmission('appointment_whatsapp');
     trackWhatsAppClick();
+    reportBookingConversion();
 
     // Push appointment_submit event to dataLayer
     if (typeof window !== 'undefined') {

@@ -29,23 +29,20 @@ export default function DiwaliHighlightBox({
 
   const waUrl =
     "https://wa.me/918197280019?text=" +
-    encodeURIComponent("Hi, I'd like to book a Christmas & New Year family dental check-up");
+    encodeURIComponent("Hi, I'd like to book a Year-End dental consultation");
 
   return (
     <div
-      className={`rounded-2xl bg-gradient-to-br from-[#F5EFE0] to-[#EBE2CD] border border-[#D9CEB4] p-4 sm:p-5 shadow-xs ${className}`}
+      className={`rounded-2xl bg-[#F3EFE6] border border-[#E5DFC9] p-4 sm:p-5 shadow-xs ${className}`}
     >
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
         <div className="flex items-start gap-3">
-          <span className="text-2xl shrink-0 mt-0.5" aria-hidden="true">
-            🎄
-          </span>
           <div>
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100/80 border border-amber-300 text-amber-900 text-[11px] font-bold uppercase tracking-wider mb-1">
-              Holiday &amp; New Year Care
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#EAE5D8] border border-[#D9CEB4] text-[#184E42] text-[11px] font-bold uppercase tracking-wider mb-1">
+              Year-End Care
             </div>
             <p className="text-sm sm:text-base font-semibold text-[#184E42] leading-snug">
-              Christmas &amp; New Year Family Dental Check-ups – Holiday &amp; school-break slots till Jan 15.
+              Consultation fee adjusted toward treatment when you begin care.
             </p>
             <p className="text-xs sm:text-sm text-[#4E6258] mt-0.5">
               Open 10 AM–9 PM, all 7 days on Attur Main Road, Yelahanka New Town.

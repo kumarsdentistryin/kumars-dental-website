@@ -40,23 +40,20 @@ export default function DiwaliBanner({ expiryIso = "2027-01-15T23:59:59+05:30" }
 
   const waUrl =
     "https://wa.me/918197280019?text=" +
-    encodeURIComponent("Hi, I'd like to book a Christmas & New Year family dental check-up");
+    encodeURIComponent("Hi, I'd like to book a Year-End dental consultation");
 
   return (
     <div
       role="region"
-      aria-label="Christmas and New Year Announcement"
-      className="relative bg-gradient-to-r from-[#184E42] via-[#1F5F51] to-[#184E42] text-white py-2.5 px-4 sm:px-6 border-b border-[#2A6F60] shadow-xs text-xs sm:text-sm z-50"
+      aria-label="Year-End Dental Care Announcement"
+      className="relative bg-[#184E42] text-white py-2.5 px-4 sm:px-6 border-b border-[#2A6F60] shadow-xs text-xs sm:text-sm z-50"
     >
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2.5 pr-8 sm:pr-10">
         <div className="flex items-center gap-2 text-center md:text-left">
-          <span className="text-amber-300 text-base shrink-0" aria-hidden="true">
-            🎄
-          </span>
           <p className="font-medium text-[#FAF9F5] leading-snug">
-            <span className="font-semibold text-amber-200">Christmas &amp; New Year Dental Care</span>
-            {" – "}
-            Holiday &amp; school-break family check-ups till Jan 15. Open 10 AM–9 PM, all 7 days.
+            <span className="font-semibold text-amber-200">Year-End Dental Care</span>
+            {" · "}
+            Consultation fee adjusted toward treatment when you begin care. Open 10 AM–9 PM, all 7 days.
           </p>
         </div>
 

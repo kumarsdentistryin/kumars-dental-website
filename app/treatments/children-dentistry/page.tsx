@@ -65,7 +65,7 @@ function Section({
 
 const TRUST_ITEMS = [
   { label: "MDS + KSDC Reg. 47094 A" },
-  { label: "Child-friendly painless anaesthesia" },
+  { label: "Child-friendly gentle anaesthesia" },
   { label: "Digital X-ray" },
 ] as const;
 

@@ -10,12 +10,12 @@ import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Pediatric Dentist in Yelahanka, Bengaluru | Dr. Prem Kumar R (MDS)",
   description:
-    "Specialist kids dentist in Yelahanka New Town. Dr. Prem Kumar R (MDS Paedodontics, KSDC 47094 A). Painless anesthesia, gentle child care. Call +91 81972 80019.",
+    "Specialist kids dentist in Yelahanka New Town. Dr. Prem Kumar R (MDS Paedodontics, KSDC 47094 A). Gentle anesthesia, gentle child care. Call +91 81972 80019.",
   alternates: { canonical: `${SITE_URL}/kids-dentist-yelahanka` },
   openGraph: {
     title: "Pediatric Dentist in Yelahanka, Bengaluru | Dr. Prem Kumar R (MDS)",
     description:
-      "Gentle child dental clinic in Yelahanka. Preventive fluoride, painless fillings, pulpectomies & space maintainers by university-trained MDS specialist.",
+      "Gentle child dental clinic in Yelahanka. Preventive fluoride, gentle fillings, pulpectomies & space maintainers by university-trained MDS specialist.",
     url: `${SITE_URL}/kids-dentist-yelahanka`,
     images: [{ url: `${SITE_URL}${SITE.defaultOgImage}` }],
   },
@@ -32,7 +32,7 @@ const kidsFaqs = [
   },
   {
     question: "How do you treat anxious or fearful children?",
-    answer: "Dr. Prem Kumar R uses the 'Tell-Show-Do' technique, positive reinforcement, and computerized painless local anesthesia in a colorful, child-welcoming environment."
+    answer: "Dr. Prem Kumar R uses the 'Tell-Show-Do' technique, positive reinforcement, and computerized gentle local anesthesia in a colorful, child-welcoming environment."
   },
   {
     question: "Why should we save decayed milk teeth with pulpectomy instead of extracting them?",
@@ -80,7 +80,7 @@ export default function KidsDentistPage() {
             Pediatric Dentist in Yelahanka
           </h1>
           <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
-            Gentle, specialized pediatric dental care led by Dr. Prem Kumar R (MDS Paedodontics). Pain-free fillings, pulpectomy, stainless steel crowns, fluoride protection, and smile correction for children.
+            Gentle, specialized pediatric dental care led by Dr. Prem Kumar R (MDS Paedodontics). Comfortable fillings, pulpectomy, stainless steel crowns, fluoride protection, and smile correction for children.
           </p>
         </div>
       </section>

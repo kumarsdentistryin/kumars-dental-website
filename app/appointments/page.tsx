@@ -40,16 +40,6 @@ export default function AppointmentsPage() {
     trackWhatsAppClick();
     reportBookingConversion();
 
-    // Push appointment_submit event to dataLayer
-    if (typeof window !== 'undefined') {
-      (window as any).dataLayer = (window as any).dataLayer || [];
-      (window as any).dataLayer.push({
-        event: 'appointment_submit',
-        site: 'kumarsdentistry.in',
-        treatment: formData.service,
-      });
-    }
-
     const message =
       `*New Appointment Request*%0A%0A` +
       `Name: ${encodeURIComponent(formData.name)}%0A` +
@@ -61,6 +51,16 @@ export default function AppointmentsPage() {
     window.open(`https://wa.me/918197280019?text=${message}`, '_blank');
     setLoading(false);
     setSubmitted(true);
+
+    // Push appointment_booking_submit event to dataLayer after booking succeeds
+    if (typeof window !== 'undefined') {
+      (window as any).dataLayer = (window as any).dataLayer || [];
+      (window as any).dataLayer.push({
+        event: 'appointment_booking_submit',
+        site: 'kumarsdentistry.in',
+        treatment: formData.service,
+      });
+    }
   };
 
   return (

@@ -75,7 +75,7 @@ export const costPages: CostPage[] = [
     ],
     whatsIncluded: [
       "Digital RVG diagnostic radiography and working length apex locator verification",
-      "Painless computerized local anesthesia administration",
+      "Gentle computerized local anesthesia administration",
       "Rubber dam isolation for sterile, infection-free treatment",
       "Rotary biomechanical preparation under surgical stereomicroscope",
       "Biocompatible 3D warm vertical or cold lateral gutta-percha obturation",
@@ -460,7 +460,7 @@ export const costPages: CostPage[] = [
     metaDescription: "Affordable and transparent pediatric dental treatment costs in Yelahanka, Bengaluru. Care by Dr. Prem Kumar R (MDS Pediatric Dentist). Call +91 81972 80019.",
     h1: "Kids Dental Treatment Cost in Yelahanka",
     subline: "Gentle, fear-free pediatric dentistry by Dr. Prem Kumar R (MDS) · Attur Main Road, Yelahanka New Town · Open 7 days.",
-    overview: "Children require specialized, gentle dental care to safeguard baby teeth, guide permanent tooth eruption, and prevent painful dental infections. At Kumar's Microscopic Dental Care, pediatric procedures are conducted by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Reg. 47094 A) utilizing computer-assisted painless anesthesia and child-friendly behavior management.",
+    overview: "Children require specialized, gentle dental care to safeguard baby teeth, guide permanent tooth eruption, and prevent painful dental infections. At Kumar's Microscopic Dental Care, pediatric procedures are conducted by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Reg. 47094 A) utilizing computer-assisted gentle anesthesia and child-friendly behavior management.",
     startingPrice: "[[FILL: Starting pediatric consultation/filling price, e.g., ₹500 – owner to confirm]]",
     priceNote: "We always discuss all treatment choices openly with parents prior to initiating any pediatric care.",
     costTable: [
@@ -487,7 +487,7 @@ export const costPages: CostPage[] = [
       {
         item: "Pulpectomy / Root Canal for Baby Tooth",
         range: "[[FILL: e.g. ₹2,500 – ₹4,000]]",
-        notes: "Painless root canal for deep milk tooth infection to preserve natural spacing."
+        notes: "Gentle root canal for deep milk tooth infection to preserve natural spacing."
       },
       {
         item: "Pediatric Stainless Steel or Zirconia Crown",
@@ -506,8 +506,8 @@ export const costPages: CostPage[] = [
         desc: "Early intervention (fluoride and sealants) is highly economical and prevents expensive emergency root canals or crowns later."
       },
       {
-        title: "Painless Anesthesia & Child Management",
-        desc: "Dr. Prem Kumar R utilizes computerized painless local anesthesia and positive behavioral reinforcement so children never experience clinical trauma."
+        title: "Gentle Anesthesia & Child Management",
+        desc: "Dr. Prem Kumar R utilizes computerized gentle local anesthesia and positive behavioral reinforcement so children never experience clinical trauma."
       },
       {
         title: "Choice of Pediatric Crowns",
@@ -521,7 +521,7 @@ export const costPages: CostPage[] = [
     whatsIncluded: [
       "Specialist consultation by Dr. Prem Kumar R (MDS Paedodontics)",
       "Gentle 'Tell-Show-Do' child behavioral familiarization",
-      "Painless computer-controlled local anesthetic delivery",
+      "Gentle computer-controlled local anesthetic delivery",
       "Sterile single-use pediatric instruments and digital low-radiation radiography",
       "Detailed oral hygiene instructions and diet counseling for parents",
       "Routine 6-month recall tracking"
@@ -530,7 +530,7 @@ export const costPages: CostPage[] = [
     faqs: [
       {
         question: "Why should my child see a pediatric dentist instead of a general dentist?",
-        answer: "Pediatric dentists undergo 3 additional years of MDS master's training exclusively focused on child psychology, pediatric facial growth, milk tooth pulp biology, and pain-free treatment delivery."
+        answer: "Pediatric dentists undergo 3 additional years of MDS master's training exclusively focused on child psychology, pediatric facial growth, milk tooth pulp biology, and comfortable treatment delivery."
       },
       {
         question: "How much does a kids dental filling cost in Yelahanka?",
@@ -542,7 +542,7 @@ export const costPages: CostPage[] = [
       },
       {
         question: "Is pediatric dental treatment painful at Kumar's Microscopic Dental Care?",
-        answer: "No. Dr. Prem Kumar R employs computer-assisted painless anesthesia and non-invasive techniques, making visits virtually tear-free."
+        answer: "No. Dr. Prem Kumar R employs computer-assisted gentle anesthesia and non-invasive techniques, making visits virtually tear-free."
       },
       {
         question: "Are pediatric appointments available on Sundays?",

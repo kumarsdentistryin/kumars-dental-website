@@ -27,12 +27,12 @@ export async function generateMetadata(): Promise<Metadata> {
   const url = `${SITE_URL}/treatments/root-canal-treatment`;
   return {
     title:
-      "Microscopic Root Canal Bangalore | Painless Single-Sitting RCT | Dr. Prem Kumar",
+      "Microscopic Root Canal Bangalore | Gentle Single-Sitting RCT | Dr. Prem Kumar",
     description: treatment.metaDescription,
     alternates: { canonical: url },
     openGraph: {
       title:
-        "Microscopic Root Canal Bangalore | Painless Single-Sitting RCT | Dr. Prem Kumar",
+        "Microscopic Root Canal Bangalore | Gentle Single-Sitting RCT | Dr. Prem Kumar",
       description: treatment.metaDescription,
       url,
       images: [{ url: `${SITE_URL}${treatment.image}`, alt: treatment.name }],
@@ -41,7 +41,7 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: {
       card: "summary_large_image",
       title:
-        "Microscopic Root Canal Bangalore | Painless Single-Sitting RCT | Dr. Prem Kumar",
+        "Microscopic Root Canal Bangalore | Gentle Single-Sitting RCT | Dr. Prem Kumar",
       description: treatment.metaDescription,
       images: [`${SITE_URL}${treatment.image}`],
     },

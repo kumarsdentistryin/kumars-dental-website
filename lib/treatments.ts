@@ -46,7 +46,7 @@ export const treatments: Treatment[] = [
       "root canal treatment Bangalore",
       "microscopic root canal Yelahanka",
       "same day root canal near me",
-      "painless root canal Bangalore",
+      "gentle root canal Bangalore",
       "root canal on crowned tooth",
       "calcified root canal treatment",
       "pulp chamber root canal",
@@ -59,10 +59,10 @@ export const treatments: Treatment[] = [
       "single sitting root canal Bangalore",
       "root canal dentist in yelahanka",
       "microscopic root canal bangalore cost",
-      "painless rct singanayakanahalli",
+      "gentle rct singanayakanahalli",
       "endodontist attur main road yelahanka",
       "emergency root canal north bangalore",
-      "painless root canal doddaballapur road",
+      "gentle root canal doddaballapur road",
       "microscopic endodontics specialist bangalore",
     ],
     heroSubtitle:
@@ -105,7 +105,7 @@ export const treatments: Treatment[] = [
     ],
     process: [
       "Clinical exam, 3D digital imaging, and vitality pulp testing",
-      "Painless local anaesthesia and rubber-dam isolation",
+      "Gentle local anaesthesia and rubber-dam isolation",
       "Microscopic access, cleaning, and biomechanical shaping under magnification",
       "Laser/ultrasonic disinfection and hermetic obturation (sealing) of canals",
       "Definitive core build-up and custom crown planning",
@@ -120,7 +120,7 @@ export const treatments: Treatment[] = [
     faqs: [
       {
         question: "Is microscopic root canal treatment painful?",
-        answer: "No. With computerized local anesthesia and 25x surgical magnification, the treatment is gentle, precise, and virtually pain-free.",
+        answer: "No. With computerized local anesthesia and 25x surgical magnification, the treatment is gentle, precise, and virtually comfortable.",
       },
       {
         question: "How many visits does a root canal take?",
@@ -590,7 +590,7 @@ export const treatments: Treatment[] = [
     name: "Children's Dentistry",
     shortName: "Pediatric Dentistry",
     metaTitle: "Pediatric Dentist in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
-    metaDescription: "Specialist pediatric dental clinic in Yelahanka led by Dr. Prem Kumar R (MDS). Gentle child dental care, painless fillings & pulpectomy. Open 7 days till 9 PM.",
+    metaDescription: "Specialist pediatric dental clinic in Yelahanka led by Dr. Prem Kumar R (MDS). Gentle child dental care, gentle fillings & pulpectomy. Open 7 days till 9 PM.",
     keywords: [
       "pediatric dentist near me",
       "kids dentist Bangalore",
@@ -617,13 +617,13 @@ export const treatments: Treatment[] = [
       "kids dentist doddaballapur road",
       "pediatric dentist bangalore",
       "child dental clinic yelahanka new town",
-      "painless root canal for kids bangalore",
+      "gentle root canal for kids bangalore",
     ],
     heroSubtitle:
       "Specialist pediatric dental care in Bangalore & Yelahanka New Town—led by Dr. Prem Kumar R (MDS Pediatric Dentistry, KSDC 47094 A).",
     answerFirst: "Pediatric dentistry in Yelahanka at Kumar's Microscopic Dental Care delivers specialized child dental care from first tooth to adolescence. Led by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC 47094 A), visits take 20–45 minutes in a gentle setting. Call +91 81972 80019.",
     overview:
-      "Pediatric dentistry focuses on the complete oral health and psychological comfort of children from their first baby tooth through adolescence. Dr. Prem Kumar R, MDS Pediatric & Preventive Dentist (formerly Associate Professor at Ramaiah Dental College), practices at Kumar's Microscopic Dental Care on Attur Main Road, Yelahanka New Town—delivering trusted child dentistry, painless fillings, pulpectomy root care, space maintainers, and sensory-friendly care for children with special needs across Bangalore.",
+      "Pediatric dentistry focuses on the complete oral health and psychological comfort of children from their first baby tooth through adolescence. Dr. Prem Kumar R, MDS Pediatric & Preventive Dentist (formerly Associate Professor at Ramaiah Dental College), practices at Kumar's Microscopic Dental Care on Attur Main Road, Yelahanka New Town—delivering trusted child dentistry, gentle fillings, pulpectomy root care, space maintainers, and sensory-friendly care for children with special needs across Bangalore.",
     whoNeedsIt: [
       "Infants for first-year milestone dental check-ups",
       "Toddlers, kids, and school-age children with cavities, toothaches, or nursing decay",
@@ -644,7 +644,7 @@ export const treatments: Treatment[] = [
       "Sports accidents or playground falls causing dental trauma",
     ],
     benefits: [
-      "Painless, positive dental experiences that prevent adult dental phobia",
+      "Gentle, positive dental experiences that prevent adult dental phobia",
       "Preserves baby teeth to ensure correct adult tooth alignment and jaw development",
       "Fluoride treatments and pit-and-fissure sealants that prevent 80% of childhood cavities",
       "Specialist care from a former Associate Professor in Pediatric Dentistry",
@@ -657,7 +657,7 @@ export const treatments: Treatment[] = [
       "Child-friendly 'Tell-Show-Do' introduction to build trust and calm anxiety",
       "Gentle examination, dietary counseling, and digital low-radiation X-rays if needed",
       "Preventive fluoride varnish application and dental sealant coatings",
-      "Painless cavity restorations using tooth-colored biocompatible materials",
+      "Gentle cavity restorations using tooth-colored biocompatible materials",
       "Customized recall and oral hygiene coaching for parents",
     ],
     recovery:
@@ -678,7 +678,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "Is pediatric dental anesthesia painful for children?",
-        answer: "No. Dr. Prem Kumar R uses computer-assisted painless anesthesia delivery systems that deliver numbing solution at controlled physiological rates, eliminating the sting.",
+        answer: "No. Dr. Prem Kumar R uses computer-assisted gentle anesthesia delivery systems that deliver numbing solution at controlled physiological rates, eliminating the sting.",
       },
       {
         question: "What is a milk tooth root canal (pulpectomy)?",
@@ -712,7 +712,7 @@ export const treatments: Treatment[] = [
     name: "Wisdom Tooth Removal",
     shortName: "Wisdom Tooth Removal",
     metaTitle: "Wisdom Tooth Removal in Yelahanka, Bengaluru | Kumar's Microscopic Dental Care",
-    metaDescription: "Safe & painless wisdom tooth extraction in Yelahanka New Town. Low-trauma surgical removal for impacted third molars. Open 7 days till 9 PM.",
+    metaDescription: "Safe & gentle wisdom tooth extraction in Yelahanka New Town. Low-trauma surgical removal for impacted third molars. Open 7 days till 9 PM.",
     keywords: [
       "wisdom tooth removal Bangalore",
       "wisdom tooth extraction Yelahanka",
@@ -850,7 +850,7 @@ export const treatments: Treatment[] = [
     ],
     process: [
       "Gentle examination of gum pockets and plaque distribution",
-      "Painless ultrasonic scaling to vibrate away hard tartar without scraping enamel",
+      "Gentle ultrasonic scaling to vibrate away hard tartar without scraping enamel",
       "Gentle subgingival cleaning if inflamed pockets are present",
       "Rotary paste polishing to remove micro-stains and smooth tooth surfaces",
       "Application of protective fluoride or desensitizing varnish",
@@ -1138,7 +1138,7 @@ export const treatments: Treatment[] = [
     keywords: ["laser dentistry Bangalore", "dental laser Yelahanka"],
     heroSubtitle:
       "Adjunctive laser protocols for selected soft-tissue procedures with comfort-focused care.",
-    answerFirst: "Laser dentistry in Yelahanka at Kumar's Microscopic Dental Care performs precise gum contouring, painless frenectomies, and deep root disinfection without scalpels or sutures. Quick, low-bleeding procedures with rapid recovery. Call +91 81972 80019 or WhatsApp to consult.",
+    answerFirst: "Laser dentistry in Yelahanka at Kumar's Microscopic Dental Care performs precise gum contouring, gentle frenectomies, and deep root disinfection without scalpels or sutures. Quick, low-bleeding procedures with rapid recovery. Call +91 81972 80019 or WhatsApp to consult.",
     overview:
       "Laser dentistry uses focused light energy for certain soft-tissue procedures such as gingival contouring or assisting in managing inflamed tissues. It complements—not replaces—standard drilling and surgical methods when clinically indicated.",
     whoNeedsIt: [
@@ -1180,7 +1180,7 @@ export const treatments: Treatment[] = [
       "Success depends on correct case selection. Lasers are tools—not magic substitutes for good diagnosis.",
     faqs: [
       {
-        question: "Does laser mean painless dentistry always?",
+        question: "Does laser mean gentle dentistry always?",
         answer:
           "It can improve comfort in some soft-tissue procedures, but anaesthesia is still used when needed. Hard-tissue dentistry often still needs conventional methods.",
       },
@@ -1492,7 +1492,7 @@ export const treatments: Treatment[] = [
     process: [
       "Priority triage—call +91 81972 80019 or walk in for urgent assessment",
       "Rapid digital radiography to pinpoint the source of pain or root fracture",
-      "Immediate painless anesthesia and emergency intervention (drainage, emergency pulpotomy, trauma splinting, or gentle extraction)",
+      "Immediate gentle anesthesia and emergency intervention (drainage, emergency pulpotomy, trauma splinting, or gentle extraction)",
       "Prescription of necessary anti-inflammatory and antibacterial medications",
       "Scheduled follow-up for permanent definitive restoration",
     ],
@@ -1597,7 +1597,7 @@ export const treatments: Treatment[] = [
       "Collaborative treatment planning and digital export to orthodontic or prosthetic lab",
     ],
     recovery:
-      "Zero recovery time. Completely non-invasive, comfortable, and painless.",
+      "Zero recovery time. Completely non-invasive, comfortable, and gentle.",
     duration: "Full dual-arch 3D digital scan and digital preview takes only 15–20 minutes.",
     costRange: `Included in comprehensive clear aligner and smile makeover treatment plans; diagnostic 3D scans from ₹1,500 – ₹3,000.${costNote}`,
     successRate:

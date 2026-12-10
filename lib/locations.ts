@@ -43,7 +43,7 @@ export const locations: LocationPage[] = [
     ],
     intro: [
       "Kumar's Microscopic Dental Care is located at No.12, 1st Floor, Attur Main Road, Yelahanka New Town—providing specialist pediatric dentistry and microscope-assisted root canal treatments to Yelahanka families without requiring travel into central Bengaluru.",
-      "Led by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Reg. 47094 A; formerly Associate Professor at Ramaiah) and Dr. RV Roshini (MDS Prosthodontics, KSDC Reg. 33149 A), our clinic combines 25x surgical magnification, computerized painless anesthesia, and digital 3D intraoral scanning under one roof.",
+      "Led by Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Reg. 47094 A; formerly Associate Professor at Ramaiah) and Dr. RV Roshini (MDS Prosthodontics, KSDC Reg. 33149 A), our clinic combines 25x surgical magnification, computerized gentle anesthesia, and digital 3D intraoral scanning under one roof.",
       "From toddlers attending their first checkup to working adults requiring single-sitting root canals or custom zirconia crowns, our Yelahanka practice provides evidence-based, compassionate dental care tailored to your family's oral health needs."
     ],
     travelNotes: [
@@ -59,7 +59,7 @@ export const locations: LocationPage[] = [
       "Sensory-friendly, anxiety-free behavior guidance for children and first-time dental visitors"
     ],
     pediatricAngle:
-      "Parents across Yelahanka consult Dr. Prem Kumar R for child-first cavity prevention, gentle fluoride sealants, painless milk tooth fillings, and pulpectomies in a calm, welcoming environment.",
+      "Parents across Yelahanka consult Dr. Prem Kumar R for child-first cavity prevention, gentle fluoride sealants, gentle milk tooth fillings, and pulpectomies in a calm, welcoming environment.",
     crownsAngle:
       "Yelahanka professionals and seniors requiring precision zirconia crowns, fixed bridges, or dental implants consult Dr. RV Roshini for custom-milled computer-aided prosthetics.",
     faqs: [
@@ -729,8 +729,8 @@ export const locations: LocationPage[] = [
     ],
     intro: [
       "Kumar's Microscopic Dental Care is conveniently situated right in Yelahanka New Town at No.12, 1st Floor, Attur Main Road, Attur Layout. We eliminate the need for local families and professionals to travel across heavy Bengaluru traffic to access advanced microscopic root canal treatments and specialized pediatric dentistry.",
-      "Led by MDS specialists Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Reg. 47094 A) and Dr. RV Roshini (MDS Prosthodontics, KSDC Reg. 33149 A), our facility brings surgical stereomicroscopy (25x magnification), computerized painless anesthesia, and digital 3D intraoral scanning to Yelahanka New Town residents.",
-      "Whether your child requires painless cavity treatment, you need precision microscope-assisted single-visit RCT, or you are exploring iTero digital aligners, our clinic maintains the highest standards of sterilisation, clinical precision, and patient comfort."
+      "Led by MDS specialists Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Reg. 47094 A) and Dr. RV Roshini (MDS Prosthodontics, KSDC Reg. 33149 A), our facility brings surgical stereomicroscopy (25x magnification), computerized gentle anesthesia, and digital 3D intraoral scanning to Yelahanka New Town residents.",
+      "Whether your child requires gentle cavity treatment, you need precision microscope-assisted single-visit RCT, or you are exploring iTero digital aligners, our clinic maintains the highest standards of sterilisation, clinical precision, and patient comfort."
     ],
     travelNotes: [
       "Clinic address: No.12, 1st Floor, Attur Main Road, Attur Layout, Yelahanka New Town, Bengaluru 560064",
@@ -739,10 +739,10 @@ export const locations: LocationPage[] = [
     ],
     localHooks: [
       "Immediate dental care without traveling towards Hebbal or central Bangalore.",
-      "Open Monday through Sunday from 10:00 AM to 9:00 PM, enabling painless treatment after office and school hours.",
+      "Open Monday through Sunday from 10:00 AM to 9:00 PM, enabling gentle treatment after office and school hours.",
       "Strict autoclave sterilisation protocols and child-friendly clinical ambiance."
     ],
-    pediatricAngle: "Pediatric care is led personally by Dr. Prem Kumar R (MDS Paedodontics). Toddlers and young children in Yelahanka New Town benefit from painless digital injections, pulp therapy, preventive fluorides, and fear-free behavioral guidance.",
+    pediatricAngle: "Pediatric care is led personally by Dr. Prem Kumar R (MDS Paedodontics). Toddlers and young children in Yelahanka New Town benefit from gentle digital injections, pulp therapy, preventive fluorides, and fear-free behavioral guidance.",
     crownsAngle: "Prosthodontic rehabilitation and smile makeovers are directed by Dr. RV Roshini (MDS). Our clinic offers CAD/CAM designed zirconia crowns and digital iTero 3D impressions with optimal marginal accuracy.",
     faqs: [
       {
@@ -805,7 +805,7 @@ export const locations: LocationPage[] = [
       "Specialist MDS care right in the neighborhood without hospital delays.",
       "Open 7 days a week until 9:00 PM."
     ],
-    pediatricAngle: "Dr. Prem Kumar R specializes in treating infants, young children, and adolescents with non-threatening behavioral techniques and painless local anesthesia for anxiety-free visits.",
+    pediatricAngle: "Dr. Prem Kumar R specializes in treating infants, young children, and adolescents with non-threatening behavioral techniques and gentle local anesthesia for anxiety-free visits.",
     crownsAngle: "Dr. RV Roshini provides high-precision metal-free monolithic zirconia and ceramic restorations using digital optical scans for durable, aesthetic tooth reconstruction.",
     faqs: [
       {
@@ -869,7 +869,7 @@ export const locations: LocationPage[] = [
       "Open all 7 days from 10:00 AM to 9:00 PM including Sundays.",
       "University-affiliated MDS specialists for complex restorative and pediatric dental cases."
     ],
-    pediatricAngle: "Dr. Prem Kumar R offers dedicated pediatric consultations with child-friendly techniques, painless fillings, pulp therapy, and space maintainers.",
+    pediatricAngle: "Dr. Prem Kumar R offers dedicated pediatric consultations with child-friendly techniques, gentle fillings, pulp therapy, and space maintainers.",
     crownsAngle: "Dr. RV Roshini provides digital optical smile design and premium zirconia crowns custom-milled to natural tooth contours.",
     faqs: [
       {
@@ -886,7 +886,7 @@ export const locations: LocationPage[] = [
       },
       {
         question: "Do you treat children who are fearful of dental visits?",
-        answer: "Yes. Dr. Prem Kumar R specializes in gentle, anxiety-free pediatric behavior management and computerized painless anesthesia."
+        answer: "Yes. Dr. Prem Kumar R specializes in gentle, anxiety-free pediatric behavior management and computerized gentle anesthesia."
       },
       {
         question: "Are dental treatments available on Sundays near Puttenahalli?",
@@ -933,7 +933,7 @@ export const locations: LocationPage[] = [
       "Open all 7 days up to 9:00 PM for late-evening consultations.",
       "Expertise in microscope-assisted single-visit RCT and child dental treatments."
     ],
-    pediatricAngle: "Dr. Prem Kumar R delivers dedicated child dental care including preventative sealants, fluoride treatments, and gentle painless fillings in an encouraging clinic environment.",
+    pediatricAngle: "Dr. Prem Kumar R delivers dedicated child dental care including preventative sealants, fluoride treatments, and gentle gentle fillings in an encouraging clinic environment.",
     crownsAngle: "Dr. RV Roshini designs custom prosthetics, aesthetic veneers, and durable monolithic zirconia crowns using high-precision digital intraoral scans.",
     faqs: [
       {
@@ -984,7 +984,7 @@ export const locations: LocationPage[] = [
     ],
     intro: [
       "Families and IT/aerospace professionals working or residing along Bagalur and Bagalur Main Road can access top-tier dental specialization just 15 to 20 minutes away at Kumar's Microscopic Dental Care, Yelahanka New Town.",
-      "Instead of settling for basic local clinics, our facility offers advanced surgical stereomicroscopy for root canal precision, painless computer-assisted anesthesia, and digital 3D intraoral scanning under one roof.",
+      "Instead of settling for basic local clinics, our facility offers advanced surgical stereomicroscopy for root canal precision, gentle computer-assisted anesthesia, and digital 3D intraoral scanning under one roof.",
       "Staffed by Dr. Prem Kumar R (MDS Pediatric Dentist, KSDC Reg. 47094 A) and Dr. RV Roshini (MDS Prosthodontist, KSDC Reg. 33149 A), our team provides world-class pediatric and adult dental treatments in a hygienic, patient-first environment."
     ],
     travelNotes: [
@@ -997,7 +997,7 @@ export const locations: LocationPage[] = [
       "Open 7 days a week till 9:00 PM, including Sundays.",
       "Specialist MDS doctors ensuring root canals and pediatric treatments are done right the first time."
     ],
-    pediatricAngle: "Dr. Prem Kumar R provides expert care for kids from Bagalur, offering painless pulpectomies, cavity prevention, and gentle management for dental apprehension.",
+    pediatricAngle: "Dr. Prem Kumar R provides expert care for kids from Bagalur, offering gentle pulpectomies, cavity prevention, and gentle management for dental apprehension.",
     crownsAngle: "Dr. RV Roshini delivers digital impression-guided zirconia crowns, dental bridges, and smile makeovers with unmatched durability.",
     faqs: [
       {

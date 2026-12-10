@@ -37,7 +37,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "pediatric-dental-care-guide-yelahanka",
     title: "Pediatric Dental Care Guide for Yelahanka Parents",
-    excerpt: "Pediatric dental care in Yelahanka by Dr. Prem Kumar R (MDS). Preventive child dental care, painless fillings & habit guidance. Open 7 days till 9 PM.",
+    excerpt: "Pediatric dental care in Yelahanka by Dr. Prem Kumar R (MDS). Preventive child dental care, gentle fillings & habit guidance. Open 7 days till 9 PM.",
     category: "Children Dentistry",
     datePublished: "2026-01-10",
     dateModified: "2026-07-01",

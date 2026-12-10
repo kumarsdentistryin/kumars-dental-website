@@ -3,7 +3,6 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import SiteShell from "@/components/SiteShell";
 import JsonLd from "@/components/JsonLd";
-import LiveReviewMarquee from "@/components/LiveReviewMarquee";
 import QuickCallbackForm from "@/components/QuickCallbackForm";
 import DiwaliHighlightBox from "@/components/DiwaliHighlightBox";
 import { SITE, SITE_URL, whatsappBookingUrl } from "@/lib/site";
@@ -14,7 +13,7 @@ import { locations } from "@/lib/locations";
 export const metadata: Metadata = {
   title: "Specialist Dental Clinic in Bangalore | Kumar's Microscopic Dental Care | Yelahanka",
   description:
-    "Specialist dental clinic in Bangalore (Attur Main Road / Yelahanka New Town). Dr. Prem Kumar R (KSDC 47094 A) for pediatric dentistry & painless microscopic RCT; Dr. RV Roshini for dental implants, crowns & smile design. Call +91 81972 80019.",
+    "Specialist dental clinic in Bangalore (Attur Main Road / Yelahanka New Town). Dr. Prem Kumar R (KSDC 47094 A) for pediatric dentistry & gentle microscopic RCT; Dr. RV Roshini for dental implants, crowns & smile design. Call +91 81972 80019.",
   alternates: { canonical: SITE_URL },
 };
 
@@ -68,7 +67,7 @@ export default function Home() {
 
               {/* Refined Subtitle */}
               <p className="text-base sm:text-lg text-[#354A42] leading-relaxed max-w-2xl font-normal">
-                University-trained specialists bringing 25x surgical magnification, painless computerized anesthesia, and 3D digital smile scanning to North Bengaluru families.
+                University-trained specialists bringing 25x surgical magnification, gentle computerized anesthesia, and 3D digital smile scanning to North Bengaluru families.
               </p>
 
               {/* Dual Specialists Card */}
@@ -145,7 +144,7 @@ export default function Home() {
                   <span className="text-[#184E42] font-bold">✓</span> 25x Carl Zeiss Surgical Magnification
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <span className="text-[#184E42] font-bold">✓</span> Painless Computerized Anesthesia
+                  <span className="text-[#184E42] font-bold">✓</span> Gentle Computerized Anesthesia
                 </span>
                 <span className="flex items-center gap-1.5">
                   <span className="text-[#184E42] font-bold">✓</span> iTero® 3D Digital Impressions
@@ -330,9 +329,6 @@ export default function Home() {
                 Smile Design &amp; Veneers
               </Link>
             </div>
-            <p className="text-xs text-[#FAF9F5]/70 italic">
-              * Your first consultation and iTero 3D scan are complimentary.
-            </p>
           </div>
 
           <div className="lg:col-span-6">
@@ -349,19 +345,6 @@ export default function Home() {
           </div>
 
         </div>
-      </section>
-
-      {/* Auto-scrolling Patient Review Marquee */}
-      <section className="bg-[#FAF9F5] py-12 border-b border-[#E5DFC9]">
-        <div className="text-center mb-6">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#A15E39]">
-            Google Verified Experiences
-          </p>
-          <h2 className="font-serif text-2xl sm:text-3xl text-[#123C33] mt-1">
-            Stories from Yelahanka Families
-          </h2>
-        </div>
-        <LiveReviewMarquee />
       </section>
 
       {/* Meet the Doctors Section */}

@@ -213,7 +213,7 @@ export default function VeneersPage() {
           treatmentName="Dental Veneers & Smile Design"
           duration="1–3 visits (Composite: 1 visit; Porcelain: 2–3 visits)"
           sessions="1 to 3 visits"
-          anesthesia="Painless computerized local anesthesia or minimal anesthesia"
+          anesthesia="Gentle computerized local anesthesia or minimal anesthesia"
           recovery="Immediate normal routine; avoid biting hard objects on front teeth"
           successRate="Over 95% 10-year aesthetic survival rate for porcelain veneers"
           leadDoctor="Dr. RV Roshini (MDS Prosthodontist, KSDC Reg. 33149 A)"
@@ -484,9 +484,6 @@ export default function VeneersPage() {
             </h3>
             <p className="text-blue-100 max-w-xl mx-auto text-sm sm:text-base mb-2 leading-relaxed">
               Experience comfortable digital dentistry with our chairside 3D iTero optical scanner.
-            </p>
-            <p className="text-amber-300 font-semibold text-sm sm:text-base mb-6">
-              Your first consultation and iTero 3D scan are complimentary.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3">

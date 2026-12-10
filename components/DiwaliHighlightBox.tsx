@@ -9,7 +9,7 @@ interface DiwaliHighlightBoxProps {
 
 export default function DiwaliHighlightBox({
   className = "",
-  expiryIso = "2026-11-30T23:59:59+05:30",
+  expiryIso = "2027-01-15T23:59:59+05:30",
 }: DiwaliHighlightBoxProps) {
   const [isActive, setIsActive] = useState(false);
 
@@ -29,7 +29,7 @@ export default function DiwaliHighlightBox({
 
   const waUrl =
     "https://wa.me/918197280019?text=" +
-    encodeURIComponent("Hi, I'd like to book the Diwali family dental check-up");
+    encodeURIComponent("Hi, I'd like to book a Christmas & New Year family dental check-up");
 
   return (
     <div
@@ -38,14 +38,14 @@ export default function DiwaliHighlightBox({
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
         <div className="flex items-start gap-3">
           <span className="text-2xl shrink-0 mt-0.5" aria-hidden="true">
-            🪔
+            🎄
           </span>
           <div>
             <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100/80 border border-amber-300 text-amber-900 text-[11px] font-bold uppercase tracking-wider mb-1">
-              Festive Care Notice
+              Holiday &amp; New Year Care
             </div>
             <p className="text-sm sm:text-base font-semibold text-[#184E42] leading-snug">
-              Diwali Family Dental Check-up – complimentary consultation for all ages till Nov 30.
+              Christmas &amp; New Year Family Dental Check-ups – Holiday &amp; school-break slots till Jan 15.
             </p>
             <p className="text-xs sm:text-sm text-[#4E6258] mt-0.5">
               Open 10 AM–9 PM, all 7 days on Attur Main Road, Yelahanka New Town.

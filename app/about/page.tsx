@@ -19,7 +19,7 @@ const highlights = [
   },
   {
     title: "Pediatric & Preventive Dentistry",
-    desc: "Dr. Prem Kumar R (MDS Paedodontics) leads child dental care with gentle behavioral guidance and computerized painless anesthesia.",
+    desc: "Dr. Prem Kumar R (MDS Paedodontics) leads child dental care with gentle behavioral guidance and computerized gentle anesthesia.",
   },
   {
     title: "Crowns, Implants & Prosthetics",
@@ -69,7 +69,7 @@ export default function AboutPage() {
                 Bringing Hospital-Grade Precision to a Relaxed Neighborhood Clinic
               </h2>
               <p className="text-sm sm:text-base text-[#354A42] leading-relaxed">
-                Founded with a commitment to evidence-based dental excellence, Kumar&apos;s Microscopic Dental Care eliminates the compromise between generic dental clinics and distant, crowded hospital setups. Our practice at No.12, Attur Main Road is equipped with stereoscopic surgical microscopes, computerized painless anesthesia delivery, and optical 3D intraoral scanning.
+                Founded with a commitment to evidence-based dental excellence, Kumar&apos;s Microscopic Dental Care eliminates the compromise between generic dental clinics and distant, crowded hospital setups. Our practice at No.12, Attur Main Road is equipped with stereoscopic surgical microscopes, computerized gentle anesthesia delivery, and optical 3D intraoral scanning.
               </p>
               <p className="text-sm sm:text-base text-[#354A42] leading-relaxed">
                 Led by university-trained specialists <strong>Dr. Prem Kumar R</strong> (MDS Pediatric &amp; Preventive Dentistry, KSDC Reg. 47094 A) and <strong>Dr. RV Roshini</strong> (MDS Prosthodontics, KSDC Reg. 33149 A), every clinical decision prioritizes long-term biological tooth preservation.

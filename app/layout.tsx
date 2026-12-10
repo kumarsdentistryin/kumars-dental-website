@@ -101,9 +101,27 @@ export default function RootLayout({
   return (
     <html lang="en-IN">
       <head>
+        {/* Google Tag Manager */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TZLXF39X');`,
+          }}
+        />
+        {/* End Google Tag Manager */}
         <JsonLd data={clinicGraphSchema()} />
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable} ${newsreader.variable} font-sans antialiased pb-20 md:pb-0 bg-[#FAF9F5] text-[#1E2923]`}>
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-TZLXF39X"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+            title="Google Tag Manager"
+          />
+        </noscript>
+        {/* End Google Tag Manager (noscript) */}
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-100 focus:bg-white focus:text-[#184E42] focus:px-4 focus:py-2 focus:rounded"
@@ -112,17 +130,6 @@ export default function RootLayout({
         </a>
         <Analytics />
         {children}
-        {gtmId && gtmId !== "GTM-XXXXXXX" && (
-          <noscript>
-            <iframe
-              src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
-              height="0"
-              width="0"
-              className="hidden"
-              title="Google Tag Manager"
-            />
-          </noscript>
-        )}
         <ChatbotWidget />
         <StickyCtas />
       </body>

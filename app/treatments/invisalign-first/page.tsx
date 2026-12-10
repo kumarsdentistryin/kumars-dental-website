@@ -433,9 +433,6 @@ export default function InvisalignFirstPage() {
             <p className="text-blue-100 max-w-xl mx-auto text-sm sm:text-base mb-2 leading-relaxed">
               Schedule a comfortable 3D optical smile scan and orthodontic growth checkup at our Yelahanka New Town clinic.
             </p>
-            <p className="text-amber-300 font-semibold text-sm sm:text-base mb-6">
-              Your first consultation and iTero 3D scan are complimentary.
-            </p>
 
             <div className="flex flex-wrap justify-center gap-3">
               <a

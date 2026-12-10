@@ -39,8 +39,8 @@ export default function TreatmentQuickFacts({
     : "1–2 visits");
 
   const painText = anesthesia || (isPediatric
-    ? "Child-friendly painless protocol / gentle topical numbing"
-    : "Computerized painless local anaesthesia / comfortable");
+    ? "Child-friendly gentle protocol / gentle topical numbing"
+    : "Computerized gentle local anaesthesia / comfortable");
 
   const recoveryText = recovery || treatment?.recovery || "Immediate to 24–48 hours mild sensitivity";
 

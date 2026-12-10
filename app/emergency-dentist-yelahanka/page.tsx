@@ -99,7 +99,7 @@ export default function EmergencyDentistPage() {
               Rapid Emergency Dental Protocols in Yelahanka New Town
             </h2>
             <p className="text-slate-700 leading-relaxed text-base sm:text-lg">
-              Severe dental pain shouldn&apos;t wait. At Kumar&apos;s Microscopic Dental Care, we reserve emergency slots every day to address acute toothaches, pediatric dental trauma, dislodged crowns, and sudden facial swellings. With 25x surgical microscopy and computer-assisted painless anesthesia, Dr. Prem Kumar R (MDS) and Dr. RV Roshini (MDS) identify and relieve the source of pain immediately.
+              Severe dental pain shouldn&apos;t wait. At Kumar&apos;s Microscopic Dental Care, we reserve emergency slots every day to address acute toothaches, pediatric dental trauma, dislodged crowns, and sudden facial swellings. With 25x surgical microscopy and computer-assisted gentle anesthesia, Dr. Prem Kumar R (MDS) and Dr. RV Roshini (MDS) identify and relieve the source of pain immediately.
             </p>
           </div>
 

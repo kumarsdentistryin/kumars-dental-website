@@ -182,7 +182,7 @@ export default async function TreatmentPage({ params }: Props) {
 
               <Section title="See your smile in 5 minutes with iTero">
                 <p className="text-gray-700 leading-relaxed mb-3">
-                  Say goodbye to messy alginate impression pastes and gag reflexes. With our in-house <strong>iTero® 3D Intraoral Optical Scanner</strong>, we take a painless 3D digital scan of your mouth in under 5 minutes.
+                  Say goodbye to messy alginate impression pastes and gag reflexes. With our in-house <strong>iTero® 3D Intraoral Optical Scanner</strong>, we take a gentle 3D digital scan of your mouth in under 5 minutes.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
                   The built-in Outcome Simulator immediately generates a 3D digital before-and-after simulation on screen—letting you see how your teeth will move and how your finished smile will look before you commit to treatment.
@@ -190,7 +190,7 @@ export default async function TreatmentPage({ params }: Props) {
                 <div className="mt-4 p-4 rounded-xl bg-blue-900 text-white flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div>
                     <p className="font-bold text-sm">Experience Your 3D Smile Preview</p>
-                    <p className="text-xs text-blue-200">Your first consultation and iTero 3D scan are complimentary.</p>
+                    <p className="text-xs text-blue-200">Schedule an iTero 3D digital scan with our MDS specialists.</p>
                   </div>
                   <a
                     href="https://wa.me/918197280019?text=Hi%2C%20I%27d%20like%20to%20book%20an%20Invisalign%20and%20iTero%20scan%20consultation"
@@ -221,7 +221,7 @@ export default async function TreatmentPage({ params }: Props) {
                 <li><Link href="/treatments/crowns" className="text-blue-700 font-semibold underline">Metal-Free Monolithic Zirconia Crowns</Link> for structural restoration of fractured posterior teeth.</li>
               </ul>
               <p className="text-sm text-gray-600 bg-slate-50 p-3 rounded-lg border border-slate-200">
-                Your first consultation and iTero 3D scan are complimentary. Open all 7 days from 10:00 AM to 9:00 PM on Attur Main Road, Yelahanka New Town.
+                Open all 7 days from 10:00 AM to 9:00 PM on Attur Main Road, Yelahanka New Town.
               </p>
             </Section>
           )}

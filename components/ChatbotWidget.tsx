@@ -17,12 +17,12 @@ interface Message {
 const knowledgeBase = [
   {
     triggers: ['pediatric', 'kid', 'child', 'children', 'baby', 'cavity', 'milk tooth', 'toddler', 'school'],
-    answer: "Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Regn 47094 A) is our dedicated kids specialist! He specializes in gentle, painless cavity care, pulpectomy (child root canals), fluoride protection, and sensory-friendly care for anxious kids and children with autism.",
+    answer: "Dr. Prem Kumar R (MDS Pediatric & Preventive Dentistry, KSDC Regn 47094 A) is our dedicated kids specialist! He specializes in gentle, gentle cavity care, pulpectomy (child root canals), fluoride protection, and sensory-friendly care for anxious kids and children with autism.",
     action: { text: "Book Pediatric Consult", href: whatsappBookingUrl("Hi Dr. Prem Kumar, I'd like to consult for pediatric dental care for my child.") },
   },
   {
     triggers: ['rct', 'root canal', 'microscope', 'microscopic', 'pain', 'toothache', 'nerve', 'single sitting'],
-    answer: "Dr. Prem Kumar R performs root canals using up to 25x surgical microscope magnification. This allows visualization of fine, hidden, and calcified canals, saving teeth that others recommend extracting. We provide virtually painless single-sitting RCT.",
+    answer: "Dr. Prem Kumar R performs root canals using up to 25x surgical microscope magnification. This allows visualization of fine, hidden, and calcified canals, saving teeth that others recommend extracting. We provide virtually gentle single-sitting RCT.",
     action: { text: "Book Microscopic RCT", href: whatsappBookingUrl("Hi, I have tooth pain and would like to consult for microscopic RCT.") },
   },
   {

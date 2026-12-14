@@ -25,7 +25,7 @@ export default function Analytics() {
       if (href.startsWith("tel:")) {
         const w = window as any;
         w.dataLayer = w.dataLayer || [];
-        w.dataLayer.push({ event: "click_call" });
+        w.dataLayer.push({ event: "phone_click" });
       } else if (
         href.includes("wa.me") ||
         href.includes("whatsapp.com") ||
@@ -33,7 +33,11 @@ export default function Analytics() {
       ) {
         const w = window as any;
         w.dataLayer = w.dataLayer || [];
-        w.dataLayer.push({ event: "click_whatsapp" });
+        w.dataLayer.push({ event: "whatsapp_click" });
+      } else if (href === "/appointments" || href.startsWith("/appointments?")) {
+        const w = window as any;
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({ event: "booking_click" });
       }
     };
 

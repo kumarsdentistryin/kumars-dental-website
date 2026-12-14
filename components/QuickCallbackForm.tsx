@@ -57,6 +57,11 @@ export default function QuickCallbackForm({
       const win = window as typeof window & { dataLayer?: unknown[] };
       win.dataLayer = win.dataLayer || [];
       win.dataLayer.push({
+        event: 'callback_submit',
+        form_page: currentPath,
+        patient_type: choice,
+      });
+      win.dataLayer.push({
         event: 'quick_callback_submit',
         form_page: currentPath,
         patient_type: choice,

@@ -52,9 +52,14 @@ export default function AppointmentsPage() {
     setLoading(false);
     setSubmitted(true);
 
-    // Push appointment_booking_submit event to dataLayer after booking succeeds
+    // Push booking_click and appointment_booking_submit events to dataLayer after booking succeeds
     if (typeof window !== 'undefined') {
       (window as any).dataLayer = (window as any).dataLayer || [];
+      (window as any).dataLayer.push({
+        event: 'booking_click',
+        site: 'kumarsdentistry.in',
+        treatment: formData.service,
+      });
       (window as any).dataLayer.push({
         event: 'appointment_booking_submit',
         site: 'kumarsdentistry.in',

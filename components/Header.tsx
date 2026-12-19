@@ -60,6 +60,7 @@ export default function Header() {
           ))}
           <li>
             <Link
+              id="header-book-visit-desktop"
               href="/appointments"
               onClick={() => trackAppointmentClick()}
               className="bg-[#184E42] hover:bg-[#123C33] text-[#F3EFE6] px-4 py-2 rounded-full font-semibold transition-all shadow-xs text-xs whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-[#184E42]"
@@ -72,6 +73,7 @@ export default function Header() {
         {/* Mobile menu button */}
         <div className="xl:hidden flex items-center gap-2">
           <Link
+            id="header-book-visit-mobile"
             href="/appointments"
             onClick={() => trackAppointmentClick()}
             className="bg-[#184E42] text-[#F3EFE6] px-3.5 py-1.5 rounded-full font-medium text-xs shadow-xs"
@@ -110,6 +112,7 @@ export default function Header() {
           ))}
           <div className="pt-2">
             <Link
+              id="header-book-visit-drawer"
               href="/appointments"
               onClick={() => {
                 setIsOpen(false);

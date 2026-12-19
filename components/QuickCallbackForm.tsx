@@ -36,7 +36,6 @@ export default function QuickCallbackForm({
 
     setLoading(true);
     trackFormSubmission('quick_callback');
-    trackWhatsAppClick();
     reportCallbackConversion();
 
     const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
@@ -211,6 +210,7 @@ export default function QuickCallbackForm({
           {/* Big button */}
           <div>
             <button
+              id="quick-callback-submit"
               type="submit"
               disabled={loading}
               className="w-full bg-red-600 hover:bg-red-700 active:bg-red-800 disabled:opacity-60 text-white font-bold py-3.5 px-6 rounded-xl transition text-base shadow-md cursor-pointer flex items-center justify-center gap-2"

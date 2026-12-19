@@ -27,18 +27,20 @@ export const reportCallbackConversion = (url?: string) => {
         window.location.href = url;
       }
     };
+    window.dataLayer = window.dataLayer || [];
     if (window.gtag) {
       window.gtag('event', 'conversion', {
         send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
         event_callback: callback,
       });
+    } else {
+      window.dataLayer.push({
+        event: 'conversion',
+        send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
+        conversion_type: 'callback_request',
+      });
+      callback();
     }
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'conversion',
-      send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
-      conversion_type: 'callback_request',
-    });
   }
   return false;
 };
@@ -54,18 +56,20 @@ export const reportBookingConversion = (url?: string) => {
         window.location.href = url;
       }
     };
+    window.dataLayer = window.dataLayer || [];
     if (window.gtag) {
       window.gtag('event', 'conversion', {
         send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
         event_callback: callback,
       });
+    } else {
+      window.dataLayer.push({
+        event: 'conversion',
+        send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
+        conversion_type: 'appointment_booking',
+      });
+      callback();
     }
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'conversion',
-      send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
-      conversion_type: 'appointment_booking',
-    });
   }
   return false;
 };
@@ -112,19 +116,6 @@ export const trackAppointmentClick = () => {
     category: 'appointment',
     label: 'Book Appointment Button',
   });
-  if (typeof window !== 'undefined') {
-    if (window.gtag) {
-      window.gtag('event', 'ads_conversion_Submit_lead_form_1', {
-        event_category: 'appointment',
-        event_label: 'Book Appointment Click',
-      });
-    }
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'ads_conversion_Submit_lead_form_1',
-      conversion_type: 'appointment_click',
-    });
-  }
 };
 
 export const trackPhoneClick = () => {
@@ -133,13 +124,6 @@ export const trackPhoneClick = () => {
     category: 'contact',
     label: 'Phone Number Click',
   });
-  if (typeof window !== 'undefined') {
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'phone_call_click',
-      contact_method: 'phone',
-    });
-  }
 };
 
 export const trackWhatsAppClick = () => {
@@ -148,28 +132,6 @@ export const trackWhatsAppClick = () => {
     category: 'contact',
     label: 'WhatsApp Click',
   });
-  if (typeof window !== 'undefined') {
-    if (window.gtag) {
-      window.gtag('event', 'whatsapp_chat_click', {
-        event_category: 'contact',
-        event_label: 'WhatsApp Appointment Lead',
-      });
-      window.gtag('event', 'ads_conversion_Submit_lead_form_1', {
-        event_category: 'lead',
-        event_label: 'WhatsApp Booking Lead',
-      });
-    }
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'whatsapp_chat_click',
-      event_category: 'lead',
-      conversion_type: 'whatsapp',
-    });
-    window.dataLayer.push({
-      event: 'ads_conversion_Submit_lead_form_1',
-      conversion_type: 'whatsapp_lead',
-    });
-  }
 };
 
 export const trackBlogView = (title: string) => {
@@ -187,12 +149,8 @@ export const trackFormSubmission = (formName: string) => {
     label: formName,
   });
   if (typeof window !== 'undefined') {
-    if (window.gtag) {
+    if (window.gtag && GA_MEASUREMENT_ID) {
       window.gtag('event', 'generate_lead', {
-        event_category: 'form',
-        event_label: formName,
-      });
-      window.gtag('event', 'ads_conversion_Submit_lead_form_1', {
         event_category: 'form',
         event_label: formName,
       });
@@ -200,10 +158,6 @@ export const trackFormSubmission = (formName: string) => {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
       event: 'generate_lead',
-      form_name: formName,
-    });
-    window.dataLayer.push({
-      event: 'ads_conversion_Submit_lead_form_1',
       form_name: formName,
     });
   }

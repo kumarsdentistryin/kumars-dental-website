@@ -37,7 +37,6 @@ export default function AppointmentsPage() {
     }
     setLoading(true);
     trackFormSubmission('appointment_whatsapp');
-    trackWhatsAppClick();
     reportBookingConversion();
 
     const message =
@@ -253,6 +252,7 @@ export default function AppointmentsPage() {
                   </div>
 
                   <button
+                    id="appointment-booking-submit"
                     type="submit"
                     disabled={loading}
                     className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-lg transition text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-red-600 cursor-pointer"

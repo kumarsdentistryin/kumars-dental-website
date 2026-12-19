@@ -20,17 +20,6 @@ function getWhatsappText(pathname: string): string {
   return "Hi, I'd like to book an appointment at Kumar's Dental Care.";
 }
 
-function pushDataLayer(eventName: string, pathname: string) {
-  if (typeof window !== "undefined") {
-    (window as typeof window & { dataLayer: unknown[] }).dataLayer =
-      (window as typeof window & { dataLayer: unknown[] }).dataLayer || [];
-    (window as typeof window & { dataLayer: unknown[] }).dataLayer.push({
-      event: eventName,
-      page_path: pathname,
-    });
-  }
-}
-
 export default function StickyCtas() {
   const pathname = usePathname();
   const waText = getWhatsappText(pathname);
@@ -39,12 +28,10 @@ export default function StickyCtas() {
 
   function handleCall() {
     trackPhoneClick();
-    pushDataLayer("phone_click", pathname);
   }
 
   function handleWhatsApp() {
     trackWhatsAppClick();
-    pushDataLayer("whatsapp_click", pathname);
   }
 
   return (

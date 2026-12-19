@@ -4,17 +4,13 @@ import { useEffect } from "react";
 import Script from "next/script";
 import { GA_MEASUREMENT_ID } from "@/lib/gtag";
 
-const GTM_ID =
-  process.env.NEXT_PUBLIC_GTM_ID &&
-  process.env.NEXT_PUBLIC_GTM_ID !== "GTM-XXXXXXX"
-    ? process.env.NEXT_PUBLIC_GTM_ID
-    : "";
-
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "";
 
 /**
- * Loads GA4 (gtag) and optional GTM / Clarity.
- * Adds sitewide delegated listeners for tel: (click_call) and wa.me (click_whatsapp).
+ * Loads GA4 (gtag) + Google Ads config and optional Clarity.
+ * GTM (GTM-TZLXF39X) is loaded once in app/layout.tsx (<head> + <noscript>).
+ * Adds sitewide delegated listeners for tel: (phone_click), WhatsApp (whatsapp_click),
+ * and /appointments links (booking_click).
  */
 export default function Analytics() {
   useEffect(() => {
@@ -22,22 +18,36 @@ export default function Analytics() {
       const target = (e.target as HTMLElement)?.closest("a");
       if (!target) return;
       const href = target.getAttribute("href") || "";
+      const w = window as typeof window & { dataLayer?: Record<string, unknown>[] };
+      w.dataLayer = w.dataLayer || [];
+
       if (href.startsWith("tel:")) {
-        const w = window as any;
-        w.dataLayer = w.dataLayer || [];
-        w.dataLayer.push({ event: "phone_click" });
+        w.dataLayer.push({
+          event: "phone_click",
+          link_url: href,
+          link_id: target.id || undefined,
+        });
       } else if (
         href.includes("wa.me") ||
         href.includes("whatsapp.com") ||
         href.includes("api.whatsapp.com")
       ) {
-        const w = window as any;
-        w.dataLayer = w.dataLayer || [];
-        w.dataLayer.push({ event: "whatsapp_click" });
-      } else if (href === "/appointments" || href.startsWith("/appointments?")) {
-        const w = window as any;
-        w.dataLayer = w.dataLayer || [];
-        w.dataLayer.push({ event: "booking_click" });
+        w.dataLayer.push({
+          event: "whatsapp_click",
+          link_url: href,
+          link_id: target.id || undefined,
+        });
+      } else if (
+        href === "/appointments" ||
+        href === "/appointments/" ||
+        href.startsWith("/appointments?") ||
+        href.includes("kumarsdentistry.in/appointments")
+      ) {
+        w.dataLayer.push({
+          event: "booking_click",
+          link_url: href,
+          link_id: target.id || undefined,
+        });
       }
     };
 

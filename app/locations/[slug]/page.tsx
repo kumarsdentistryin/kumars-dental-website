@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import SiteShell from "@/components/SiteShell";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
+import QuickCallbackForm from "@/components/QuickCallbackForm";
 import { SITE, SITE_URL, whatsappBookingUrl } from "@/lib/site";
 import { getLocation, getAllLocationSlugs, locations } from "@/lib/locations";
 import {
@@ -109,9 +110,32 @@ export default async function LocationPage({ params }: Props) {
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#123C33] mb-4 tracking-tight">
             Dental care for families in {location.name}
           </h1>
-          <p className="text-base sm:text-lg text-[#354A42] leading-relaxed">
-            Specialist dental clinic at No. 12, Attur Main Road, Yelahanka New Town — MDS specialists in microscope-assisted root canals, pediatric dentistry, and clear aligners.
+          <p className="text-base sm:text-lg text-[#354A42] leading-relaxed mb-5">
+            Specialist dental clinic at No. 12, Attur Main Road, Yelahanka New Town · Open 10 AM–9 PM Daily (Including Sundays). Led by Dr. Prem Kumar R (MDS Pediatric &amp; Microscopic RCT) and Dr. RV Roshini (MDS Prosthodontist – Implants, Crowns &amp; Invisalign).
           </p>
+          <div className="flex flex-wrap gap-3 mb-6">
+            <a
+              href={`tel:${SITE.phones.primaryTel}`}
+              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#184E42] hover:bg-[#123C33] text-white font-semibold text-sm transition shadow-xs"
+            >
+              Call {SITE.phones.primary}
+            </a>
+            <a
+              href={whatsappBookingUrl(`Hi, I'm from ${location.name} and would like to book a dental consultation.`)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-xs"
+            >
+              WhatsApp Us
+            </a>
+            <Link
+              href="/appointments"
+              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#FAF9F5] hover:bg-[#EAE5D8] text-[#184E42] border border-[#184E42]/30 font-semibold text-sm transition"
+            >
+              Book Appointment
+            </Link>
+          </div>
+          <QuickCallbackForm defaultChoice="For me" />
         </div>
       </section>
 

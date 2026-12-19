@@ -86,12 +86,12 @@ export default async function DoctorPage({ params }: Props) {
                 Explore Dr. Prem Kumar R&apos;s academic background, clinical philosophy, and microscopic research.
               </p>
             </div>
-            <a
-              href="https://drpremkumar.in/"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-blue-600 text-white font-medium text-sm hover:bg-blue-700 transition-colors shrink-0 shadow-xs"
+            <Link
+              href="/appointments"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#184E42] text-white font-medium text-sm hover:bg-[#123C33] transition-colors shrink-0 shadow-xs"
             >
-              About the Doctor →
-            </a>
+              Book Consultation →
+            </Link>
           </div>
         )}
 

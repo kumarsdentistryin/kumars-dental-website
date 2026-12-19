@@ -2,15 +2,20 @@
 
 import { useEffect } from "react";
 import Script from "next/script";
-import { GA_MEASUREMENT_ID } from "@/lib/gtag";
+import {
+  GA_MEASUREMENT_ID,
+  GOOGLE_ADS_ID,
+  GOOGLE_ADS_CONVERSIONS,
+  reportAdsConversion,
+} from "@/lib/gtag";
 
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "";
 
 /**
- * Loads GA4 (gtag) + Google Ads config and optional Clarity.
- * GTM (GTM-TZLXF39X) is loaded once in app/layout.tsx (<head> + <noscript>).
- * Adds sitewide delegated listeners for tel: (phone_click), WhatsApp (whatsapp_click),
- * and /appointments links (booking_click).
+ * Initializes Google tag (AW-16934662625 + GA4) cleanly on every page alongside
+ * GTM-TZLXF39X (loaded once in app/layout.tsx), plus optional Clarity.
+ * Adds a single sitewide delegated click listener for all 4 Google Ads conversions
+ * with transport_type: 'beacon' and 300ms navigation fallback on tel:/wa.me links.
  */
 export default function Analytics() {
   useEffect(() => {
@@ -18,12 +23,10 @@ export default function Analytics() {
       const target = (e.target as HTMLElement)?.closest("a");
       if (!target) return;
       const href = target.getAttribute("href") || "";
-      const w = window as typeof window & { dataLayer?: Record<string, unknown>[] };
-      w.dataLayer = w.dataLayer || [];
 
       if (href.startsWith("tel:")) {
-        w.dataLayer.push({
-          event: "phone_click",
+        e.preventDefault();
+        reportAdsConversion(GOOGLE_ADS_CONVERSIONS.PHONE_CALL, href, "phone_click", {
           link_url: href,
           link_id: target.id || undefined,
         });
@@ -32,19 +35,24 @@ export default function Analytics() {
         href.includes("whatsapp.com") ||
         href.includes("api.whatsapp.com")
       ) {
-        w.dataLayer.push({
-          event: "whatsapp_click",
-          link_url: href,
-          link_id: target.id || undefined,
-        });
+        const isNewTab = target.getAttribute("target") === "_blank";
+        if (!isNewTab) e.preventDefault();
+        reportAdsConversion(
+          GOOGLE_ADS_CONVERSIONS.WHATSAPP,
+          isNewTab ? undefined : href,
+          "whatsapp_click",
+          {
+            link_url: href,
+            link_id: target.id || undefined,
+          }
+        );
       } else if (
         href === "/appointments" ||
         href === "/appointments/" ||
         href.startsWith("/appointments?") ||
         href.includes("kumarsdentistry.in/appointments")
       ) {
-        w.dataLayer.push({
-          event: "booking_click",
+        reportAdsConversion(GOOGLE_ADS_CONVERSIONS.BOOKING, undefined, "booking_click", {
           link_url: href,
           link_id: target.id || undefined,
         });
@@ -55,50 +63,52 @@ export default function Analytics() {
     return () => document.removeEventListener("click", handleClick);
   }, []);
 
+  const primaryGtagId = GA_MEASUREMENT_ID || GOOGLE_ADS_ID;
+
   return (
     <>
-      {GA_MEASUREMENT_ID ? (
-        <>
-          <Script
-            id="ga4-gtag-src"
-            src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-            strategy="afterInteractive"
-          />
-          <Script id="ga4-gtag-init" strategy="afterInteractive">
-            {`
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){window.dataLayer.push(arguments);}
-              window.gtag = gtag;
-              gtag('js', new Date());
-              gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: true });
-              gtag('config', 'AW-16934662625');
+      <Script
+        id="ga4-gtag-src"
+        src={`https://www.googletagmanager.com/gtag/js?id=${primaryGtagId}`}
+        strategy="afterInteractive"
+      />
+      <Script id="ga4-gtag-init" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+          gtag('js', new Date());
+          ${GA_MEASUREMENT_ID ? `gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: true });` : ""}
+          gtag('config', '${GOOGLE_ADS_ID}');
 
-              // Expose Google Ads conversion functions globally
-              window.gtag_report_callback_conversion = function(url) {
-                var callback = function () {
-                  if (typeof(url) != 'undefined' && url) { window.location = url; }
-                };
-                gtag('event', 'conversion', {
-                  'send_to': 'AW-16934662625/8-IACOnTjrAdEOHjiYs_',
-                  'event_callback': callback
-                });
-                return false;
-              };
+          window.gtag_report_callback_conversion = function(url) {
+            var done = false;
+            var callback = function () {
+              if (!done && typeof(url) !== 'undefined' && url) { done = true; window.location = url; }
+            };
+            gtag('event', 'conversion', {
+              'send_to': '${GOOGLE_ADS_CONVERSIONS.CALLBACK}',
+              'transport_type': 'beacon',
+              'event_callback': callback
+            });
+            if (url) setTimeout(callback, 300);
+            return false;
+          };
 
-              window.gtag_report_booking_conversion = function(url) {
-                var callback = function () {
-                  if (typeof(url) != 'undefined' && url) { window.location = url; }
-                };
-                gtag('event', 'conversion', {
-                  'send_to': 'AW-16934662625/FxddCODT7KcdEOHjiYs_',
-                  'event_callback': callback
-                });
-                return false;
-              };
-            `}
-          </Script>
-        </>
-      ) : null}
+          window.gtag_report_booking_conversion = function(url) {
+            var done = false;
+            var callback = function () {
+              if (!done && typeof(url) !== 'undefined' && url) { done = true; window.location = url; }
+            };
+            gtag('event', 'conversion', {
+              'send_to': '${GOOGLE_ADS_CONVERSIONS.BOOKING}',
+              'transport_type': 'beacon',
+              'event_callback': callback
+            });
+            if (url) setTimeout(callback, 300);
+            return false;
+          };
+        `}
+      </Script>
 
       {CLARITY_ID ? (
         <Script id="clarity-init" strategy="lazyOnload">

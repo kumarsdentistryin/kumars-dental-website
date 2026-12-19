@@ -9,70 +9,78 @@ export const GA_MEASUREMENT_ID =
 export const GOOGLE_ADS_ID =
   process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || 'AW-16934662625';
 
-// Google Ads Conversion Labels
+// Google Ads Conversion Labels (AW-16934662625)
 export const GOOGLE_ADS_CONVERSIONS = {
   CALLBACK: 'AW-16934662625/8-IACOnTjrAdEOHjiYs_',
   BOOKING: 'AW-16934662625/FxddCODT7KcdEOHjiYs_',
-  LEGACY_DEFAULT: 'AW-16934662625/8-IACOnTjrAdEOHjiYs_',
+  PHONE_CALL: 'AW-16934662625/4IZFCK_d76cdEOHjiYs_',
+  WHATSAPP: 'AW-16934662625/dX4FCKzd76cdEOHjiYs_',
 };
 
 /**
- * Google Ads Callback Conversion Reporter
- * Matches: gtag_report_callback_conversion(url)
+ * Shared Google Ads conversion helper.
+ * Fires gtag('event', 'conversion', { send_to, transport_type: 'beacon' })
+ * with an optional 300ms fallback callback before navigating on tel:/wa.me links.
  */
-export const reportCallbackConversion = (url?: string) => {
-  if (typeof window !== 'undefined') {
-    const callback = () => {
-      if (typeof url !== 'undefined' && url) {
-        window.location.href = url;
-      }
-    };
-    window.dataLayer = window.dataLayer || [];
-    if (window.gtag) {
-      window.gtag('event', 'conversion', {
-        send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
-        event_callback: callback,
-      });
-    } else {
-      window.dataLayer.push({
-        event: 'conversion',
-        send_to: GOOGLE_ADS_CONVERSIONS.CALLBACK,
-        conversion_type: 'callback_request',
-      });
-      callback();
-    }
+export const reportAdsConversion = (
+  sendTo: string,
+  url?: string,
+  eventName?: string,
+  extraParams?: Record<string, unknown>
+) => {
+  if (typeof window === 'undefined') return false;
+
+  let navigated = false;
+  const navigate = () => {
+    if (navigated || !url) return;
+    navigated = true;
+    window.location.href = url;
+  };
+
+  window.dataLayer = window.dataLayer || [];
+  if (eventName) {
+    window.dataLayer.push({
+      event: eventName,
+      ...extraParams,
+    });
   }
+
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', 'conversion', {
+      send_to: sendTo,
+      transport_type: 'beacon',
+      ...(url ? { event_callback: navigate } : {}),
+    });
+  } else {
+    window.dataLayer.push({
+      event: 'conversion',
+      send_to: sendTo,
+      transport_type: 'beacon',
+    });
+  }
+
+  if (url) {
+    window.setTimeout(navigate, 300);
+  }
+
   return false;
 };
 
-/**
- * Google Ads Booking Conversion Reporter
- * Matches: gtag_report_booking_conversion(url)
- */
-export const reportBookingConversion = (url?: string) => {
-  if (typeof window !== 'undefined') {
-    const callback = () => {
-      if (typeof url !== 'undefined' && url) {
-        window.location.href = url;
-      }
-    };
-    window.dataLayer = window.dataLayer || [];
-    if (window.gtag) {
-      window.gtag('event', 'conversion', {
-        send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
-        event_callback: callback,
-      });
-    } else {
-      window.dataLayer.push({
-        event: 'conversion',
-        send_to: GOOGLE_ADS_CONVERSIONS.BOOKING,
-        conversion_type: 'appointment_booking',
-      });
-      callback();
-    }
-  }
-  return false;
-};
+/** Quick Callback form submit conversion */
+export const reportCallbackConversion = (url?: string) =>
+  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.CALLBACK, url);
+
+/** Appointment Booking CTA click / booking submit conversion */
+export const reportBookingConversion = (url?: string) =>
+  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.BOOKING, url);
+
+/** tel:+918197280019 click conversion */
+export const reportPhoneConversion = (url?: string) =>
+  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.PHONE_CALL, url);
+
+/** wa.me/918197280019 click conversion */
+export const reportWhatsAppConversion = (url?: string) =>
+  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.WHATSAPP, url);
 
 export const pageview = (url: string) => {
   if (typeof window !== 'undefined' && window.gtag && GA_MEASUREMENT_ID) {

@@ -66,13 +66,108 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/root-canal-treatment",
+        destination: "/treatments/root-canal-treatment",
+        permanent: true,
+      },
+      {
+        source: "/dental-implants",
+        destination: "/treatments/dental-implants",
+        permanent: true,
+      },
+      {
+        source: "/children-dentistry",
+        destination: "/treatments/children-dentistry",
+        permanent: true,
+      },
+      {
         source: "/invisalign",
         destination: "/treatments/invisible-aligners",
         permanent: true,
       },
       {
+        source: "/aligners",
+        destination: "/treatments/invisible-aligners",
+        permanent: true,
+      },
+      {
+        source: "/invisible-aligners",
+        destination: "/treatments/invisible-aligners",
+        permanent: true,
+      },
+      {
+        source: "/braces",
+        destination: "/treatments/metal-braces",
+        permanent: true,
+      },
+      {
+        source: "/crowns",
+        destination: "/treatments/crowns",
+        permanent: true,
+      },
+      {
+        source: "/bridges",
+        destination: "/treatments/bridges",
+        permanent: true,
+      },
+      {
+        source: "/dentures",
+        destination: "/treatments/dentures",
+        permanent: true,
+      },
+      {
         source: "/veneers",
         destination: "/treatments/veneers",
+        permanent: true,
+      },
+      {
+        source: "/dental-veneers",
+        destination: "/treatments/veneers",
+        permanent: true,
+      },
+      {
+        source: "/itero",
+        destination: "/treatments/itero-3d-scanner",
+        permanent: true,
+      },
+      {
+        source: "/itero-3d-scanner",
+        destination: "/treatments/itero-3d-scanner",
+        permanent: true,
+      },
+      {
+        source: "/smile-designing",
+        destination: "/treatments/smile-designing",
+        permanent: true,
+      },
+      {
+        source: "/teeth-cleaning",
+        destination: "/treatments/teeth-cleaning",
+        permanent: true,
+      },
+      {
+        source: "/wisdom-tooth-removal",
+        destination: "/treatments/wisdom-tooth-removal",
+        permanent: true,
+      },
+      {
+        source: "/laser-dentistry",
+        destination: "/treatments/laser-dentistry",
+        permanent: true,
+      },
+      {
+        source: "/microscopic-dentistry",
+        destination: "/treatments/microscopic-dentistry",
+        permanent: true,
+      },
+      {
+        source: "/cosmetic-dentistry",
+        destination: "/treatments/cosmetic-dentistry",
+        permanent: true,
+      },
+      {
+        source: "/emergency-dentistry",
+        destination: "/treatments/emergency-dentistry",
         permanent: true,
       },
     ];

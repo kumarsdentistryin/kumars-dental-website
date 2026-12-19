@@ -36,35 +36,33 @@ export default function AppointmentsPage() {
       return;
     }
     setLoading(true);
-    trackFormSubmission('appointment_whatsapp');
+
+    // Fire conversion + clean non-PII event BEFORE WhatsApp redirect so it cannot be lost
+    trackFormSubmission('appointment_booking');
     reportBookingConversion();
+
+    if (typeof window !== 'undefined') {
+      const win = window as typeof window & { dataLayer?: Record<string, unknown>[] };
+      win.dataLayer = win.dataLayer || [];
+      win.dataLayer.push({
+        event: 'appointment_booking_click',
+        page_path: '/appointments',
+        form_location: 'appointments_page',
+        treatment_interest: formData.service || 'unspecified',
+      });
+    }
 
     const message =
       `*New Appointment Request*%0A%0A` +
       `Name: ${encodeURIComponent(formData.name)}%0A` +
       `Phone: ${encodeURIComponent(formData.phone)}%0A` +
-      `Date: ${encodeURIComponent(formData.date)}%0A` +
-      `Time: ${encodeURIComponent(formData.time)}%0A` +
+      (formData.date ? `Date: ${encodeURIComponent(formData.date)}%0A` : '') +
+      (formData.time ? `Time: ${encodeURIComponent(formData.time)}%0A` : '') +
       `Service: ${encodeURIComponent(formData.service)}`;
 
     window.open(`https://wa.me/918197280019?text=${message}`, '_blank');
     setLoading(false);
     setSubmitted(true);
-
-    // Push booking_click and appointment_booking_submit events to dataLayer after booking succeeds
-    if (typeof window !== 'undefined') {
-      (window as any).dataLayer = (window as any).dataLayer || [];
-      (window as any).dataLayer.push({
-        event: 'booking_click',
-        site: 'kumarsdentistry.in',
-        treatment: formData.service,
-      });
-      (window as any).dataLayer.push({
-        event: 'appointment_booking_submit',
-        site: 'kumarsdentistry.in',
-        treatment: formData.service,
-      });
-    }
   };
 
   return (
@@ -187,7 +185,7 @@ export default function AppointmentsPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
                     <div>
                       <label htmlFor="date" className="block text-xs font-bold text-gray-700 mb-1">
-                        Date *
+                        Date (optional)
                       </label>
                       <input
                         id="date"
@@ -195,21 +193,19 @@ export default function AppointmentsPage() {
                         name="date"
                         value={formData.date}
                         onChange={handleChange}
-                        required
                         min={new Date().toISOString().split('T')[0]}
                         className="w-full px-3 py-2 text-sm border-2 border-gray-300 rounded-lg focus:border-red-500 focus:outline-none text-gray-900 bg-white"
                       />
                     </div>
                     <div>
                       <label htmlFor="time" className="block text-xs font-bold text-gray-700 mb-1">
-                        Time *
+                        Time (optional)
                       </label>
                       <select
                         id="time"
                         name="time"
                         value={formData.time}
                         onChange={handleChange}
-                        required
                         className="w-full px-3 py-2 text-sm border-2 border-gray-300 rounded-lg focus:border-red-500 focus:outline-none text-gray-900 bg-white"
                       >
                         <option value="">Select time</option>

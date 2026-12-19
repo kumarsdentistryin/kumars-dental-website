@@ -35,11 +35,23 @@ export default function QuickCallbackForm({
     }
 
     setLoading(true);
+    const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
+    const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+
+    // Fire conversion + clean non-PII event BEFORE WhatsApp redirect so it cannot be lost
     trackFormSubmission('quick_callback');
     reportCallbackConversion();
 
-    const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
-    const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
+    if (typeof window !== 'undefined') {
+      const win = window as typeof window & { dataLayer?: Record<string, unknown>[] };
+      win.dataLayer = win.dataLayer || [];
+      win.dataLayer.push({
+        event: 'quick_callback_request',
+        page_path: currentPath,
+        form_location: 'quick_callback_form',
+        treatment_interest: choice,
+      });
+    }
 
     const message =
       `*Quick Call-Back Request (10-min)*%0A%0A` +
@@ -51,21 +63,6 @@ export default function QuickCallbackForm({
     window.open(`https://wa.me/918197280019?text=${message}`, '_blank');
     setLoading(false);
     setSubmitted(true);
-
-    if (typeof window !== 'undefined') {
-      const win = window as typeof window & { dataLayer?: unknown[] };
-      win.dataLayer = win.dataLayer || [];
-      win.dataLayer.push({
-        event: 'callback_submit',
-        form_page: currentPath,
-        patient_type: choice,
-      });
-      win.dataLayer.push({
-        event: 'quick_callback_submit',
-        form_page: currentPath,
-        patient_type: choice,
-      });
-    }
   };
 
   if (spamBlocked) {

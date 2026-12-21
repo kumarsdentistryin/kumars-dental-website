@@ -5,7 +5,6 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { SITE, whatsappBookingUrl } from '@/lib/site';
-import { reportBookingConversion } from '@/lib/gtag';
 
 export default function AppointmentsPage() {
   const [formData, setFormData] = useState({
@@ -78,8 +77,7 @@ export default function AppointmentsPage() {
         return;
       }
 
-      // Real lead saved/emailed successfully -> fire booking conversion ONCE (zero PII)
-      reportBookingConversion();
+      // Real lead saved/emailed successfully -> push matching GTM dataLayer event ONCE (zero PII)
       if (typeof window !== 'undefined') {
         const win = window as typeof window & { dataLayer?: Record<string, unknown>[] };
         win.dataLayer = win.dataLayer || [];

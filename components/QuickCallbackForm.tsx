@@ -1,7 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import { reportCallbackConversion } from '@/lib/gtag';
 
 interface QuickCallbackFormProps {
   defaultChoice?: 'For my child' | 'For me';
@@ -70,8 +69,7 @@ export default function QuickCallbackForm({
         return;
       }
 
-      // Real lead saved/emailed successfully -> fire conversion + matching GTM dataLayer event ONCE (zero PII)
-      reportCallbackConversion();
+      // Real lead saved/emailed successfully -> push matching GTM dataLayer event ONCE (zero PII)
       if (typeof window !== 'undefined') {
         const win = window as typeof window & { dataLayer?: Record<string, unknown>[] };
         win.dataLayer = win.dataLayer || [];

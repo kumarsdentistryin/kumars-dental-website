@@ -22,7 +22,6 @@ export function clinicGraphSchema() {
         image: "[[FILL: absolute URL of a real clinic exterior/reception photo]]",
         telephone: "+918197280019",
         email: "kumarsdentistry.in@gmail.com",
-        priceRange: "[[FILL: e.g. ₹₹ — owner to confirm]]",
         address: {
           "@type": "PostalAddress",
           streetAddress: "No.12, 1st Floor, Attur Main Road, Attur Layout",

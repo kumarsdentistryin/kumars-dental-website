@@ -82,6 +82,28 @@ export default function KidsDentistPage() {
           <p className="mt-3 text-base sm:text-lg text-[#354A42] max-w-3xl leading-relaxed">
             Gentle, specialized pediatric dental care led by Dr. Prem Kumar R (MDS Paedodontics). Comfortable fillings, pulpectomy, stainless steel crowns, fluoride protection, and smile correction for children.
           </p>
+          <div className="flex flex-wrap items-center gap-3 mt-6">
+            <a
+              href={`tel:${SITE.phones.primaryTel}`}
+              className="inline-flex items-center justify-center bg-[#184E42] hover:bg-[#123C33] text-[#FAF9F5] font-semibold px-7 py-3.5 rounded-full transition shadow-sm text-sm sm:text-base w-full sm:w-auto"
+            >
+              Call Now (+91 81972 80019)
+            </a>
+            <a
+              href="#quick-callback"
+              className="inline-flex items-center justify-center bg-[#FAF9F5] hover:bg-[#EEEEE3] text-[#184E42] border border-[#184E42]/40 font-semibold px-6 py-3.5 rounded-full transition text-sm sm:text-base w-full sm:w-auto"
+            >
+              Get a 10-Min Call Back
+            </a>
+            <a
+              href={whatsappBookingUrl("Hi, I'd like to book a kids dental consultation.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs sm:text-sm font-medium text-[#5C6E66] hover:text-[#184E42] transition underline underline-offset-4"
+            >
+              WhatsApp (optional)
+            </a>
+          </div>
         </div>
       </section>
 

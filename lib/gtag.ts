@@ -18,69 +18,32 @@ export const GOOGLE_ADS_CONVERSIONS = {
 };
 
 /**
- * Shared Google Ads conversion helper.
- * Fires gtag('event', 'conversion', { send_to, transport_type: 'beacon' })
- * with an optional 300ms fallback callback before navigating on tel:/wa.me links.
+ * GTM (GTM-TZLXF39X) is the single layer responsible for firing the 4 Google Ads
+ * conversion tags (AW-16934662625) from these dataLayer events:
+ *  - phone_click
+ *  - whatsapp_click
+ *  - quick_callback_submit
+ *  - appointment_booking_submit
+ *
+ * These helpers only push clean, non-PII events to window.dataLayer so conversions
+ * are never double-counted.
  */
-export const reportAdsConversion = (
-  sendTo: string,
-  url?: string,
-  eventName?: string,
-  extraParams?: Record<string, unknown>
+export const pushDataLayerEvent = (
+  eventName: string,
+  params?: Record<string, unknown>
 ) => {
-  if (typeof window === 'undefined') return false;
-
-  let navigated = false;
-  const navigate = () => {
-    if (navigated || !url) return;
-    navigated = true;
-    window.location.href = url;
-  };
-
+  if (typeof window === 'undefined') return;
   window.dataLayer = window.dataLayer || [];
-  if (eventName) {
-    window.dataLayer.push({
-      event: eventName,
-      ...extraParams,
-    });
-  }
-
-  if (typeof window.gtag === 'function') {
-    window.gtag('event', 'conversion', {
-      send_to: sendTo,
-      transport_type: 'beacon',
-      ...(url ? { event_callback: navigate } : {}),
-    });
-  } else {
-    window.dataLayer.push({
-      event: 'conversion',
-      send_to: sendTo,
-      transport_type: 'beacon',
-    });
-  }
-
-  if (url) {
-    window.setTimeout(navigate, 300);
-  }
-
-  return false;
+  window.dataLayer.push({
+    event: eventName,
+    ...params,
+  });
 };
 
-/** Quick Callback form submit conversion */
-export const reportCallbackConversion = (url?: string) =>
-  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.CALLBACK, url);
-
-/** Appointment Booking CTA click / booking submit conversion */
-export const reportBookingConversion = (url?: string) =>
-  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.BOOKING, url);
-
-/** tel:+918197280019 click conversion */
-export const reportPhoneConversion = (url?: string) =>
-  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.PHONE_CALL, url);
-
-/** wa.me/918197280019 click conversion */
-export const reportWhatsAppConversion = (url?: string) =>
-  reportAdsConversion(GOOGLE_ADS_CONVERSIONS.WHATSAPP, url);
+export const reportCallbackConversion = () => false;
+export const reportBookingConversion = () => false;
+export const reportPhoneConversion = () => false;
+export const reportWhatsAppConversion = () => false;
 
 export const pageview = (url: string) => {
   if (typeof window !== 'undefined' && window.gtag && GA_MEASUREMENT_ID) {

@@ -113,28 +113,27 @@ export default function Home() {
                 <DiwaliHighlightBox />
               </div>
 
-              {/* Primary Call-to-Actions */}
-              <div className="flex flex-wrap items-center gap-4 pt-2">
-                <Link
-                  href="/appointments"
-                  className="bg-[#184E42] hover:bg-[#123C33] text-[#FAF9F5] font-semibold px-7 py-3.5 rounded-full transition-all shadow-sm hover:shadow-md text-sm sm:text-base text-center"
+              {/* Primary Call-First Actions */}
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href={`tel:${SITE.phones.primaryTel}`}
+                  className="bg-[#184E42] hover:bg-[#123C33] text-[#FAF9F5] font-semibold px-7 py-3.5 rounded-full transition-all shadow-sm hover:shadow-md text-sm sm:text-base text-center w-full sm:w-auto"
                 >
-                  Book an Appointment
-                </Link>
+                  Call Now (+91 81972 80019)
+                </a>
+                <a
+                  href="#quick-callback"
+                  className="inline-flex items-center justify-center bg-[#FAF9F5] hover:bg-[#EEEEE3] text-[#184E42] border border-[#184E42]/40 font-semibold px-6 py-3.5 rounded-full transition text-sm sm:text-base w-full sm:w-auto"
+                >
+                  Get a 10-Min Call Back
+                </a>
                 <a
                   href={whatsappBookingUrl("Hi Kumar's Microscopic Dental Care, I would like to book a dental consultation.")}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#FAF9F5] hover:bg-[#EEEEE3] text-[#184E42] border border-[#184E42]/30 font-semibold px-6 py-3.5 rounded-full transition text-sm sm:text-base"
+                  className="text-xs sm:text-sm font-medium text-[#5C6E66] hover:text-[#184E42] transition underline underline-offset-4"
                 >
-                  <span>Chat on WhatsApp</span>
-                  <span className="text-emerald-700 font-bold">↗</span>
-                </a>
-                <a
-                  href={`tel:${SITE.phones.primaryTel}`}
-                  className="text-xs sm:text-sm font-semibold text-[#5C6E66] hover:text-[#184E42] transition underline underline-offset-4"
-                >
-                  Call +91 81972 80019
+                  WhatsApp (optional)
                 </a>
               </div>
 

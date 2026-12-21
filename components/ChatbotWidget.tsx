@@ -37,7 +37,7 @@ const knowledgeBase = [
   },
   {
     triggers: ['cost', 'price', 'fee', 'charge', 'rate', 'how much'],
-    answer: "Our pricing is transparent and conforms to Bangalore standards: Microscopic RCT starts from ~₹4,000; Zirconia crowns from ~₹7,000; Pediatric treatments from ~₹1,000; Clear aligners with structured monthly payment options. Exact fees are confirmed after direct clinical exam.",
+    answer: "Book a clinical consultation for a personalised treatment plan. Fees depend on tooth condition, materials, and case complexity, and are explained clearly in writing before any treatment begins.",
     action: { text: "Get Cost Estimate on WhatsApp", href: whatsappBookingUrl("Hi, could you share the fee details for a dental procedure?") },
   },
   {

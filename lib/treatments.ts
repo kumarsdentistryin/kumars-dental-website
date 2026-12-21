@@ -114,7 +114,7 @@ export const treatments: Treatment[] = [
       "Mild tenderness for 1–3 days is normal. Soft diet, prescribed medicines if given, and avoiding biting hard foods until final crown placement. Contact us promptly if severe swelling develops.",
     duration:
       "Typically 45–90 minutes per visit; single-sitting RCT available for suitable non-abscessed cases.",
-    costRange: `₹4,000 – ₹12,000+ per tooth depending on tooth type (anterior vs molar) and complexity.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "When canals are thoroughly disinfected under magnification and promptly sealed with a quality crown, tooth retention rates exceed 95% in clinical literature.",
     faqs: [
@@ -144,7 +144,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "What is the cost of root canal treatment in Yelahanka?",
-        answer: "Root canal treatment costs depend on tooth type (front tooth vs. multi-canal molar) and whether surgical stereomicroscopy is used ([[FILL: exact clinic fee range]]). An intraoral exam and digital RVG radiograph confirm exact pricing.",
+        answer: "Root canal treatment costs depend on tooth type (front tooth vs. multi-canal molar) and whether surgical stereomicroscopy is used. An intraoral exam and digital RVG radiograph confirm exact pricing.",
       },
       {
         question: "Can a previously failed root canal be retreated (Re-RCT)?",
@@ -221,7 +221,7 @@ export const treatments: Treatment[] = [
       "Soft diet for 3–5 days; maintain gentle oral hygiene around the surgical site. Most patients return to work the next day.",
     duration:
       "Surgical placement takes 30–60 minutes; complete restoration timeline is typically 2–4 months depending on healing speed.",
-    costRange: `₹25,000 – ₹55,000+ per implant depending on system (Osstem, Nobel, Straumann) and custom crown selection.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Modern dental implants boast over 98% long-term clinical success when maintained with routine dental check-ups and daily brushing.",
     faqs: [
@@ -251,7 +251,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "What is the cost of a dental implant in Yelahanka?",
-        answer: "Single tooth dental implant packages (fixture, abutment, and zirconia crown) depend on the international implant system chosen ([[FILL: clinic implant fee range]]).",
+        answer: "Single tooth dental implant packages (fixture, abutment, and zirconia crown) depend on the international implant system chosen.",
       }
     ],
     relatedSlugs: ["crowns", "bridges", "dentures", "smile-designing"],
@@ -317,7 +317,7 @@ export const treatments: Treatment[] = [
       "Temporary restorations may feel bulky for a few days. Avoid hard sticky foods until finals are cemented. Mild sensitivity is common and usually temporary.",
     duration:
       "Planning visit 30–60 minutes; restorative phase often 2–4 visits depending on number of teeth.",
-    costRange: `₹15,000 – ₹1,50,000+ depending on number of teeth and materials (composite vs ceramic).${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Satisfying esthetic outcomes depend on realistic goals, gum health, and material choice. Ceramic work maintained with good hygiene typically ages more predictably than neglected bonding.",
     faqs: [
@@ -410,7 +410,7 @@ export const treatments: Treatment[] = [
       "Zero downtime. Mild tightness for 24–48 hours when switching to a new tray is normal. No tissue cuts or dietary recovery needed.",
     duration:
       "Typically 6–18 months depending on case complexity; mild spacing cases can take as little as 4–6 months.",
-    costRange: `₹60,000 – ₹2,50,000+ based on case complexity, system choice (Invisalign vs custom lab systems), and duration.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Over 98% patient satisfaction with high predictability guided by iTero 3D digital planning.",
     faqs: [
@@ -440,7 +440,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "What do clear aligners cost in Yelahanka?",
-        answer: "Clear aligner packages range from lite/express for minor spacing to comprehensive systems for severe bites ([[FILL: aligner fee range]]), with monthly 0% EMI plans.",
+        answer: "Clear aligner packages range from lite/express for minor spacing to comprehensive systems for severe bites, with monthly 0% EMI plans.",
       }
     ],
     relatedSlugs: ["metal-braces", "ceramic-braces", "smile-designing", "cosmetic-dentistry"],
@@ -500,7 +500,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Soreness 2–4 days after adjustments is common. Soft foods help. Maintain meticulous brushing and interdental cleaning.",
     duration: "Typically 12–30 months depending on case difficulty and growth.",
-    costRange: `₹25,000 – ₹70,000+ for standard metal braces courses.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Highly predictable when patients attend adjustments and protect retainers afterward. Growth and compliance influence timelines.",
     faqs: [
@@ -564,7 +564,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Similar to metal braces: short-lived pressure after visits; soft diet as needed; excellent oral hygiene.",
     duration: "Often similar to metal braces—commonly 12–30 months.",
-    costRange: `₹40,000 – ₹90,000+ depending on system and case.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Comparable tooth movement capability to metal braces for many cases when protocols are followed; material care differs.",
     faqs: [
@@ -664,7 +664,7 @@ export const treatments: Treatment[] = [
       "Children resume normal eating and play almost immediately. Soft foods recommended for a few hours if local numbing gel was used.",
     duration:
       "Preventive check-ups take 20–30 minutes; restorative visits are kept brief and comfortable (30–45 minutes).",
-    costRange: `₹800 – ₹8,000+ depending on preventive sealants, fillings, or pediatric root pulpectomy.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Exceptional preventive success when paired with positive parental home brushing routines and 6-month check-ups.",
     faqs: [
@@ -762,7 +762,7 @@ export const treatments: Treatment[] = [
       "Peak swelling 48–72 hours. Soft diet, no straws/smoking, gentle rinses after 24 hours as advised. Contact clinic for heavy bleeding, fever, or severe pain after day three (possible dry socket).",
     duration:
       "Simple extractions 20–40 minutes; surgical impactions longer. Healing soft tissue 1–2 weeks; bone remodelling continues longer.",
-    costRange: `₹3,000 – ₹15,000+ per tooth based on difficulty.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Most patients recover uneventfully with adherence to post-op care. Difficulty grade predicts surgical time and swelling—not a failure rate metric we quote as universal.",
     faqs: [
@@ -858,7 +858,7 @@ export const treatments: Treatment[] = [
     recovery:
       "No downtime. Mild sensitivity subsides within 1–2 days. Use a soft-bristled brush and lukewarm water.",
     duration: "Usually 30–45 minutes for a full-mouth thorough cleaning session.",
-    costRange: `₹800 – ₹3,500 for routine preventive scaling and polishing.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Over 98% of patients see complete resolution of gum bleeding within 7–10 days of professional scaling when accompanied by daily brushing and flossing.",
     faqs: [
@@ -884,7 +884,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "What is the cost of teeth cleaning in Yelahanka?",
-        answer: "Routine ultrasonic scaling and polishing ranges between [[FILL: scaling fee range]], depending on calculus buildup.",
+        answer: "Routine ultrasonic scaling and polishing ranges between Book a clinical consultation for a personalised treatment plan, depending on calculus buildup.",
       }
     ],
     relatedSlugs: ["children-dentistry", "laser-dentistry", "cosmetic-dentistry"],
@@ -959,7 +959,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Patients eat normally right after permanent cementation. Avoid chewing hard bones or ice directly on new crowns.",
     duration: "Usually completed in 2 visits over 3 to 7 days.",
-    costRange: `₹5,000 – ₹22,000+ per crown depending on material (Metal-Ceramic vs Multilayer Zirconia vs E.max).${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Properly fitted Zirconia crowns designed by an MDS prosthodontist boast 95%+ durability over 15+ years with good oral hygiene.",
     faqs: [
@@ -985,7 +985,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "What is the cost of a zirconia crown in Yelahanka?",
-        answer: "Zirconia crowns in Yelahanka generally vary by aesthetic translucency and lab warranty length ([[FILL: zirconia price range]]).",
+        answer: "Zirconia crown fees depend on aesthetic translucency and lab warranty length. Book a clinical consultation for a personalised treatment plan.",
       }
     ],
     relatedSlugs: ["bridges", "dental-implants", "root-canal-treatment", "smile-designing"],
@@ -1041,7 +1041,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Short adaptation to new bite. Clean under the pontic daily as taught. Report rocking or sweet sensitivity promptly.",
     duration: "Typically 2–3 visits over 1–2 weeks.",
-    costRange: `₹12,000 – ₹60,000+ depending on units and materials.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Longevity tracks abutment health and cleaning under the bridge. Regular recalls help detect cement washout or decay early.",
     faqs: [
@@ -1108,7 +1108,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Expect 2–4 adjustment visits. Soft diet initially; practice speech. Never sleep with unclean dentures.",
     duration: "Often 4–6 visits over 2–4 weeks for conventional complete dentures.",
-    costRange: `₹8,000 – ₹50,000+ for partial/complete sets by material.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Comfort improves substantially after skilled adjustments. Ridge anatomy and saliva influence retention—discussed before treatment.",
     faqs: [
@@ -1175,7 +1175,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Mild tenderness possible. Avoid spicy foods briefly if soft tissue treated. Follow rinses as prescribed.",
     duration: "Many soft-tissue laser adjuncts add 10–30 minutes to a visit.",
-    costRange: `₹2,000 – ₹15,000+ depending on procedure scope.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Success depends on correct case selection. Lasers are tools—not magic substitutes for good diagnosis.",
     faqs: [
@@ -1320,7 +1320,7 @@ export const treatments: Treatment[] = [
     ],
     recovery: "Zero downtime. Avoid deeply pigmented foods (turmeric, red wine, coffee) for 48 hours.",
     duration: "Laser whitening takes 45–60 minutes; composite bonding is completed in a single visit.",
-    costRange: `₹3,000 – ₹1,50,000+ spanning express whitening to full smile rehabilitation.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "High patient satisfaction; teeth typically brighten by 4 to 8 shades in a single clinical whitening session.",
     faqs: [
@@ -1346,7 +1346,7 @@ export const treatments: Treatment[] = [
       },
       {
         question: "What is the cost of cosmetic dentistry in Yelahanka?",
-        answer: "Cosmetic procedures vary by technique—from conservative composite bonding to custom ceramic veneers ([[FILL: cosmetic price ranges]]).",
+        answer: "Cosmetic procedures vary by technique—from conservative composite bonding to custom ceramic veneers.",
       }
     ],
     relatedSlugs: ["smile-designing", "dental-veneers", "teeth-cleaning", "crowns"],
@@ -1412,14 +1412,14 @@ export const treatments: Treatment[] = [
     ],
     recovery: "Patients can smile and eat normally immediately. Mild sensitivity lasts 1–2 days.",
     duration: "Typically completed in 2 visits over 5 to 7 days.",
-    costRange: `₹8,000 – ₹25,000+ per tooth depending on composite vs premium pressed E.max ceramic.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Porcelain veneers achieve a 95%+ 10-year success rate when properly bonded and maintained with routine check-ups.",
     faqs: [
       {
         question: "How much do porcelain veneers cost in Bangalore?",
         answer:
-          "In Bangalore, porcelain and E.max ceramic veneers typically range from ₹10,000 to ₹25,000 per tooth. Direct composite veneers range from ₹3,500 to ₹8,000 per tooth. Consultations include a detailed aesthetic preview.",
+          "Book a clinical consultation for a personalised treatment plan. Fees depend on the number of teeth and chosen material (composite or ceramic) and are explained clearly in writing before treatment begins.",
       },
       {
         question: "What is the difference between snap on veneers and permanent porcelain veneers?",
@@ -1499,7 +1499,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Rapid relief within hours. Follow prescribed medications and maintain gentle warm salt-water rinses.",
     duration: "Emergency visits typically take 30–60 minutes for complete pain relief.",
-    costRange: `₹1,000 – ₹8,000+ for emergency pain relief and stabilization.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "Knocked-out permanent teeth have an 85%+ survival rate when brought in milk and replanted within the first hour of trauma.",
     faqs: [
@@ -1599,7 +1599,7 @@ export const treatments: Treatment[] = [
     recovery:
       "Zero recovery time. Completely non-invasive, comfortable, and gentle.",
     duration: "Full dual-arch 3D digital scan and digital preview takes only 15–20 minutes.",
-    costRange: `Included in comprehensive clear aligner and smile makeover treatment plans; diagnostic 3D scans from ₹1,500 – ₹3,000.${costNote}`,
+    costRange: `Book a clinical consultation for a personalised treatment plan.${costNote}`,
     successRate:
       "99.4% first-time digital impression acceptance rate with virtually zero lab remakes compared to traditional silicone impressions.",
     faqs: [

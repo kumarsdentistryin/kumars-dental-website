@@ -113,27 +113,27 @@ export default async function LocationPage({ params }: Props) {
           <p className="text-base sm:text-lg text-[#354A42] leading-relaxed mb-5">
             Specialist dental clinic at No. 12, Attur Main Road, Yelahanka New Town · Open 10 AM–9 PM Daily (Including Sundays). Led by Dr. Prem Kumar R (MDS Pediatric &amp; Microscopic RCT) and Dr. RV Roshini (MDS Prosthodontist – Implants, Crowns &amp; Invisalign).
           </p>
-          <div className="flex flex-wrap gap-3 mb-6">
+          <div className="flex flex-wrap items-center gap-3 mb-6">
             <a
               href={`tel:${SITE.phones.primaryTel}`}
-              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#184E42] hover:bg-[#123C33] text-white font-semibold text-sm transition shadow-xs"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#184E42] hover:bg-[#123C33] text-white font-semibold text-sm transition shadow-xs w-full sm:w-auto"
             >
-              Call {SITE.phones.primary}
+              Call Now ({SITE.phones.primary})
+            </a>
+            <a
+              href="#quick-callback"
+              className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-[#FAF9F5] hover:bg-[#EAE5D8] text-[#184E42] border border-[#184E42]/40 font-semibold text-sm transition w-full sm:w-auto"
+            >
+              Get a 10-Min Call Back
             </a>
             <a
               href={whatsappBookingUrl(`Hi, I'm from ${location.name} and would like to book a dental consultation.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition shadow-xs"
+              className="text-xs sm:text-sm font-medium text-[#5C6E66] hover:text-[#184E42] transition underline underline-offset-4"
             >
-              WhatsApp Us
+              WhatsApp (optional)
             </a>
-            <Link
-              href="/appointments"
-              className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#FAF9F5] hover:bg-[#EAE5D8] text-[#184E42] border border-[#184E42]/30 font-semibold text-sm transition"
-            >
-              Book Appointment
-            </Link>
           </div>
           <QuickCallbackForm defaultChoice="For me" />
         </div>

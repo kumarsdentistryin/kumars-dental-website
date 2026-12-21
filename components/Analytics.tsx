@@ -52,7 +52,12 @@ export default function Analytics() {
         href.startsWith("/appointments?") ||
         href.includes("kumarsdentistry.in/appointments")
       ) {
-        reportAdsConversion(GOOGLE_ADS_CONVERSIONS.BOOKING, undefined, "booking_click", {
+        // Non-conversion navigation event ONLY — Google Ads Booking conversion
+        // fires strictly after a successful /appointments form submission.
+        const w = window as typeof window & { dataLayer?: Record<string, unknown>[] };
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({
+          event: "booking_link_click",
           link_url: href,
           link_id: target.id || undefined,
         });

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { SITE, whatsappBookingUrl } from '@/lib/site';
-import { trackFormSubmission, trackPhoneClick, trackWhatsAppClick, reportBookingConversion } from '@/lib/gtag';
+import { reportBookingConversion } from '@/lib/gtag';
 
 export default function AppointmentsPage() {
   const [formData, setFormData] = useState({
@@ -17,6 +17,7 @@ export default function AppointmentsPage() {
     company: '', // honeypot
   });
   const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
   const [spamBlocked, setSpamBlocked] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
@@ -31,39 +32,76 @@ export default function AppointmentsPage() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setErrorMsg('');
+
     if (formData.company.trim() !== '') {
       setSpamBlocked(true);
       return;
     }
-    setLoading(true);
 
-    // Fire conversion + clean non-PII event BEFORE WhatsApp redirect so it cannot be lost
-    trackFormSubmission('appointment_booking');
-    reportBookingConversion();
-
-    if (typeof window !== 'undefined') {
-      const win = window as typeof window & { dataLayer?: Record<string, unknown>[] };
-      win.dataLayer = win.dataLayer || [];
-      win.dataLayer.push({
-        event: 'appointment_booking_click',
-        page_path: '/appointments',
-        form_location: 'appointments_page',
-        treatment_interest: formData.service || 'unspecified',
-      });
+    const trimmedName = formData.name.trim();
+    const cleanPhone = formData.phone.replace(/\D/g, '');
+    if (trimmedName.length < 2) {
+      setErrorMsg('Please enter your name.');
+      return;
+    }
+    if (cleanPhone.length < 10) {
+      setErrorMsg('Please enter a valid 10-digit mobile number.');
+      return;
     }
 
-    const message =
-      `*New Appointment Request*%0A%0A` +
-      `Name: ${encodeURIComponent(formData.name)}%0A` +
-      `Phone: ${encodeURIComponent(formData.phone)}%0A` +
-      (formData.date ? `Date: ${encodeURIComponent(formData.date)}%0A` : '') +
-      (formData.time ? `Time: ${encodeURIComponent(formData.time)}%0A` : '') +
-      `Service: ${encodeURIComponent(formData.service)}`;
+    setLoading(true);
+    const currentUrl = typeof window !== 'undefined' ? window.location.href : '/appointments';
 
-    window.open(`https://wa.me/918197280019?text=${message}`, '_blank');
-    setLoading(false);
-    setSubmitted(true);
+    try {
+      const res = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          formType: 'appointment_booking',
+          name: trimmedName,
+          phone: cleanPhone,
+          treatment: formData.service || 'General Consultation',
+          preferredDate: formData.date,
+          preferredTime: formData.time,
+          pageUrl: currentUrl,
+          company: formData.company,
+        }),
+      });
+
+      const data = await res.json().catch(() => ({ ok: false }));
+      if (!res.ok || !data.ok) {
+        setErrorMsg(
+          data.error || 'Could not send your request right now. Please call +91 81972 80019.'
+        );
+        setLoading(false);
+        return;
+      }
+
+      // Real lead saved/emailed successfully -> fire booking conversion ONCE (zero PII)
+      reportBookingConversion();
+      if (typeof window !== 'undefined') {
+        const win = window as typeof window & { dataLayer?: Record<string, unknown>[] };
+        win.dataLayer = win.dataLayer || [];
+        win.dataLayer.push({
+          event: 'appointment_booking_submit',
+          page_path: '/appointments',
+          form_location: 'appointments_page',
+          treatment_interest: formData.service || 'unspecified',
+        });
+      }
+
+      setLoading(false);
+      setSubmitted(true);
+    } catch {
+      setErrorMsg('Network error. Please call us directly on +91 81972 80019.');
+      setLoading(false);
+    }
   };
+
+  const prefilledBookingWa = whatsappBookingUrl(
+    `Hi Kumar's Microscopic Dental Care, my name is ${formData.name.trim() || 'Patient'}. I requested an appointment for ${formData.service || 'General Consultation'}${formData.date ? ` on ${formData.date}` : ''}${formData.time ? ` at ${formData.time}` : ''}.`
+  );
 
   return (
     <div className="min-h-screen bg-[#FAF9F5]">
@@ -93,13 +131,14 @@ export default function AppointmentsPage() {
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <h2 className="text-2xl font-bold text-slate-900 mb-3">Appointment Request Sent</h2>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-3">
+                    Thanks! We&apos;ll call you within 10 minutes.
+                  </h2>
                   <p className="text-base text-gray-700 mb-6 leading-relaxed">
-                    Thank you, we&apos;ll confirm your appointment shortly. For anything urgent, call{" "}
+                    Your appointment request has been sent to our clinic team. Need us right away? Call{" "}
                     <a
                       href="tel:+918197280019"
-                      onClick={() => trackPhoneClick()}
-                      className="font-bold text-blue-600 hover:underline"
+                      className="font-bold text-[#184E42] hover:underline"
                     >
                       +91 81972 80019
                     </a>
@@ -108,28 +147,18 @@ export default function AppointmentsPage() {
                   <div className="flex flex-col sm:flex-row gap-3 justify-center">
                     <a
                       href="tel:+918197280019"
-                      onClick={() => trackPhoneClick()}
-                      className="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-6 rounded-lg text-sm transition"
+                      className="bg-[#184E42] hover:bg-[#123C33] text-white font-bold py-3 px-6 rounded-lg text-sm transition"
                     >
                       Call +91 81972 80019
                     </a>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSubmitted(false);
-                        setFormData({
-                          name: '',
-                          phone: '',
-                          date: '',
-                          time: '',
-                          service: '',
-                          company: '',
-                        });
-                      }}
-                      className="border border-gray-300 hover:bg-gray-50 text-gray-700 font-semibold py-3 px-6 rounded-lg text-sm transition cursor-pointer"
+                    <a
+                      href={prefilledBookingWa}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border border-emerald-600 text-emerald-700 hover:bg-emerald-50 font-semibold py-3 px-6 rounded-lg text-sm transition"
                     >
-                      Book Another Appointment
-                    </button>
+                      Optional: Send on WhatsApp
+                    </a>
                   </div>
                 </div>
               ) : (
@@ -247,13 +276,19 @@ export default function AppointmentsPage() {
                     </select>
                   </div>
 
+                  {errorMsg && (
+                    <div role="alert" className="mb-3 p-3 rounded-lg bg-red-50 border border-red-200 text-xs text-red-800">
+                      {errorMsg}
+                    </div>
+                  )}
+
                   <button
                     id="appointment-booking-submit"
                     type="submit"
                     disabled={loading}
-                    className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-lg transition text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-red-600 cursor-pointer"
+                    className="w-full bg-[#184E42] hover:bg-[#123C33] text-white font-bold py-3 rounded-lg transition text-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#184E42] cursor-pointer"
                   >
-                    {loading ? 'Opening WhatsApp…' : 'Send via WhatsApp'}
+                    {loading ? 'Submitting Request…' : 'Request Appointment'}
                   </button>
                 </form>
               )}
@@ -284,8 +319,7 @@ export default function AppointmentsPage() {
                   </p>
                   <a
                     href={`tel:${SITE.phones.primaryTel}`}
-                    onClick={() => trackPhoneClick()}
-                    className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-2 rounded-lg text-sm"
+                    className="inline-block bg-[#184E42] hover:bg-[#123C33] text-white font-bold px-4 py-2 rounded-lg text-sm"
                   >
                     Call {SITE.phones.primary}
                   </a>
@@ -293,7 +327,6 @@ export default function AppointmentsPage() {
                     href={whatsappBookingUrl()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    onClick={() => trackWhatsAppClick()}
                     className="inline-block ml-2 border border-green-600 text-green-700 font-bold px-4 py-2 rounded-lg text-sm"
                   >
                     WhatsApp
